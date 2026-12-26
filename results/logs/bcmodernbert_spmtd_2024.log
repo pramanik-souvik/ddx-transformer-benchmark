@@ -1,0 +1,15 @@
+W1225 03:57:06.181000 20980 site-packages\torch\utils\_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1225 03:57:06.256000 20980 site-packages\torch\utils\_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at thomas-sounack/BioClinical-ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+bcmodernbert_spmtd_2024 {'epoch': 0, 'train': 0.10304, 'val': 0.05339, 'F1': 93.67, 'min': 7.5} GPU reserved peak 5.6 GB
+bcmodernbert_spmtd_2024 {'epoch': 1, 'train': 0.05057, 'val': 0.04407, 'F1': 95.08, 'min': 14.9} GPU reserved peak 5.6 GB
+bcmodernbert_spmtd_2024 {'epoch': 2, 'train': 0.03861, 'val': 0.03371, 'F1': 96.02, 'min': 22.9} GPU reserved peak 5.6 GB
+bcmodernbert_spmtd_2024 {'epoch': 3, 'train': 0.03124, 'val': 0.03098, 'F1': 96.62, 'min': 31.0} GPU reserved peak 5.6 GB
+bcmodernbert_spmtd_2024 {'epoch': 4, 'train': 0.02571, 'val': 0.02878, 'F1': 96.8, 'min': 39.1} GPU reserved peak 5.6 GB
+bcmodernbert_spmtd_2024 {'epoch': 5, 'train': 0.0213, 'val': 0.02562, 'F1': 97.06, 'min': 47.2} GPU reserved peak 5.6 GB
+bcmodernbert_spmtd_2024 {'epoch': 6, 'train': 0.01771, 'val': 0.02634, 'F1': 97.11, 'min': 55.3} GPU reserved peak 5.6 GB
+bcmodernbert_spmtd_2024 {'epoch': 7, 'train': 0.01456, 'val': 0.02502, 'F1': 97.25, 'min': 63.4} GPU reserved peak 5.6 GB
+bcmodernbert_spmtd_2024 {'epoch': 8, 'train': 0.01215, 'val': 0.02717, 'F1': 97.1, 'min': 71.5} GPU reserved peak 5.6 GB
+bcmodernbert_spmtd_2024 {'epoch': 9, 'train': 0.01012, 'val': 0.0259, 'F1': 97.24, 'min': 79.6} GPU reserved peak 5.6 GB
+FINISHED bcmodernbert_spmtd_2024 97.25 84.04

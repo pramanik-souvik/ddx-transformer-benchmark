@@ -1,0 +1,15 @@
+W1223 11:49:44.722000 22084 site-packages\torch\utils\_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1223 11:49:44.792000 22084 site-packages\torch\utils\_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at emilyalsentzer/Bio_Discharge_Summary_BERT and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+bdsbert_mtd_987 {'epoch': 0, 'train': 0.21357, 'val': 0.11704, 'F1': 86.5, 'min': 4.2} GPU reserved peak 3.8 GB
+bdsbert_mtd_987 {'epoch': 1, 'train': 0.09816, 'val': 0.07313, 'F1': 92.92, 'min': 8.3} GPU reserved peak 3.9 GB
+bdsbert_mtd_987 {'epoch': 2, 'train': 0.06789, 'val': 0.05478, 'F1': 94.8, 'min': 12.5} GPU reserved peak 3.9 GB
+bdsbert_mtd_987 {'epoch': 3, 'train': 0.05357, 'val': 0.04483, 'F1': 95.58, 'min': 16.6} GPU reserved peak 3.9 GB
+bdsbert_mtd_987 {'epoch': 4, 'train': 0.04471, 'val': 0.03756, 'F1': 96.11, 'min': 20.7} GPU reserved peak 3.9 GB
+bdsbert_mtd_987 {'epoch': 5, 'train': 0.0391, 'val': 0.03409, 'F1': 96.43, 'min': 24.8} GPU reserved peak 3.9 GB
+bdsbert_mtd_987 {'epoch': 6, 'train': 0.03486, 'val': 0.03149, 'F1': 96.7, 'min': 29.0} GPU reserved peak 3.9 GB
+bdsbert_mtd_987 {'epoch': 7, 'train': 0.03126, 'val': 0.03036, 'F1': 96.91, 'min': 33.1} GPU reserved peak 3.9 GB
+bdsbert_mtd_987 {'epoch': 8, 'train': 0.02839, 'val': 0.02937, 'F1': 96.79, 'min': 37.2} GPU reserved peak 3.9 GB
+bdsbert_mtd_987 {'epoch': 9, 'train': 0.02585, 'val': 0.0274, 'F1': 97.24, 'min': 41.4} GPU reserved peak 3.9 GB
+FINISHED bdsbert_mtd_987 97.23 76.73

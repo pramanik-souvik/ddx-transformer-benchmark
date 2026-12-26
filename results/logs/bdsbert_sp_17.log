@@ -1,0 +1,15 @@
+W1222 13:43:34.967000 11172 site-packages\torch\utils\_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1222 13:43:35.026000 11172 site-packages\torch\utils\_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at emilyalsentzer/Bio_Discharge_Summary_BERT and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+bdsbert_sp_17 {'epoch': 0, 'train': 0.21059, 'val': 0.11677, 'F1': 85.12, 'min': 4.2} GPU reserved peak 4.0 GB
+bdsbert_sp_17 {'epoch': 1, 'train': 0.09967, 'val': 0.07542, 'F1': 92.28, 'min': 8.3} GPU reserved peak 4.0 GB
+bdsbert_sp_17 {'epoch': 2, 'train': 0.07011, 'val': 0.05531, 'F1': 94.28, 'min': 12.5} GPU reserved peak 4.0 GB
+bdsbert_sp_17 {'epoch': 3, 'train': 0.05474, 'val': 0.04594, 'F1': 95.43, 'min': 16.6} GPU reserved peak 4.0 GB
+bdsbert_sp_17 {'epoch': 4, 'train': 0.04534, 'val': 0.03908, 'F1': 96.03, 'min': 20.8} GPU reserved peak 4.0 GB
+bdsbert_sp_17 {'epoch': 5, 'train': 0.03915, 'val': 0.03438, 'F1': 96.47, 'min': 24.9} GPU reserved peak 4.0 GB
+bdsbert_sp_17 {'epoch': 6, 'train': 0.0345, 'val': 0.03258, 'F1': 96.74, 'min': 29.1} GPU reserved peak 4.0 GB
+bdsbert_sp_17 {'epoch': 7, 'train': 0.03084, 'val': 0.02932, 'F1': 96.98, 'min': 33.2} GPU reserved peak 4.0 GB
+bdsbert_sp_17 {'epoch': 8, 'train': 0.02752, 'val': 0.02861, 'F1': 97.08, 'min': 37.4} GPU reserved peak 4.0 GB
+bdsbert_sp_17 {'epoch': 9, 'train': 0.02485, 'val': 0.027, 'F1': 97.17, 'min': 41.5} GPU reserved peak 4.0 GB
+FINISHED bdsbert_sp_17 97.18 90.27

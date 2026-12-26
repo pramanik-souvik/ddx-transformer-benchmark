@@ -1,0 +1,201 @@
+row_id,original_label,ddxplus_label
+50,Common Cold,URTI
+51,Common Cold,URTI
+52,Common Cold,URTI
+53,Common Cold,URTI
+54,Common Cold,URTI
+55,Common Cold,URTI
+56,Common Cold,URTI
+57,Common Cold,URTI
+58,Common Cold,URTI
+59,Common Cold,URTI
+60,Common Cold,URTI
+61,Common Cold,URTI
+62,Common Cold,URTI
+63,Common Cold,URTI
+64,Common Cold,URTI
+65,Common Cold,URTI
+66,Common Cold,URTI
+67,Common Cold,URTI
+68,Common Cold,URTI
+69,Common Cold,URTI
+70,Common Cold,URTI
+71,Common Cold,URTI
+72,Common Cold,URTI
+73,Common Cold,URTI
+74,Common Cold,URTI
+75,Common Cold,URTI
+76,Common Cold,URTI
+77,Common Cold,URTI
+78,Common Cold,URTI
+79,Common Cold,URTI
+80,Common Cold,URTI
+81,Common Cold,URTI
+82,Common Cold,URTI
+83,Common Cold,URTI
+84,Common Cold,URTI
+85,Common Cold,URTI
+86,Common Cold,URTI
+87,Common Cold,URTI
+88,Common Cold,URTI
+89,Common Cold,URTI
+90,Common Cold,URTI
+91,Common Cold,URTI
+92,Common Cold,URTI
+93,Common Cold,URTI
+94,Common Cold,URTI
+95,Common Cold,URTI
+96,Common Cold,URTI
+97,Common Cold,URTI
+98,Common Cold,URTI
+99,Common Cold,URTI
+100,Pneumonia,Pneumonia
+101,Pneumonia,Pneumonia
+102,Pneumonia,Pneumonia
+103,Pneumonia,Pneumonia
+104,Pneumonia,Pneumonia
+105,Pneumonia,Pneumonia
+106,Pneumonia,Pneumonia
+107,Pneumonia,Pneumonia
+108,Pneumonia,Pneumonia
+109,Pneumonia,Pneumonia
+110,Pneumonia,Pneumonia
+111,Pneumonia,Pneumonia
+112,Pneumonia,Pneumonia
+113,Pneumonia,Pneumonia
+114,Pneumonia,Pneumonia
+115,Pneumonia,Pneumonia
+116,Pneumonia,Pneumonia
+117,Pneumonia,Pneumonia
+118,Pneumonia,Pneumonia
+119,Pneumonia,Pneumonia
+120,Pneumonia,Pneumonia
+121,Pneumonia,Pneumonia
+122,Pneumonia,Pneumonia
+123,Pneumonia,Pneumonia
+124,Pneumonia,Pneumonia
+125,Pneumonia,Pneumonia
+126,Pneumonia,Pneumonia
+127,Pneumonia,Pneumonia
+128,Pneumonia,Pneumonia
+129,Pneumonia,Pneumonia
+130,Pneumonia,Pneumonia
+131,Pneumonia,Pneumonia
+132,Pneumonia,Pneumonia
+133,Pneumonia,Pneumonia
+134,Pneumonia,Pneumonia
+135,Pneumonia,Pneumonia
+136,Pneumonia,Pneumonia
+137,Pneumonia,Pneumonia
+138,Pneumonia,Pneumonia
+139,Pneumonia,Pneumonia
+140,Pneumonia,Pneumonia
+141,Pneumonia,Pneumonia
+142,Pneumonia,Pneumonia
+143,Pneumonia,Pneumonia
+144,Pneumonia,Pneumonia
+145,Pneumonia,Pneumonia
+146,Pneumonia,Pneumonia
+147,Pneumonia,Pneumonia
+148,Pneumonia,Pneumonia
+149,Pneumonia,Pneumonia
+0,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+1,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+2,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+3,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+4,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+5,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+6,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+7,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+8,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+9,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+10,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+11,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+12,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+13,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+14,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+15,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+16,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+17,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+18,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+19,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+20,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+21,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+22,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+23,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+24,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+25,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+26,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+27,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+28,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+29,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+30,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+31,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+32,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+33,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+34,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+35,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+36,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+37,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+38,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+39,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+40,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+41,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+42,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+43,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+44,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+45,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+46,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+47,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+48,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+49,Bronchial Asthma,Bronchospasm / acute asthma exacerbation
+100,gastroesophageal reflux disease,GERD
+101,gastroesophageal reflux disease,GERD
+102,gastroesophageal reflux disease,GERD
+103,gastroesophageal reflux disease,GERD
+104,gastroesophageal reflux disease,GERD
+105,gastroesophageal reflux disease,GERD
+106,gastroesophageal reflux disease,GERD
+107,gastroesophageal reflux disease,GERD
+108,gastroesophageal reflux disease,GERD
+109,gastroesophageal reflux disease,GERD
+110,gastroesophageal reflux disease,GERD
+111,gastroesophageal reflux disease,GERD
+112,gastroesophageal reflux disease,GERD
+113,gastroesophageal reflux disease,GERD
+114,gastroesophageal reflux disease,GERD
+115,gastroesophageal reflux disease,GERD
+116,gastroesophageal reflux disease,GERD
+117,gastroesophageal reflux disease,GERD
+118,gastroesophageal reflux disease,GERD
+119,gastroesophageal reflux disease,GERD
+120,gastroesophageal reflux disease,GERD
+121,gastroesophageal reflux disease,GERD
+122,gastroesophageal reflux disease,GERD
+123,gastroesophageal reflux disease,GERD
+124,gastroesophageal reflux disease,GERD
+125,gastroesophageal reflux disease,GERD
+126,gastroesophageal reflux disease,GERD
+127,gastroesophageal reflux disease,GERD
+128,gastroesophageal reflux disease,GERD
+129,gastroesophageal reflux disease,GERD
+130,gastroesophageal reflux disease,GERD
+131,gastroesophageal reflux disease,GERD
+132,gastroesophageal reflux disease,GERD
+133,gastroesophageal reflux disease,GERD
+134,gastroesophageal reflux disease,GERD
+135,gastroesophageal reflux disease,GERD
+136,gastroesophageal reflux disease,GERD
+137,gastroesophageal reflux disease,GERD
+138,gastroesophageal reflux disease,GERD
+139,gastroesophageal reflux disease,GERD
+140,gastroesophageal reflux disease,GERD
+141,gastroesophageal reflux disease,GERD
+142,gastroesophageal reflux disease,GERD
+143,gastroesophageal reflux disease,GERD
+144,gastroesophageal reflux disease,GERD
+145,gastroesophageal reflux disease,GERD
+146,gastroesophageal reflux disease,GERD
+147,gastroesophageal reflux disease,GERD
+148,gastroesophageal reflux disease,GERD
+149,gastroesophageal reflux disease,GERD

@@ -1,0 +1,15 @@
+W1222 14:26:35.222000 23724 site-packages\torch\utils\_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1222 14:26:35.289000 23724 site-packages\torch\utils\_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at emilyalsentzer/Bio_Discharge_Summary_BERT and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+bdsbert_mtd_17 {'epoch': 0, 'train': 0.21005, 'val': 0.11867, 'F1': 86.56, 'min': 4.1} GPU reserved peak 4.0 GB
+bdsbert_mtd_17 {'epoch': 1, 'train': 0.09972, 'val': 0.07473, 'F1': 92.48, 'min': 8.2} GPU reserved peak 4.0 GB
+bdsbert_mtd_17 {'epoch': 2, 'train': 0.07053, 'val': 0.0562, 'F1': 94.25, 'min': 12.3} GPU reserved peak 4.0 GB
+bdsbert_mtd_17 {'epoch': 3, 'train': 0.05533, 'val': 0.04493, 'F1': 95.45, 'min': 16.4} GPU reserved peak 4.0 GB
+bdsbert_mtd_17 {'epoch': 4, 'train': 0.0458, 'val': 0.04008, 'F1': 96.05, 'min': 20.6} GPU reserved peak 4.0 GB
+bdsbert_mtd_17 {'epoch': 5, 'train': 0.03951, 'val': 0.03393, 'F1': 96.65, 'min': 24.7} GPU reserved peak 4.0 GB
+bdsbert_mtd_17 {'epoch': 6, 'train': 0.03502, 'val': 0.03201, 'F1': 96.74, 'min': 28.8} GPU reserved peak 4.0 GB
+bdsbert_mtd_17 {'epoch': 7, 'train': 0.03136, 'val': 0.03005, 'F1': 96.9, 'min': 32.9} GPU reserved peak 4.0 GB
+bdsbert_mtd_17 {'epoch': 8, 'train': 0.02837, 'val': 0.02835, 'F1': 97.0, 'min': 38.9} GPU reserved peak 4.0 GB
+bdsbert_mtd_17 {'epoch': 9, 'train': 0.0259, 'val': 0.02692, 'F1': 97.33, 'min': 45.6} GPU reserved peak 4.0 GB
+FINISHED bdsbert_mtd_17 97.24 84.82

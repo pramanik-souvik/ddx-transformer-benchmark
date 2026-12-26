@@ -1,0 +1,120 @@
+who,set,sub,n,F1,GTD,top1,top5,DDsize
+LLM zeroshot,heldout,all,300,31.62,87.67,53.67,81.67,9.816699999999999
+LLM zeroshot,reworded,all,300,30.89,87.33,54.0,80.67,9.7233
+LLM zeroshot,notes,all,490,30.88,85.31,57.35,78.78,9.661200000000001
+LLM zeroshot,medcase,all,428,19.94,81.07,57.94,80.37,8.229
+LLM zeroshot,medcase,strict,363,20.53,81.82,58.95,81.54,8.1598
+LLM zeroshot,medcase,strict_unnamed,259,19.81,79.15,53.28,78.76,8.088799999999999
+LLM zeroshot,s2d,all,200,12.68,68.0,48.5,66.0,9.88
+LLM fewshot,heldout,all,300,36.03,92.0,65.33,88.67,9.67
+LLM fewshot,reworded,all,300,35.53,91.67,62.67,86.67,9.5867
+LLM fewshot,notes,all,490,35.09,90.61,64.08,85.31,9.5755
+LLM fewshot,medcase,all,428,29.76,80.84,60.28,79.21,5.9089
+LLM fewshot,medcase,strict,363,30.35,81.82,62.53,80.72,5.9091
+LLM fewshot,medcase,strict_unnamed,259,28.24,77.99,57.53,76.45,5.888
+LLM fewshot,s2d,all,200,15.19,70.0,42.0,68.0,9.595
+bcmodernbert_base,heldout,all,300,97.6,99.8,35.6,80.2,9.7773
+bcmodernbert_base,reworded,all,300,73.05,81.4,30.0,77.13,7.2753
+bcmodernbert_base,notes,all,490,60.07,66.86,29.06,75.67,5.024100000000001
+bcmodernbert_base,medcase,all,428,2.01,3.74,2.8,16.07,1.2458
+bcmodernbert_base,medcase,strict,363,1.63,3.2,2.7,15.81,1.173
+bcmodernbert_base,medcase,strict_unnamed,259,1.52,3.01,2.93,15.91,1.1784000000000001
+bcmodernbert_base,s2d,all,200,4.16,9.6,4.4,33.3,1.756
+bcmodernbert_spmtd,heldout,all,300,97.53,99.93,37.67,79.53,9.832699999999999
+bcmodernbert_spmtd,reworded,all,300,87.25,96.53,37.87,85.8,8.754
+bcmodernbert_spmtd,notes,all,490,67.45,79.14,33.43,83.22,5.6694
+bcmodernbert_spmtd,medcase,all,428,2.39,5.79,2.94,16.73,1.8332
+bcmodernbert_spmtd,medcase,strict,363,2.16,5.29,2.64,15.65,1.7003
+bcmodernbert_spmtd,medcase,strict_unnamed,259,2.13,5.25,2.39,15.6,1.7027
+bcmodernbert_spmtd,s2d,all,200,9.15,25.0,6.3,40.2,3.167
+bdsbert_base,heldout,all,300,97.48,99.93,29.53,75.2,9.748
+bdsbert_base,reworded,all,300,82.5,92.07,32.07,80.47,8.327300000000001
+bdsbert_base,notes,all,490,78.11,87.39,33.92,81.1,7.2204
+bdsbert_base,medcase,all,428,4.69,10.42,5.51,26.17,2.1178
+bdsbert_base,medcase,strict,363,4.79,10.47,5.51,26.39,2.0661
+bdsbert_base,medcase,strict_unnamed,259,5.0,10.42,6.18,26.25,2.0587
+bdsbert_base,s2d,all,200,7.08,19.2,8.0,33.0,2.7310000000000003
+bdsbert_spmtd,heldout,all,300,97.5,99.8,29.73,73.73,9.776
+bdsbert_spmtd,reworded,all,300,88.89,98.0,36.47,82.87,8.874
+bdsbert_spmtd,notes,all,490,82.16,91.27,34.16,82.12,7.689
+bdsbert_spmtd,medcase,all,428,4.42,10.37,5.98,25.56,2.2588999999999997
+bdsbert_spmtd,medcase,strict,363,4.23,9.64,5.95,25.34,2.1207
+bdsbert_spmtd,medcase,strict_unnamed,259,4.31,9.11,6.87,25.33,2.122
+bdsbert_spmtd,s2d,all,200,6.67,24.1,5.3,26.1,4.132
+bert_base,heldout,all,300,97.44,99.8,29.4,73.2,9.744
+bert_base,reworded,all,300,82.78,92.13,29.67,76.47,9.578
+bert_base,notes,all,490,82.36,92.2,30.45,80.37,8.4673
+bert_base,medcase,all,428,11.75,25.47,12.01,31.45,3.4836
+bert_base,medcase,strict,363,12.69,27.11,13.33,32.4,3.5383
+bert_base,medcase,strict_unnamed,259,13.32,27.8,14.67,33.75,3.4425
+bert_base,s2d,all,200,6.59,19.2,7.5,29.2,2.96
+bert_soft,heldout,all,300,93.33,99.33,56.78,96.22,9.5867
+bert_soft,reworded,all,300,84.31,97.11,45.11,88.78,9.0756
+bert_soft,notes,all,490,84.55,98.57,48.16,92.18,8.757100000000001
+bert_soft,medcase,all,428,8.7,26.64,4.98,25.62,5.4914
+bert_soft,medcase,strict,363,8.71,26.54,5.05,25.71,5.4812
+bert_soft,medcase,strict_unnamed,259,8.89,26.13,5.28,25.1,5.361599999999999
+bert_soft,s2d,all,200,16.81,41.17,15.17,44.0,4.6232999999999995
+bert_spmtd,heldout,all,300,97.42,100.0,28.93,73.8,9.7513
+bert_spmtd,reworded,all,300,91.55,98.27,34.4,83.13,9.3193
+bert_spmtd,notes,all,490,87.16,94.82,32.04,82.49,8.453899999999999
+bert_spmtd,medcase,all,428,9.43,22.48,9.44,29.77,3.5075
+bert_spmtd,medcase,strict,363,9.96,23.64,10.3,30.19,3.5372000000000003
+bert_spmtd,medcase,strict_unnamed,259,10.58,24.25,11.74,31.12,3.5158
+bert_spmtd,s2d,all,200,8.01,24.7,6.0,33.7,3.464
+deberta_base,heldout,all,300,97.37,99.87,33.2,77.07,9.764
+deberta_base,reworded,all,300,87.42,95.87,33.27,80.8,9.1687
+deberta_base,notes,all,490,68.9,84.04,36.78,85.92,5.709
+deberta_base,medcase,all,428,6.23,8.93,8.79,26.07,1.3902
+deberta_base,medcase,strict,363,6.93,9.59,9.2,26.72,1.4176
+deberta_base,medcase,strict_unnamed,259,7.46,10.04,10.12,28.49,1.3822
+deberta_base,s2d,all,200,4.37,10.3,2.9,22.9,1.8530000000000002
+deberta_spmtd,heldout,all,300,97.29,99.93,31.6,76.4,9.777999999999999
+deberta_spmtd,reworded,all,300,95.02,99.53,34.13,81.07,9.6367
+deberta_spmtd,notes,all,490,72.85,87.76,38.49,87.27,5.9878
+deberta_spmtd,medcase,all,428,2.73,7.15,3.79,21.45,1.6154
+deberta_spmtd,medcase,strict,363,2.78,7.0,4.24,22.26,1.6468
+deberta_spmtd,medcase,strict_unnamed,259,2.64,6.33,4.63,22.86,1.5675999999999999
+deberta_spmtd,s2d,all,200,8.53,25.5,5.0,33.4,3.253
+distilbert_base,heldout,all,300,97.31,99.87,32.27,76.07,9.7453
+distilbert_base,reworded,all,300,81.74,92.8,33.33,83.53,8.316
+distilbert_base,notes,all,490,70.81,86.24,36.61,88.86,5.6812000000000005
+distilbert_base,medcase,all,428,4.46,9.77,5.14,17.99,2.4687
+distilbert_base,medcase,strict,363,4.43,9.75,5.4,18.51,2.4634
+distilbert_base,medcase,strict_unnamed,259,4.76,10.04,6.02,19.46,2.451
+distilbert_base,s2d,all,200,5.62,12.9,7.3,28.3,1.885
+distilbert_spmtd,heldout,all,300,97.21,99.93,32.0,76.2,9.7273
+distilbert_spmtd,reworded,all,300,89.18,97.87,36.47,85.87,9.0647
+distilbert_spmtd,notes,all,490,79.74,92.69,36.53,87.71,6.8988
+distilbert_spmtd,medcase,all,428,2.54,5.93,3.97,17.62,1.8625999999999998
+distilbert_spmtd,medcase,strict,363,2.55,5.73,4.13,18.62,1.8154
+distilbert_spmtd,medcase,strict_unnamed,259,2.55,5.71,4.79,20.54,1.8309
+distilbert_spmtd,s2d,all,200,10.09,25.3,7.6,39.0,2.793
+modernbert_base,heldout,all,300,97.74,99.93,33.4,78.4,9.774
+modernbert_base,reworded,all,300,63.98,77.87,29.67,79.87,5.516699999999999
+modernbert_base,notes,all,490,48.67,55.14,28.08,74.98,3.7535000000000003
+modernbert_base,medcase,all,428,1.08,2.43,2.34,14.21,1.3200999999999998
+modernbert_base,medcase,strict,363,0.86,1.93,1.93,13.28,1.2479
+modernbert_base,medcase,strict_unnamed,259,0.62,1.47,1.62,13.05,1.2734
+modernbert_base,s2d,all,200,2.97,7.5,2.5,35.7,1.676
+modernbert_spmtd,heldout,all,300,97.6,99.87,37.53,79.47,9.802
+modernbert_spmtd,reworded,all,300,80.93,93.87,37.13,85.27,7.529299999999999
+modernbert_spmtd,notes,all,490,53.92,65.76,35.76,82.04,3.8727
+modernbert_spmtd,medcase,all,428,1.23,2.48,2.24,15.47,1.2084000000000001
+modernbert_spmtd,medcase,strict,363,1.12,2.2,2.26,15.59,1.1758
+modernbert_spmtd,medcase,strict_unnamed,259,1.0,1.93,2.47,16.29,1.1806999999999999
+modernbert_spmtd,s2d,all,200,9.26,22.6,4.1,42.4,2.3890000000000002
+roberta_base,heldout,all,300,97.57,99.87,31.2,74.2,9.798
+roberta_base,reworded,all,300,90.93,97.07,30.33,76.0,9.5047
+roberta_base,notes,all,490,82.13,91.47,33.71,81.43,7.7698
+roberta_base,medcase,all,428,2.31,6.64,5.05,21.45,2.0603
+roberta_base,medcase,strict,363,2.45,6.67,5.12,22.15,2.0242
+roberta_base,medcase,strict_unnamed,259,2.47,6.18,5.95,24.32,1.9907
+roberta_base,s2d,all,200,7.21,20.6,8.1,37.5,3.3080000000000003
+roberta_spmtd,heldout,all,300,97.4,99.73,30.6,73.47,9.764
+roberta_spmtd,reworded,all,300,94.9,99.27,30.47,76.93,9.732000000000001
+roberta_spmtd,notes,all,490,82.55,92.98,36.49,81.43,7.5576
+roberta_spmtd,medcase,all,428,2.3,6.64,4.35,19.25,1.9612
+roberta_spmtd,medcase,strict,363,2.38,6.67,4.08,19.45,1.9449
+roberta_spmtd,medcase,strict_unnamed,259,2.34,5.95,4.56,20.77,1.9528999999999999
+roberta_spmtd,s2d,all,200,12.0,39.4,6.0,46.2,4.34

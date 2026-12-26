@@ -1,0 +1,429 @@
+pmcid,published_diagnosis,ddxplus_label,tier,reason,text_names_diagnosis
+PMC8117822,tuberculosis,Tuberculosis,strict,,True
+PMC3063237,Tuberculosis,Tuberculosis,strict,,False
+PMC8280531,Tuberculosis,Tuberculosis,strict,,False
+PMC6526463,multiple primary lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC7797905,Sarcoidosis,Sarcoidosis,strict,,False
+PMC5304557,Myocarditis,Myocarditis,strict,,False
+PMC8365578,sarcoidosis,Sarcoidosis,strict,,False
+PMC9673597,sarcoidosis,Sarcoidosis,strict,,False
+PMC9346174,LargeCellLungCarcinoma,Pulmonary neoplasm,strict,,False
+PMC9361461,Giant cell myocarditis,Myocarditis,broad,rare histological subtype,True
+PMC10569891,tuberculosis,Tuberculosis,strict,,False
+PMC11317618,ConstrictivePericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,False
+PMC8966323,lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC11836510,sarcoidosis,Sarcoidosis,strict,,False
+PMC9040105,Pulmonary embolism,Pulmonary embolism,strict,,True
+PMC11461979,Tuberculosis,Tuberculosis,strict,,True
+PMC4061437,Tuberculosis,Tuberculosis,strict,,False
+PMC10186573,Systemic lupus erythematosus,SLE,strict,,False
+PMC11964708,Tuberculosis,Tuberculosis,strict,,True
+PMC11556488,Guillain-Barré syndrome,Guillain-Barré syndrome,strict,,False
+PMC2729485,Sarcoidosis,Sarcoidosis,strict,,False
+PMC4719290,tuberculosis,Tuberculosis,strict,,True
+PMC5552382,lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC6151222,sarcoidosis,Sarcoidosis,strict,,False
+PMC9536292,myocardial infarction,Possible NSTEMI / STEMI,broad,presents as arrhythmia storm in long-QT syndrome,False
+PMC6192136,Tuberculosis,Tuberculosis,strict,,False
+PMC9943934,Sarcoidosis,Sarcoidosis,strict,,True
+PMC5226203,Sarcoidosis,Sarcoidosis,strict,,False
+PMC3318266,Sarcoidosis,Sarcoidosis,strict,,True
+PMC5975450,tuberculosis,Tuberculosis,strict,,False
+PMC11137354,tuberculosis,Tuberculosis,strict,,False
+PMC4147878,tuberculosis,Tuberculosis,strict,,True
+PMC7928094,Disseminated tuberculosis,Tuberculosis,broad,disseminated form,False
+PMC10417309,Sarcoidosis,Sarcoidosis,strict,,False
+PMC10656752,Constrictive pericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,False
+PMC8987893,Tuberculosis,Tuberculosis,strict,,False
+PMC4918473,lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC11513256,Boerhaaves syndrome,Boerhaave,strict,,False
+PMC2267472,tuberculosis,Tuberculosis,strict,,True
+PMC2933633,Primary HIV infection,HIV (initial infection),strict,,False
+PMC11874434,tuberculosis,Tuberculosis,strict,,False
+PMC4010036,Boerhaave's syndrome,Boerhaave,strict,,False
+PMC6170962,sarcoidosis,Sarcoidosis,strict,,False
+PMC4008442,sarcoidosis,Sarcoidosis,strict,,False
+PMC3853164,Systemic lupus erythematosus,SLE,strict,,True
+PMC3564269,Systemic lupus erythematosus,SLE,strict,,False
+PMC10098425,Influenza A H1N1,Influenza,strict,,False
+PMC6610690,lung cancer,Pulmonary neoplasm,strict,,False
+PMC11913527,Asthma,Bronchospasm / acute asthma exacerbation,strict,,False
+PMC5464511,Pernicious anemia,Anemia,strict,,True
+PMC4326367,Tuberculosis,Tuberculosis,strict,,True
+PMC11367847,Metastatic lung adenocarcinoma,Pulmonary neoplasm,strict,,True
+PMC9991574,small cell lung carcinoma,Pulmonary neoplasm,strict,,False
+PMC7492119,sarcoidosis,Sarcoidosis,strict,,False
+PMC8189305,squamous cell lung cancer,Pulmonary neoplasm,strict,,False
+PMC6180869,Tuberculosis,Tuberculosis,strict,,False
+PMC10476476,Metastatic small cell lung carcinoma,Pulmonary neoplasm,strict,,True
+PMC11087896,SmallCellLungCancer,Pulmonary neoplasm,strict,,False
+PMC7850611,CardiacSarcoidosis,Sarcoidosis,broad,heart-only sarcoidosis,False
+PMC5061085,Sarcoidosis,Sarcoidosis,strict,,False
+PMC4664928,Guillain–Barré syndrome,Guillain-Barré syndrome,strict,,False
+PMC2777903,systemic lupus erythematosus,SLE,strict,,False
+PMC11403156,Lymphocytic myocarditis,Myocarditis,strict,,True
+PMC4559180,Food-dependent exercise-induced anaphylaxis,Anaphylaxis,strict,,False
+PMC10442472,tuberculosis,Tuberculosis,strict,,False
+PMC11154798,Sarcoidosis,Sarcoidosis,strict,,False
+PMC7550182,pulmonary embolism,Pulmonary embolism,strict,,False
+PMC3540650,sarcoidosis,Sarcoidosis,strict,,True
+PMC4434215,Tuberculosis,Tuberculosis,strict,,True
+PMC9766854,sarcoidosis,Sarcoidosis,strict,,False
+PMC8743871,giant cell myocarditis,Myocarditis,broad,rare histological subtype,True
+PMC4765066,Negative pressure pulmonary edema,Acute pulmonary edema,broad,negative-pressure oedema after anaesthesia,False
+PMC5782485,Pulmonary embolism,Pulmonary embolism,strict,,False
+PMC3943267,Sarcoidosis,Sarcoidosis,strict,,False
+PMC11419780,Constrictive pericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,True
+PMC10643320,tuberculosis,Tuberculosis,strict,,True
+PMC8956921,Tuberculosis,Tuberculosis,strict,,True
+PMC5903203,pulmonary embolism,Pulmonary embolism,strict,,False
+PMC7580750,tuberculosis,Tuberculosis,strict,,False
+PMC7026804,sarcoidosis,Sarcoidosis,strict,,False
+PMC2803804,tuberculosis,Tuberculosis,strict,,True
+PMC2916915,Lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC6247667,sarcoidosis,Sarcoidosis,strict,,False
+PMC5337757,tuberculosis,Tuberculosis,strict,,True
+PMC2929622,lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC10512490,Constrictive pericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,False
+PMC6089125,giant cell myocarditis,Myocarditis,broad,rare histological subtype,False
+PMC8610722,acute HIV infection,HIV (initial infection),strict,,False
+PMC7178622,pulmonary embolism,Pulmonary embolism,strict,,True
+PMC11788734,Tuberculosis,Tuberculosis,strict,,True
+PMC10985937,synchronous double primary lung cancer,Pulmonary neoplasm,strict,,True
+PMC11615575,Myasthenia gravis,Myasthenia gravis,strict,,False
+PMC9452792,Systemic lupus erythematosus,SLE,strict,,False
+PMC7372148,Sarcoidosis,Sarcoidosis,strict,,False
+PMC6753395,Tuberculosis,Tuberculosis,strict,,False
+PMC11718392,Myocarditis,Myocarditis,strict,,False
+PMC5024499,sarcoidosis,Sarcoidosis,strict,,False
+PMC8425102,Food-dependent exercise-induced anaphylaxis,Anaphylaxis,strict,,False
+PMC8603053,sarcoidosis,Sarcoidosis,strict,,True
+PMC10143379,systemic lupus erythematosus,SLE,strict,,False
+PMC6928534,AutoimmuneHemolyticAnemia,Anemia,broad,"hemolytic anemia, not the common form",True
+PMC7891283,myocarditis,Myocarditis,strict,,True
+PMC10139807,Disseminated tuberculosis,Tuberculosis,broad,disseminated form,False
+PMC9906880,Iron deficiency anemia,Anemia,strict,,True
+PMC10062311,Guillain-Barre syndrome,Guillain-Barré syndrome,strict,,False
+PMC4008396,Constrictive pericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,False
+PMC8299085,iron deficiency anemia,Anemia,strict,,True
+PMC7219359,myocarditis,Myocarditis,strict,,False
+PMC9845990,Boerhaave syndrome,Boerhaave,strict,,True
+PMC4603591,sarcoidosis,Sarcoidosis,strict,,False
+PMC4370030,miliary tuberculosis,Tuberculosis,broad,disseminated form,False
+PMC9127846,tuberculosis,Tuberculosis,strict,,False
+PMC11249445,Non-small-cell lung adenocarcinoma,Pulmonary neoplasm,strict,,True
+PMC4350959,pulmonary embolism,Pulmonary embolism,strict,,False
+PMC9552989,Guillain–Barre syndrome,Guillain-Barré syndrome,strict,,False
+PMC10173049,severe asthma,Bronchospasm / acute asthma exacerbation,strict,,True
+PMC6546344,Pancreatic neuroendocrine tumor,Pancreatic neoplasm,broad,"neuroendocrine tumour, different presentation",False
+PMC8407484,Sarcoidosis,Sarcoidosis,strict,,False
+PMC9295690,Giant cell myocarditis,Myocarditis,broad,rare histological subtype,False
+PMC9422224,lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC3357531,tuberculosis,Tuberculosis,strict,,False
+PMC9664397,Eosinophilic myocarditis,Myocarditis,broad,rare histological subtype,True
+PMC4090539,tuberculosis,Tuberculosis,strict,,False
+PMC10943901,myocarditis,Myocarditis,strict,,False
+PMC10791562,Tuberculosis,Tuberculosis,strict,,False
+PMC11858700,Pulmonary embolism,Pulmonary embolism,strict,,False
+PMC3917420,MyastheniaGravis,Myasthenia gravis,strict,,False
+PMC3939335,sarcoidosis,Sarcoidosis,strict,,False
+PMC4696936,Pernicious anemia,Anemia,strict,,True
+PMC9124143,tuberculosis,Tuberculosis,strict,,False
+PMC6101517,MyastheniaGravis,Myasthenia gravis,strict,,False
+PMC9848806,systemic lupus erythematosus,SLE,strict,,False
+PMC8053279,sarcoidosis,Sarcoidosis,strict,,False
+PMC9949802,Tuberculosis,Tuberculosis,strict,,True
+PMC8488362,lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC11077174,Disseminated tuberculosis,Tuberculosis,broad,disseminated form,True
+PMC11483617,Acute myocardial infarction,Possible NSTEMI / STEMI,strict,,True
+PMC3932721,Sarcoidosis,Sarcoidosis,strict,,False
+PMC6159193,Tuberculosis,Tuberculosis,strict,,True
+PMC6630184,Cardiac sarcoidosis,Sarcoidosis,broad,heart-only sarcoidosis,True
+PMC9649300,systemic lupus erythematosus,SLE,strict,,False
+PMC3621155,Guillain-Barré syndrome,Guillain-Barré syndrome,strict,,False
+PMC7399731,Guillain–Barré syndrome,Guillain-Barré syndrome,strict,,False
+PMC11075505,Pulmonary embolism,Pulmonary embolism,strict,,False
+PMC11087900,Sarcoidosis,Sarcoidosis,strict,,False
+PMC7817231,Tuberculosis,Tuberculosis,strict,,True
+PMC4821339,Sarcoidosis,Sarcoidosis,strict,,False
+PMC3572648,Guillain-Barre syndrome,Guillain-Barré syndrome,strict,,False
+PMC7752423,sarcoidosis,Sarcoidosis,strict,,False
+PMC6642474,Guillain-Barré syndrome,Guillain-Barré syndrome,strict,,False
+PMC6397472,Myasthenia gravis,Myasthenia gravis,strict,,True
+PMC7493242,sarcoidosis,Sarcoidosis,strict,,False
+PMC11337001,Cardiac sarcoidosis,Sarcoidosis,broad,heart-only sarcoidosis,True
+PMC6855035,Tuberculosis,Tuberculosis,strict,,True
+PMC11270185,sarcoidosis,Sarcoidosis,strict,,False
+PMC4707795,sarcoidosis,Sarcoidosis,strict,,False
+PMC6962652,influenza-associated retinitis,Influenza,broad,eye complication of influenza,True
+PMC11831981,Peri-inguinal hernia,Inguinal hernia,broad,"abscess-like collection near the groin, not an inguinal hernia",False
+PMC2241629,sarcoidosis,Sarcoidosis,strict,,False
+PMC7569431,sarcoidosis,Sarcoidosis,strict,,False
+PMC6926249,Constrictive pericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,True
+PMC11527729,systemic lupus erythematosus,SLE,strict,,True
+PMC10714326,sarcoidosis,Sarcoidosis,strict,,False
+PMC5993520,Sarcoidosis,Sarcoidosis,strict,,False
+PMC4793133,non-small-cell lung carcinoma,Pulmonary neoplasm,strict,,False
+PMC11794043,Myocardial infarction with nonobstructive coronary arteries,Possible NSTEMI / STEMI,strict,,True
+PMC10073084,Lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC11288722,Sarcoidosis,Sarcoidosis,strict,,False
+PMC6301890,sarcoidosis,Sarcoidosis,strict,,False
+PMC11963364,Pernicious anemia,Anemia,strict,,True
+PMC6945635,Oral mite anaphylaxis,Anaphylaxis,strict,,False
+PMC6293179,lymphocytic myocarditis,Myocarditis,strict,,True
+PMC9249796,PancreaticAdenocarcinoma,Pancreatic neoplasm,strict,,True
+PMC11327702,Tuberculosis,Tuberculosis,strict,,False
+PMC10485954,Ocular myasthenia gravis,Myasthenia gravis,broad,eye-only form,False
+PMC10832481,tuberculosis,Tuberculosis,strict,,False
+PMC8557417,Sarcoidosis,Sarcoidosis,strict,,True
+PMC4633558,Sarcoidosis,Sarcoidosis,strict,,False
+PMC10982020,systemic lupus erythematosus,SLE,strict,,False
+PMC10533384,systemic lupus erythematosus,SLE,strict,,False
+PMC3546444,tuberculosis,Tuberculosis,strict,,False
+PMC11352080,myasthenia gravis,Myasthenia gravis,strict,,False
+PMC10641295,Systemic lupus erythematosus,SLE,strict,,False
+PMC3457605,systemic lupus erythematosus,SLE,strict,,True
+PMC3540649,small-cell lung carcinoma,Pulmonary neoplasm,strict,,False
+PMC10753747,Pancreatic adenocarcinoma,Pancreatic neoplasm,strict,,False
+PMC8819635,Myocarditis,Myocarditis,strict,,False
+PMC5343125,Influenza-associated encephalopathy,Influenza,broad,brain complication of influenza,True
+PMC8159194,Metastatic lung adenocarcinoma,Pulmonary neoplasm,strict,,True
+PMC8933634,Pulmonary embolism,Pulmonary embolism,strict,,False
+PMC4677012,Tuberculosis,Tuberculosis,strict,,True
+PMC3635225,sarcoidosis,Sarcoidosis,strict,,False
+PMC6322055,Sarcoidosis,Sarcoidosis,strict,,False
+PMC9900237,lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC11992380,Sarcoidosis,Sarcoidosis,strict,,False
+PMC3443668,Sarcoidosis,Sarcoidosis,strict,,False
+PMC11220453,Pulmonary tuberculosis,Tuberculosis,strict,,False
+PMC5118515,tuberculosis,Tuberculosis,strict,,False
+PMC6814957,pulmonary embolism,Pulmonary embolism,strict,,False
+PMC7492107,Sarcoidosis,Sarcoidosis,strict,,False
+PMC7501889,Lymphocytic myocarditis,Myocarditis,strict,,False
+PMC9273146,sarcoidosis,Sarcoidosis,strict,,False
+PMC10092404,tuberculosis,Tuberculosis,strict,,True
+PMC8558788,Systemic lupus erythematosus,SLE,strict,,True
+PMC3872662,Lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC10455431,MyastheniaGravis,Myasthenia gravis,strict,,False
+PMC10451110,Tuberculosis,Tuberculosis,strict,,True
+PMC6902631,tuberculosis,Tuberculosis,strict,,False
+PMC6819289,Constrictive pericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,False
+PMC6379930,PulmonaryEmbolism,Pulmonary embolism,strict,,False
+PMC2783069,Tuberculosis,Tuberculosis,strict,,True
+PMC11211088,Systemic lupus erythematosus,SLE,strict,,False
+PMC9250935,fulminant myocarditis,Myocarditis,strict,,False
+PMC4618331,Sarcoidosis,Sarcoidosis,strict,,False
+PMC4015283,sarcoidosis,Sarcoidosis,strict,,True
+PMC4241250,Sarcoidosis,Sarcoidosis,strict,,False
+PMC5554880,BRAF-mutated lung adenocarcinoma,Pulmonary neoplasm,strict,,True
+PMC7844927,Pulmonary embolism,Pulmonary embolism,strict,,True
+PMC6738145,sarcoidosis,Sarcoidosis,strict,,True
+PMC10018382,Pulmonary embolism,Pulmonary embolism,strict,,False
+PMC7665409,Pulmonary embolism,Pulmonary embolism,strict,,False
+PMC6509926,Cardiac sarcoidosis,Sarcoidosis,broad,heart-only sarcoidosis,False
+PMC3420763,systemic lupus erythematosus,SLE,strict,,False
+PMC7481816,sarcoidosis,Sarcoidosis,strict,,True
+PMC10533657,Eosinophilic myocarditis,Myocarditis,broad,rare histological subtype,False
+PMC10924477,Tuberculosis,Tuberculosis,strict,,True
+PMC7364792,systemic lupus erythematosus,SLE,strict,,False
+PMC5337460,Eosinophilic myocarditis,Myocarditis,broad,rare histological subtype,False
+PMC9981568,LungAdenocarcinoma,Pulmonary neoplasm,strict,,True
+PMC3917520,Sarcoidosis,Sarcoidosis,strict,,False
+PMC7857364,Sarcoidosis,Sarcoidosis,strict,,True
+PMC8349041,BoerhaaveSyndrome,Boerhaave,strict,,False
+PMC9441057,sarcoidosis,Sarcoidosis,strict,,False
+PMC11416470,sarcoidosis,Sarcoidosis,strict,,False
+PMC3883344,sarcoidosis,Sarcoidosis,strict,,False
+PMC3335710,Tuberculosis,Tuberculosis,strict,,False
+PMC5634428,disseminated tuberculosis,Tuberculosis,broad,disseminated form,True
+PMC9699644,tuberculosis,Tuberculosis,strict,,True
+PMC11831983,Myasthenia gravis,Myasthenia gravis,strict,,False
+PMC6586773,Pneumonic-type lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC9753548,Cardiac sarcoidosis,Sarcoidosis,broad,heart-only sarcoidosis,False
+PMC4630465,Tuberculosis,Tuberculosis,strict,,False
+PMC10477040,eosinophilic myocarditis,Myocarditis,broad,rare histological subtype,False
+PMC3284537,Guillain–Barré syndrome,Guillain-Barré syndrome,strict,,False
+PMC8142808,Cardiogenic pulmonary edema,Acute pulmonary edema,strict,,False
+PMC3538444,tuberculosis,Tuberculosis,strict,,False
+PMC10333629,PulmonaryThromboembolism,Pulmonary embolism,strict,,False
+PMC10500413,Pulmonary embolism,Pulmonary embolism,strict,,True
+PMC10220461,lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC6760357,Sarcoidosis,Sarcoidosis,strict,,False
+PMC9118862,sarcoidosis,Sarcoidosis,strict,,False
+PMC10033794,acute viral myocarditis,Myocarditis,strict,,False
+PMC4677431,Sarcoidosis,Sarcoidosis,strict,,False
+PMC3148447,MyastheniaGravis,Myasthenia gravis,strict,,False
+PMC3266186,tuberculosis,Tuberculosis,strict,,True
+PMC10092391,Tuberculosis,Tuberculosis,strict,,True
+PMC6658020,Pancreatic neuroendocrine tumor,Pancreatic neoplasm,broad,"neuroendocrine tumour, different presentation",False
+PMC3999027,Systemic lupus erythematosus,SLE,strict,,False
+PMC6593933,tuberculosis,Tuberculosis,strict,,False
+PMC4217363,Tuberculosis,Tuberculosis,strict,,True
+PMC11545605,SystemicLupusErythematosus,SLE,strict,,True
+PMC3972869,Small cell lung cancer,Pulmonary neoplasm,strict,,False
+PMC5468531,Sarcoidosis,Sarcoidosis,strict,,False
+PMC10362120,Lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC4329767,Myocarditis,Myocarditis,strict,,False
+PMC4590208,Sarcoidosis,Sarcoidosis,strict,,False
+PMC6186763,Guillain-Barré syndrome,Guillain-Barré syndrome,strict,,False
+PMC10866263,sarcoidosis,Sarcoidosis,strict,,False
+PMC4144080,Guillain-Barre syndrome,Guillain-Barré syndrome,strict,,False
+PMC6761344,Pancreatic adenocarcinoma,Pancreatic neoplasm,strict,,False
+PMC5040568,tuberculosis,Tuberculosis,strict,,False
+PMC4664920,tuberculosis,Tuberculosis,strict,,True
+PMC11954277,SMARCA4-deficient non-small cell lung cancer,Pulmonary neoplasm,strict,,True
+PMC5755411,Pancreatic carcinoma,Pancreatic neoplasm,strict,,False
+PMC7929862,Pertussis,Whooping cough,strict,,True
+PMC8337157,Guillain–Barré syndrome,Guillain-Barré syndrome,strict,,False
+PMC7869350,Non‐squamous non‐small cell lung cancer,Pulmonary neoplasm,strict,,True
+PMC5227136,chronic cluster headache,Cluster headache,strict,,True
+PMC7753091,Sarcoidosis,Sarcoidosis,strict,,True
+PMC8343961,Bronchospasm,Bronchospasm / acute asthma exacerbation,broad,bronchospasm under anaesthesia,False
+PMC2737791,sarcoidosis,Sarcoidosis,strict,,False
+PMC9881643,Pulmonary embolism,Pulmonary embolism,strict,,False
+PMC4651641,Influenza-related cardiomyopathy,Influenza,broad,heart complication of influenza,True
+PMC7674732,pancreatic adenocarcinoma,Pancreatic neoplasm,strict,,False
+PMC2769463,sarcoidosis,Sarcoidosis,strict,,False
+PMC11009456,systemic lupus erythematosus,SLE,strict,,False
+PMC5047021,Systemic lupus erythematosus,SLE,strict,,False
+PMC8518217,Myocarditis,Myocarditis,strict,,False
+PMC11724724,epiglottitis,Epiglottitis,strict,,False
+PMC6295019,pancreatic adenocarcinoma,Pancreatic neoplasm,strict,,False
+PMC8385041,Pancreatic ductal adenocarcinoma,Pancreatic neoplasm,strict,,False
+PMC9984676,Pulmonary embolism,Pulmonary embolism,strict,,True
+PMC8922707,Eosinophilic myocarditis,Myocarditis,broad,rare histological subtype,False
+PMC5601329,CardiacSarcoidosis,Sarcoidosis,broad,heart-only sarcoidosis,True
+PMC4864091,sarcoidosis,Sarcoidosis,strict,,False
+PMC8499682,systemic lupus erythematosus,SLE,strict,,False
+PMC5173514,Tuberculosis,Tuberculosis,strict,,True
+PMC6881614,Systemic lupus erythematosus,SLE,strict,,True
+PMC3150315,Sarcoidosis,Sarcoidosis,strict,,False
+PMC7672942,Bronchiectasis,Bronchiectasis,strict,,True
+PMC7528049,Sarcoidosis,Sarcoidosis,strict,,False
+PMC7583411,Tuberculosis,Tuberculosis,strict,,False
+PMC3978404,Constrictive pericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,False
+PMC7526995,tuberculosis,Tuberculosis,strict,,False
+PMC6478973,lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC7492121,pancreatic neuroendocrine tumor,Pancreatic neoplasm,broad,"neuroendocrine tumour, different presentation",False
+PMC11823840,tuberculosis,Tuberculosis,strict,,True
+PMC11839256,sarcoidosis,Sarcoidosis,strict,,True
+PMC7000954,myocarditis,Myocarditis,strict,,False
+PMC10170406,acute myocarditis,Myocarditis,strict,,False
+PMC2769331,Warm autoimmune hemolytic anemia,Anemia,broad,"hemolytic anemia, not the common form",True
+PMC5378861,Small-cell lung carcinoma,Pulmonary neoplasm,strict,,False
+PMC4962886,Tuberculosis,Tuberculosis,strict,,False
+PMC11057273,Sarcoidosis,Sarcoidosis,strict,,False
+PMC3975268,paroxysmal supraventricular tachycardia,PSVT,strict,,False
+PMC11311301,Boerhaave syndrome,Boerhaave,strict,,False
+PMC5925152,tuberculosis,Tuberculosis,strict,,True
+PMC9198268,Sarcoidosis,Sarcoidosis,strict,,False
+PMC7304538,Sarcoidosis,Sarcoidosis,strict,,False
+PMC10716349,Sarcoidosis,Sarcoidosis,strict,,False
+PMC10150548,Guillain–Barre syndrome,Guillain-Barré syndrome,strict,,False
+PMC7967007,Guillain–Barre syndrome,Guillain-Barré syndrome,strict,,False
+PMC9373953,Constrictive pericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,False
+PMC5006335,Sarcoidosis,Sarcoidosis,strict,,True
+PMC3018363,lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC11584688,sarcoidosis,Sarcoidosis,strict,,False
+PMC11732557,Tuberculosis,Tuberculosis,strict,,False
+PMC8424844,sarcoidosis,Sarcoidosis,strict,,False
+PMC5412839,tuberculosis,Tuberculosis,strict,,False
+PMC5845136,Eosinophilic myocarditis,Myocarditis,broad,rare histological subtype,False
+PMC6885758,PancreaticAdenocarcinoma,Pancreatic neoplasm,strict,,False
+PMC8046485,Tuberculosis,Tuberculosis,strict,,True
+PMC9171687,Tuberculosis,Tuberculosis,strict,,False
+PMC12004587,myasthenia gravis,Myasthenia gravis,strict,,True
+PMC8266439,tuberculosis,Tuberculosis,strict,,False
+PMC6304509,tuberculosis,Tuberculosis,strict,,False
+PMC7994781,Sarcoidosis,Sarcoidosis,strict,,False
+PMC3576736,Guillain-Barré syndrome,Guillain-Barré syndrome,strict,,False
+PMC9894337,Sarcoidosis,Sarcoidosis,strict,,False
+PMC8739668,myocarditis,Myocarditis,strict,,False
+PMC6939813,myocarditis,Myocarditis,strict,,True
+PMC8649120,Lung adenocarcinoma,Pulmonary neoplasm,strict,,False
+PMC9451592,myocarditis,Myocarditis,strict,,False
+PMC4842045,ureteroinguinal hernia,Inguinal hernia,broad,"transplant ureter in hernia, presents as renal obstruction",True
+PMC5634987,Systemic lupus erythematosus,SLE,strict,,True
+PMC2640407,small-cell lung carcinoma,Pulmonary neoplasm,strict,,False
+PMC8192818,sarcoidosis,Sarcoidosis,strict,,False
+PMC10630765,sarcoidosis,Sarcoidosis,strict,,False
+PMC4757920,sarcoidosis,Sarcoidosis,strict,,False
+PMC9446685,Constrictive pericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,False
+PMC3321533,small-cell lung cancer,Pulmonary neoplasm,strict,,False
+PMC5056274,severe iron-deficiency anemia,Anemia,strict,,True
+PMC10011055,Tuberculosis,Tuberculosis,strict,,True
+PMC11303656,Sarcoidosis,Sarcoidosis,strict,,False
+PMC6862359,sarcoidosis,Sarcoidosis,strict,,False
+PMC7793154,Primary spontaneous pneumothorax,Spontaneous pneumothorax,strict,,False
+PMC9759974,Tuberculosis,Tuberculosis,strict,,False
+PMC6426016,Sarcoidosis,Sarcoidosis,strict,,False
+PMC4454733,Constrictive pericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,False
+PMC11324270,synchronous multiple primary lung cancers,Pulmonary neoplasm,strict,,False
+PMC11270192,Guillain–Barré syndrome,Guillain-Barré syndrome,strict,,False
+PMC9402411,tuberculosis,Tuberculosis,strict,,True
+PMC3342731,Tuberculosis,Tuberculosis,strict,,True
+PMC11177179,Myasthenia gravis,Myasthenia gravis,strict,,False
+PMC5727565,Miliary tuberculosis,Tuberculosis,broad,disseminated form,True
+PMC6681595,Systemic lupus erythematosus,SLE,strict,,False
+PMC10173186,Boerhaave syndrome,Boerhaave,strict,,True
+PMC4207459,Sarcoidosis,Sarcoidosis,strict,,False
+PMC8383499,Aplastic anemia,Anemia,broad,aplastic anemia is a marrow failure syndrome,False
+PMC11325531,small cell lung cancer,Pulmonary neoplasm,strict,,False
+PMC6854222,Tuberculosis,Tuberculosis,strict,,True
+PMC7727897,Myocarditis,Myocarditis,strict,,True
+PMC7752396,sarcoidosis,Sarcoidosis,strict,,True
+PMC10720170,Sarcoidosis,Sarcoidosis,strict,,True
+PMC6630015,sarcoidosis,Sarcoidosis,strict,,False
+PMC7799209,fulminant myocarditis,Myocarditis,strict,,True
+PMC3492064,sarcoidosis,Sarcoidosis,strict,,False
+PMC11376169,miliary tuberculosis,Tuberculosis,broad,disseminated form,False
+PMC11567775,pulmonary embolism,Pulmonary embolism,strict,,False
+PMC5925957,Sarcoidosis,Sarcoidosis,strict,,False
+PMC11969212,sarcoidosis,Sarcoidosis,strict,,True
+PMC9231513,Sarcoidosis,Sarcoidosis,strict,,True
+PMC3058085,Constrictive pericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,False
+PMC1910601,sarcoidosis,Sarcoidosis,strict,,False
+PMC6914944,Anaphylaxis,Anaphylaxis,broad,anaphylaxis under anaesthesia,False
+PMC4074175,miliary tuberculosis,Tuberculosis,broad,disseminated form,False
+PMC6683567,non-small cell lung cancer,Pulmonary neoplasm,strict,,False
+PMC11411196,sarcoidosis,Sarcoidosis,strict,,False
+PMC7253884,sarcoidosis,Sarcoidosis,strict,,False
+PMC8213895,Tuberculosis,Tuberculosis,strict,,False
+PMC3949549,sarcoidosis,Sarcoidosis,strict,,False
+PMC11534639,pancreatic neuroendocrine tumor,Pancreatic neoplasm,broad,"neuroendocrine tumour, different presentation",False
+PMC2474850,Influenza-associated encephalopathy,Influenza,broad,brain complication of influenza,True
+PMC9017571,Pernicious anemia,Anemia,broad,presents as splenic problem; anemia already known,True
+PMC6925795,Sarcoidosis,Sarcoidosis,strict,,False
+PMC5740697,Pulmonary embolism,Pulmonary embolism,strict,,True
+PMC6774008,miliary tuberculosis,Tuberculosis,broad,disseminated form,True
+PMC4008355,myocardial infarction,Possible NSTEMI / STEMI,strict,,False
+PMC8059043,Sarcoidosis,Sarcoidosis,strict,,False
+PMC4969848,Boerhaave's syndrome,Boerhaave,strict,,False
+PMC9350514,Myasthenia gravis,Myasthenia gravis,strict,,False
+PMC4007743,Constrictive pericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,False
+PMC10697859,Tuberculosis,Tuberculosis,strict,,True
+PMC7465737,Sarcoidosis,Sarcoidosis,strict,,False
+PMC5069849,OvarianInguinalHernia,Inguinal hernia,broad,"ovary in hernia, presents as acute abdomen",False
+PMC8901357,SystemicLupusErythematosus,SLE,strict,,True
+PMC10645601,Pulmonary embolism,Pulmonary embolism,strict,,True
+PMC10141456,eosinophilic myocarditis,Myocarditis,broad,rare histological subtype,False
+PMC11877825,Systemic lupus erythematosus,SLE,strict,,True
+PMC7812477,pancreatic adenocarcinoma,Pancreatic neoplasm,strict,,False
+PMC7106905,Small-cell lung cancer,Pulmonary neoplasm,strict,,False
+PMC9214780,Constrictive pericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,False
+PMC8265008,tuberculosis,Tuberculosis,strict,,False
+PMC3753745,tuberculosis,Tuberculosis,strict,,True
+PMC6636569,tuberculosis,Tuberculosis,strict,,True
+PMC7039246,Tuberculosis,Tuberculosis,strict,,False
+PMC3401823,Negative pressure pulmonary edema,Acute pulmonary edema,broad,negative-pressure oedema after anaesthesia,False
+PMC9723664,myocarditis,Myocarditis,strict,,False
+PMC5709946,Primary HIV infection,HIV (initial infection),strict,,False
+PMC6174834,MiliaryTuberculosis,Tuberculosis,broad,disseminated form,False
+PMC9499434,sarcoidosis,Sarcoidosis,strict,,False
+PMC10118356,Sarcoidosis,Sarcoidosis,strict,,True
+PMC4435387,ConstrictivePericarditis,Pericarditis,broad,chronic constrictive form; DDXPlus describes acute pericarditis,False
+PMC10652052,negative pressure pulmonary edema,Acute pulmonary edema,broad,negative-pressure oedema after anaesthesia,False
+PMC11566477,myocarditis,Myocarditis,strict,,False
+PMC5838939,Disseminated tuberculosis,Tuberculosis,broad,disseminated form,True
+PMC11372580,tuberculosis,Tuberculosis,strict,,False
+PMC3655508,tuberculosis,Tuberculosis,strict,,True

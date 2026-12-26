@@ -1,0 +1,15 @@
+W1224 23:14:55.198000 18856 site-packages\torch\utils\_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1224 23:14:55.259000 18856 site-packages\torch\utils\_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at emilyalsentzer/Bio_Discharge_Summary_BERT and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+bdsbert_spmtd_2024 {'epoch': 0, 'train': 0.21151, 'val': 0.11801, 'F1': 86.81, 'min': 4.2} GPU reserved peak 3.9 GB
+bdsbert_spmtd_2024 {'epoch': 1, 'train': 0.09961, 'val': 0.07476, 'F1': 92.41, 'min': 8.3} GPU reserved peak 3.9 GB
+bdsbert_spmtd_2024 {'epoch': 2, 'train': 0.07055, 'val': 0.05677, 'F1': 94.4, 'min': 12.6} GPU reserved peak 3.9 GB
+bdsbert_spmtd_2024 {'epoch': 3, 'train': 0.05534, 'val': 0.04599, 'F1': 95.33, 'min': 16.9} GPU reserved peak 3.9 GB
+bdsbert_spmtd_2024 {'epoch': 4, 'train': 0.04598, 'val': 0.04046, 'F1': 95.83, 'min': 21.1} GPU reserved peak 3.9 GB
+bdsbert_spmtd_2024 {'epoch': 5, 'train': 0.03974, 'val': 0.03585, 'F1': 96.3, 'min': 25.3} GPU reserved peak 3.9 GB
+bdsbert_spmtd_2024 {'epoch': 6, 'train': 0.03503, 'val': 0.03196, 'F1': 96.64, 'min': 29.5} GPU reserved peak 3.9 GB
+bdsbert_spmtd_2024 {'epoch': 7, 'train': 0.03122, 'val': 0.03043, 'F1': 96.79, 'min': 33.6} GPU reserved peak 3.9 GB
+bdsbert_spmtd_2024 {'epoch': 8, 'train': 0.02788, 'val': 0.02909, 'F1': 97.1, 'min': 37.8} GPU reserved peak 3.9 GB
+bdsbert_spmtd_2024 {'epoch': 9, 'train': 0.02522, 'val': 0.02744, 'F1': 97.09, 'min': 41.9} GPU reserved peak 3.9 GB
+FINISHED bdsbert_spmtd_2024 97.12 84.1

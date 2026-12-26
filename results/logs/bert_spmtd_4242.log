@@ -1,0 +1,16 @@
+W1225 06:00:59.372000 13824 site-packages\torch\utils\_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1225 06:00:59.425000 13824 site-packages\torch\utils\_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at google-bert/bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Token indices sequence length is longer than the specified maximum sequence length for this model (529 > 512). Running this sequence through the model will result in indexing errors
+bert_spmtd_4242 {'epoch': 0, 'train': 0.2093, 'val': 0.1158, 'F1': 85.24, 'min': 4.2} GPU reserved peak 3.9 GB
+bert_spmtd_4242 {'epoch': 1, 'train': 0.096, 'val': 0.07173, 'F1': 92.7, 'min': 8.3} GPU reserved peak 4.0 GB
+bert_spmtd_4242 {'epoch': 2, 'train': 0.06703, 'val': 0.05385, 'F1': 94.87, 'min': 12.4} GPU reserved peak 4.0 GB
+bert_spmtd_4242 {'epoch': 3, 'train': 0.05229, 'val': 0.043, 'F1': 95.84, 'min': 16.5} GPU reserved peak 4.0 GB
+bert_spmtd_4242 {'epoch': 4, 'train': 0.04323, 'val': 0.03765, 'F1': 96.13, 'min': 20.7} GPU reserved peak 4.0 GB
+bert_spmtd_4242 {'epoch': 5, 'train': 0.03738, 'val': 0.0323, 'F1': 96.74, 'min': 24.8} GPU reserved peak 4.0 GB
+bert_spmtd_4242 {'epoch': 6, 'train': 0.03278, 'val': 0.03089, 'F1': 96.83, 'min': 28.9} GPU reserved peak 4.0 GB
+bert_spmtd_4242 {'epoch': 7, 'train': 0.02895, 'val': 0.02861, 'F1': 97.09, 'min': 33.1} GPU reserved peak 4.0 GB
+bert_spmtd_4242 {'epoch': 8, 'train': 0.02583, 'val': 0.02682, 'F1': 97.15, 'min': 37.2} GPU reserved peak 4.0 GB
+bert_spmtd_4242 {'epoch': 9, 'train': 0.02329, 'val': 0.02676, 'F1': 97.25, 'min': 41.3} GPU reserved peak 4.0 GB
+FINISHED bert_spmtd_4242 97.11 88.35

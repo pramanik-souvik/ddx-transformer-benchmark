@@ -1,0 +1,73 @@
+  zeroshot heldout 50/300 1.7s
+  zeroshot heldout 100/300 1.5s
+  zeroshot heldout 150/300 1.6s
+  zeroshot heldout 200/300 1.7s
+  zeroshot heldout 250/300 1.6s
+zeroshot heldout {'F1': 31.62, 'GTD': 87.67, 'top1': 53.67, 'top5': 81.67, 'DDsize': 9.82} failed 0 invalid 33
+  zeroshot reworded 50/300 31.4s
+  zeroshot reworded 100/300 0.8s
+  zeroshot reworded 150/300 1.6s
+  zeroshot reworded 200/300 30.7s
+  zeroshot reworded 250/300 1.6s
+zeroshot reworded {'F1': 30.89, 'GTD': 87.33, 'top1': 54.0, 'top5': 80.67, 'DDsize': 9.72} failed 0 invalid 62
+  zeroshot notes 50/490 1.3s
+  zeroshot notes 100/490 1.7s
+  zeroshot notes 150/490 1.4s
+  zeroshot notes 200/490 1.5s
+  zeroshot notes 250/490 1.4s
+  zeroshot notes 300/490 1.6s
+  zeroshot notes 350/490 1.4s
+  zeroshot notes 400/490 30.6s
+  zeroshot notes 450/490 1.5s
+zeroshot notes {'F1': 30.88, 'GTD': 85.31, 'top1': 57.35, 'top5': 78.78, 'DDsize': 9.66} failed 0 invalid 88
+zeroshot heldout {'F1': 31.62, 'GTD': 87.67, 'top1': 53.67, 'top5': 81.67, 'DDsize': 9.82} failed 0 invalid 33
+zeroshot reworded {'F1': 30.89, 'GTD': 87.33, 'top1': 54.0, 'top5': 80.67, 'DDsize': 9.72} failed 0 invalid 62
+zeroshot notes {'F1': 30.88, 'GTD': 85.31, 'top1': 57.35, 'top5': 78.78, 'DDsize': 9.66} failed 0 invalid 88
+  zeroshot medcase 50/428 1.6s
+  zeroshot medcase 100/428 1.7s
+  zeroshot medcase 150/428 1.8s
+  zeroshot medcase 200/428 1.7s
+  zeroshot medcase 250/428 1.5s
+  zeroshot medcase 300/428 2.3s
+  zeroshot medcase 350/428 1.6s
+  zeroshot medcase 400/428 1.8s
+zeroshot medcase {'F1': 19.94, 'GTD': 81.07, 'top1': 57.94, 'top5': 80.37, 'DDsize': 8.23} failed 0 invalid 661
+  zeroshot s2d 50/200 1.6s
+  zeroshot s2d 100/200 1.5s
+  zeroshot s2d 150/200 1.5s
+zeroshot s2d {'F1': 12.68, 'GTD': 68.0, 'top1': 48.5, 'top5': 66.0, 'DDsize': 9.88} failed 0 invalid 18
+  fewshot heldout 50/300 1.7s
+  fewshot heldout 100/300 30.8s
+  fewshot heldout 150/300 1.5s
+  fewshot heldout 200/300 1.8s
+  fewshot heldout 250/300 1.6s
+fewshot heldout {'F1': 36.03, 'GTD': 92.0, 'top1': 65.33, 'top5': 88.67, 'DDsize': 9.67} failed 0 invalid 89
+  fewshot reworded 50/300 1.7s
+  fewshot reworded 100/300 1.6s
+  fewshot reworded 150/300 1.7s
+  fewshot reworded 200/300 1.7s
+  fewshot reworded 250/300 1.6s
+fewshot reworded {'F1': 35.53, 'GTD': 91.67, 'top1': 62.67, 'top5': 86.67, 'DDsize': 9.59} failed 0 invalid 109
+  fewshot notes 50/490 1.5s
+  fewshot notes 100/490 1.4s
+  fewshot notes 150/490 1.5s
+  fewshot notes 200/490 30.1s
+  fewshot notes 250/490 1.4s
+  fewshot notes 300/490 1.6s
+  fewshot notes 350/490 1.5s
+  fewshot notes 400/490 1.6s
+  fewshot notes 450/490 1.5s
+fewshot notes {'F1': 35.09, 'GTD': 90.61, 'top1': 64.08, 'top5': 85.31, 'DDsize': 9.58} failed 0 invalid 188
+  fewshot medcase 50/428 1.6s
+  fewshot medcase 100/428 41.2s
+  fewshot medcase 150/428 1.6s
+  fewshot medcase 200/428 1.7s
+  fewshot medcase 250/428 1.5s
+  fewshot medcase 300/428 2.3s
+  fewshot medcase 350/428 1.8s
+  fewshot medcase 400/428 1.8s
+fewshot medcase {'F1': 29.76, 'GTD': 80.84, 'top1': 60.28, 'top5': 79.21, 'DDsize': 5.91} failed 0 invalid 1694
+  fewshot s2d 50/200 1.3s
+  fewshot s2d 100/200 1.5s
+  fewshot s2d 150/200 1.6s
+fewshot s2d {'F1': 15.19, 'GTD': 70.0, 'top1': 42.0, 'top5': 68.0, 'DDsize': 9.6} failed 0 invalid 69

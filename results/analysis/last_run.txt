@@ -1,0 +1,105 @@
+NOTE: with fewer than 3 seeds per arm, intervals understate seed variance.
+49 runs; seeds per cell: 2-3
+F1 (mean over seeds, validation threshold):
+set                  heldout   typo  terms  reworded  notes
+model        config                                        
+bcmodernbert base      97.62  92.39  94.47     73.09  62.10
+             spmtd     97.16  92.96  96.94     85.90  67.55
+bdsbert      base      97.34  93.52  93.92     81.07  77.08
+             mtd       97.24  93.20  97.17     80.33  77.99
+             sp        97.16  93.62  93.68     86.40  86.66
+             spmtd     97.24  93.74  97.08     85.35  82.17
+bert         base      97.31  93.51  93.96     82.47  81.84
+             mtd       97.40  93.74  97.26     84.52  83.04
+             soft      92.90  89.76  90.64     83.09  83.82
+             sp        97.30  93.48  94.42     92.78  87.89
+             spmtd     97.29  93.69  97.15     91.58  86.90
+deberta      base      97.28  94.14  94.34     88.50  75.26
+             spmtd     97.15  94.12  97.06     94.40  70.69
+distilbert   base      97.13  92.63  93.87     83.37  69.80
+             mtd       97.10  92.79  97.06     83.86  74.50
+             sp        97.05  92.65  93.64     88.44  81.46
+             spmtd     97.06  92.94  96.96     90.49  83.85
+modernbert   base      97.42  91.54  93.93     61.04  49.18
+             spmtd     96.96  92.35  96.73     82.71  57.36
+roberta      base      97.34  94.77  94.70     90.21  84.27
+             mtd       97.25  94.83  97.18     90.20  82.28
+             sp        97.18  94.24  94.11     94.44  82.57
+             spmtd     97.18  94.57  97.08     94.58  82.99
+
+seen/unseen held-out F1:
+sub                   seen  unseen
+model        config               
+bcmodernbert base    99.26   97.19
+             spmtd   98.88   96.72
+bdsbert      base    99.10   96.88
+             mtd     99.15   96.74
+             sp      98.94   96.70
+             spmtd   99.15   96.74
+bert         base    99.12   96.84
+             mtd     99.08   96.98
+             soft    92.61   92.97
+             sp      99.16   96.82
+             spmtd   99.13   96.81
+deberta      base    98.95   96.84
+             spmtd   98.69   96.75
+distilbert   base    99.09   96.63
+             mtd     99.10   96.60
+             sp      98.98   96.54
+             spmtd   99.03   96.54
+modernbert   base    99.08   96.98
+             spmtd   98.59   96.54
+roberta      base    99.07   96.90
+             mtd     99.01   96.80
+             sp      98.95   96.72
+             spmtd   98.54   96.82
+
+significant after Holm (p<0.05):
+                      family                  a          b metric    diff      lo      hi  p_holm  seeds
+  model_vs_bert:base:heldout  bcmodernbert_base  bert_base     F1   0.323   0.198   0.463   0.020      2
+ model_vs_bert:spmtd:heldout   distilbert_spmtd bert_spmtd     F1  -0.210  -0.345  -0.080   0.040      2
+     model_vs_bert:base:typo  bcmodernbert_base  bert_base     F1  -1.098  -1.411  -0.789   0.020      2
+     model_vs_bert:base:typo       deberta_base  bert_base     F1   0.646   0.353   0.924   0.020      2
+     model_vs_bert:base:typo    distilbert_base  bert_base     F1  -0.883  -1.111  -0.617   0.020      3
+     model_vs_bert:base:typo    modernbert_base  bert_base     F1  -1.952  -2.485  -1.432   0.020      2
+     model_vs_bert:base:typo       roberta_base  bert_base     F1   1.283   0.925   1.623   0.020      2
+    model_vs_bert:spmtd:typo bcmodernbert_spmtd bert_spmtd     F1  -0.793  -1.350  -0.254   0.020      2
+    model_vs_bert:spmtd:typo   distilbert_spmtd bert_spmtd     F1  -0.815  -1.312  -0.332   0.020      2
+    model_vs_bert:spmtd:typo   modernbert_spmtd bert_spmtd     F1  -1.406  -1.874  -0.946   0.020      2
+    model_vs_bert:spmtd:typo      roberta_spmtd bert_spmtd     F1   0.816   0.441   1.168   0.020      2
+    model_vs_bert:base:terms  bcmodernbert_base  bert_base     F1   0.771   0.476   1.024   0.020      2
+    model_vs_bert:base:terms       deberta_base  bert_base     F1   0.632   0.355   1.012   0.020      2
+    model_vs_bert:base:terms       roberta_base  bert_base     F1   1.004   0.135   1.935   0.027      2
+   model_vs_bert:spmtd:terms   modernbert_spmtd bert_spmtd     F1  -0.385  -0.692  -0.137   0.020      2
+ model_vs_bert:base:reworded  bcmodernbert_base  bert_base     F1  -8.303 -10.331  -6.332   0.020      2
+ model_vs_bert:base:reworded       deberta_base  bert_base     F1   7.116   4.337   9.989   0.020      2
+ model_vs_bert:base:reworded    modernbert_base  bert_base     F1 -20.341 -22.313 -18.355   0.020      2
+ model_vs_bert:base:reworded       roberta_base  bert_base     F1   8.824   7.627  10.158   0.020      2
+model_vs_bert:spmtd:reworded bcmodernbert_spmtd bert_spmtd     F1  -5.985  -8.583  -3.493   0.020      2
+model_vs_bert:spmtd:reworded      bdsbert_spmtd bert_spmtd     F1  -6.534  -8.538  -4.584   0.020      2
+model_vs_bert:spmtd:reworded      deberta_spmtd bert_spmtd     F1   2.512   0.939   4.047   0.020      2
+model_vs_bert:spmtd:reworded   distilbert_spmtd bert_spmtd     F1  -1.399  -1.886  -0.905   0.020      2
+model_vs_bert:spmtd:reworded   modernbert_spmtd bert_spmtd     F1  -9.178  -9.740  -8.579   0.020      2
+model_vs_bert:spmtd:reworded      roberta_spmtd bert_spmtd     F1   2.693   2.321   3.073   0.020      2
+    model_vs_bert:base:notes  bcmodernbert_base  bert_base     F1 -17.303 -22.479 -12.026   0.020      2
+    model_vs_bert:base:notes       deberta_base  bert_base     F1  -4.144  -7.935  -0.498   0.040      2
+    model_vs_bert:base:notes    modernbert_base  bert_base     F1 -30.227 -39.351 -21.078   0.020      2
+    model_vs_bert:base:notes       roberta_base  bert_base     F1   4.861   3.163   6.785   0.020      2
+   model_vs_bert:spmtd:notes bcmodernbert_spmtd bert_spmtd     F1 -19.116 -27.079 -11.773   0.020      2
+   model_vs_bert:spmtd:notes      bdsbert_spmtd bert_spmtd     F1  -4.495  -6.754  -2.212   0.020      2
+   model_vs_bert:spmtd:notes      deberta_spmtd bert_spmtd     F1 -15.975 -21.009 -11.070   0.020      2
+   model_vs_bert:spmtd:notes   modernbert_spmtd bert_spmtd     F1 -29.305 -33.581 -24.733   0.020      2
+   model_vs_bert:spmtd:notes      roberta_spmtd bert_spmtd     F1  -3.674  -5.122  -2.073   0.020      2
+  model_vs_bert:base:medcase  bcmodernbert_base  bert_base   top5 -11.916 -20.929  -3.271   0.020      2
+  model_vs_bert:base:medcase       bdsbert_base  bert_base   top5  -8.411 -14.019  -3.210   0.020      2
+  model_vs_bert:base:medcase       deberta_base  bert_base   top5  -6.075 -10.981  -0.818   0.040      2
+  model_vs_bert:base:medcase    distilbert_base  bert_base   top5 -13.162 -21.507  -3.505   0.020      3
+  model_vs_bert:base:medcase    modernbert_base  bert_base   top5 -14.953 -22.196  -9.457   0.020      2
+  model_vs_bert:base:medcase       roberta_base  bert_base   top5  -7.360 -14.141  -1.168   0.040      2
+ model_vs_bert:spmtd:medcase bcmodernbert_spmtd bert_spmtd   top5 -14.836 -23.598  -5.841   0.020      2
+ model_vs_bert:spmtd:medcase      bdsbert_spmtd bert_spmtd   top5 -10.280 -14.141  -5.718   0.020      2
+ model_vs_bert:spmtd:medcase      deberta_spmtd bert_spmtd   top5 -13.435 -25.356  -0.935   0.027      2
+ model_vs_bert:spmtd:medcase   distilbert_spmtd bert_spmtd   top5 -11.916 -17.891  -5.841   0.020      2
+ model_vs_bert:spmtd:medcase   modernbert_spmtd bert_spmtd   top5 -15.654 -24.188  -7.588   0.020      2
+ model_vs_bert:spmtd:medcase      roberta_spmtd bert_spmtd   top5 -10.047 -18.347  -2.681   0.027      2
+     model_vs_bert:spmtd:s2d   distilbert_spmtd bert_spmtd   top5   9.250   3.000  14.500   0.040      2

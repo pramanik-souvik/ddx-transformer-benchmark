@@ -1,0 +1,15 @@
+W1225 11:47:16.161000 19552 site-packages\torch\utils\_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1225 11:47:16.219000 19552 site-packages\torch\utils\_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at answerdotai/ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+modernbert_spmtd_4242 {'epoch': 0, 'train': 0.10797, 'val': 0.05829, 'F1': 93.38, 'min': 8.1} GPU reserved peak 5.5 GB
+modernbert_spmtd_4242 {'epoch': 1, 'train': 0.05262, 'val': 0.04103, 'F1': 95.11, 'min': 16.2} GPU reserved peak 5.5 GB
+modernbert_spmtd_4242 {'epoch': 2, 'train': 0.04011, 'val': 0.03409, 'F1': 96.08, 'min': 24.4} GPU reserved peak 5.5 GB
+modernbert_spmtd_4242 {'epoch': 3, 'train': 0.03248, 'val': 0.03117, 'F1': 96.42, 'min': 32.5} GPU reserved peak 5.5 GB
+modernbert_spmtd_4242 {'epoch': 4, 'train': 0.02696, 'val': 0.03017, 'F1': 96.64, 'min': 40.6} GPU reserved peak 5.5 GB
+modernbert_spmtd_4242 {'epoch': 5, 'train': 0.02229, 'val': 0.027, 'F1': 96.85, 'min': 48.7} GPU reserved peak 5.5 GB
+modernbert_spmtd_4242 {'epoch': 6, 'train': 0.01825, 'val': 0.02516, 'F1': 97.17, 'min': 56.8} GPU reserved peak 5.5 GB
+modernbert_spmtd_4242 {'epoch': 7, 'train': 0.01509, 'val': 0.02569, 'F1': 97.29, 'min': 64.9} GPU reserved peak 5.5 GB
+modernbert_spmtd_4242 {'epoch': 8, 'train': 0.01252, 'val': 0.0239, 'F1': 97.34, 'min': 72.9} GPU reserved peak 5.5 GB
+modernbert_spmtd_4242 {'epoch': 9, 'train': 0.01045, 'val': 0.0252, 'F1': 97.34, 'min': 81.0} GPU reserved peak 5.5 GB
+FINISHED modernbert_spmtd_4242 97.19 82.23

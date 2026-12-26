@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+# downloaded or rebuilt data (see README)
+data/ddxplus/
+data/external/*.csv
+!data/external/*_labels.csv
+data/external/*.json
+data/processed/train.jsonl
+data/processed/val.jsonl
+data/processed/test.jsonl
+data/processed/test_sets.json
+results/encoders/
+manuscript/
+models/

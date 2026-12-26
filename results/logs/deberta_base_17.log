@@ -1,0 +1,15 @@
+W1222 04:58:07.684000 25640 site-packages\torch\utils\_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1222 04:58:07.733000 25640 site-packages\torch\utils\_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Some weights of DebertaV2ForSequenceClassification were not initialized from the model checkpoint at microsoft/deberta-v3-base and are newly initialized: ['classifier.bias', 'classifier.weight', 'pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+deberta_base_17 {'epoch': 0, 'train': 0.19255, 'val': 0.10008, 'F1': 88.69, 'min': 13.1} GPU reserved peak 6.4 GB
+deberta_base_17 {'epoch': 1, 'train': 0.08577, 'val': 0.06139, 'F1': 93.09, 'min': 26.1} GPU reserved peak 6.4 GB
+deberta_base_17 {'epoch': 2, 'train': 0.06251, 'val': 0.04628, 'F1': 94.78, 'min': 39.1} GPU reserved peak 6.4 GB
+deberta_base_17 {'epoch': 3, 'train': 0.05123, 'val': 0.04214, 'F1': 95.52, 'min': 52.1} GPU reserved peak 6.4 GB
+deberta_base_17 {'epoch': 4, 'train': 0.04428, 'val': 0.03825, 'F1': 95.63, 'min': 65.1} GPU reserved peak 6.4 GB
+deberta_base_17 {'epoch': 5, 'train': 0.03927, 'val': 0.03156, 'F1': 96.6, 'min': 78.2} GPU reserved peak 6.4 GB
+deberta_base_17 {'epoch': 6, 'train': 0.03514, 'val': 0.02972, 'F1': 96.83, 'min': 91.2} GPU reserved peak 6.4 GB
+deberta_base_17 {'epoch': 7, 'train': 0.03213, 'val': 0.02778, 'F1': 97.08, 'min': 104.2} GPU reserved peak 6.4 GB
+deberta_base_17 {'epoch': 8, 'train': 0.02922, 'val': 0.02649, 'F1': 97.23, 'min': 117.5} GPU reserved peak 6.4 GB
+deberta_base_17 {'epoch': 9, 'train': 0.02697, 'val': 0.02476, 'F1': 97.36, 'min': 130.4} GPU reserved peak 6.4 GB
+FINISHED deberta_base_17 97.41 89.63

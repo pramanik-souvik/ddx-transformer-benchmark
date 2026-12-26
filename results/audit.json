@@ -1,0 +1,35 @@
+{
+ "val": {
+  "n": 4818,
+  "exact_report_in_train": 37,
+  "same_evidence_set_in_train": 965
+ },
+ "test": {
+  "n": 4836,
+  "exact_report_in_train": 41,
+  "same_evidence_set_in_train": 994
+ },
+ "test_nearest_train_jaccard": {
+  "mean": 0.7929999828338623,
+  "median": 0.765,
+  "share>=0.7": 0.724,
+  "share>=0.8": 0.413,
+  "share>=0.9": 0.247,
+  "share>=1": 0.206
+ },
+ "copy_nearest_patient_sampleF1": 79.83,
+ "reference_ddx": {
+  "mean_size": 9.3,
+  "median": 8.0,
+  "max": 31.0,
+  "share_over_5": 0.656,
+  "gt_in_ddx": 100.0,
+  "gt_rank1": 69.71,
+  "gt_in_top5_by_reference_prob": 96.57,
+  "expected_top5_if_order_random": 64.84,
+  "min_prob": 0.0001,
+  "share_labels_prob_below_0_05": 0.272
+ },
+ "evidences_used_in_train": 223,
+ "report_lines_equal_evidences": true
+}

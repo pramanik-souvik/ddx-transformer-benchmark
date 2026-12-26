@@ -1,0 +1,3578 @@
+{
+ "E_55|pos": {
+  "source": "I feel pain in my [BODYPART].",
+  "slot": "BODYPART",
+  "train": [
+   "Pain is present in my [BODYPART].",
+   "My [BODYPART] is where I feel the pain.",
+   "I experience pain within my [BODYPART].",
+   "I have pain localized to my [BODYPART]."
+  ],
+  "heldout": [
+   "I feel pain specifically in my [BODYPART].",
+   "There's a discomfort in my [BODYPART].",
+   "The pain is located in my [BODYPART].",
+   "I feel a sensation of pain in my [BODYPART]."
+  ]
+ },
+ "E_55|neg": {
+  "source": "I do not feel pain anywhere.",
+  "slot": null,
+  "train": [
+   "I'm not experiencing any pain at all.",
+   "I don't feel any pain in any area.",
+   "I don't have pain in any location."
+  ],
+  "heldout": [
+   "There's no pain anywhere on my body.",
+   "There is no pain in any part of my body.",
+   "I have no sensation of pain anywhere."
+  ]
+ },
+ "E_53|pos": {
+  "source": "I feel pain.",
+  "slot": null,
+  "train": [
+   "I am in pain.",
+   "I suffer from pain.",
+   "I feel discomfort."
+  ],
+  "heldout": [
+   "I have pain.",
+   "Pain is present.",
+   "There's a sensation of pain.",
+   "I'm experiencing pain."
+  ]
+ },
+ "E_57|pos": {
+  "source": "The pain radiates to [BODYPART].",
+  "slot": "BODYPART",
+  "train": [
+   "The pain is radiating into [BODYPART].",
+   "The pain extends into [BODYPART].",
+   "The ache is moving to [BODYPART].",
+   "The pain is felt in [BODYPART] as well."
+  ],
+  "heldout": [
+   "I feel the pain extending into [BODYPART].",
+   "I have pain that goes to [BODYPART].",
+   "The pain is going into [BODYPART].",
+   "The discomfort spreads to [BODYPART]."
+  ]
+ },
+ "E_57|neg": {
+  "source": "The pain does not radiate to anywhere.",
+  "slot": null,
+  "train": [
+   "There's no spreading of the pain to any other area.",
+   "The pain is confined and doesn't reach any other site.",
+   "The discomfort remains in one place and doesn't extend anywhere.",
+   "The pain isn't felt in any other area or region of my body."
+  ],
+  "heldout": [
+   "It doesn't move or travel to any other part of my body.",
+   "I haven't noticed any radiation of the pain to other parts.",
+   "The pain stays localized and doesn't go anywhere else.",
+   "I don't feel the pain in any other location besides where it started."
+  ]
+ },
+ "E_54|pos": {
+  "source": "The pain is [ADJECTIVE].",
+  "slot": "ADJECTIVE",
+  "train": [
+   "The pain feels [ADJECTIVE].",
+   "The sensation is [ADJECTIVE] pain.",
+   "I have [ADJECTIVE] pain.",
+   "I experience [ADJECTIVE] pain."
+  ],
+  "heldout": [
+   "What I feel is [ADJECTIVE] pain.",
+   "The pain is characterized as [ADJECTIVE].",
+   "It's [ADJECTIVE] when it comes to the pain.",
+   "My pain is described as [ADJECTIVE]."
+  ]
+ },
+ "E_54|neg": {
+  "source": "I cannot characterize the pain.",
+  "slot": null,
+  "train": [
+   "I’m unable to describe the pain.",
+   "There's no way I can put words to the pain.",
+   "I’m not able to articulate the nature of the pain.",
+   "I can't describe the pain in any way."
+  ],
+  "heldout": [
+   "I’m unable to define or articulate the pain in any way.",
+   "I’m unable to define or explain the nature of the pain.",
+   "I'm not able to describe the pain accurately.",
+   "I’m unable to express the exact nature of the pain."
+  ]
+ },
+ "E_59|pos": {
+  "source": "On a scale of 0-10, the pace at which the pain appear is [NUMBER].",
+  "slot": "NUMBER",
+  "train": [
+   "Using a scale from 0 to 10, the speed at which the pain develops is [NUMBER].",
+   "The rate at which the pain begins, evaluated on a 0-10 scale, is [NUMBER].",
+   "The timing of the pain's onset, rated between 0 and 10, is [NUMBER]."
+  ],
+  "heldout": [
+   "On a scale of 0 to 10, the speed with which the pain appears is [NUMBER].",
+   "If I rate the speed the pain comes on from 0 to 10, it's [NUMBER].",
+   "The rate at which the pain shows up, measured from 0 to 10, is [NUMBER].",
+   "How rapidly the pain comes on, on a 0-10 scale, is [NUMBER]."
+  ]
+ },
+ "E_56|pos": {
+  "source": "On a scale of 0-10, the pain intensity is [NUMBER].",
+  "slot": "NUMBER",
+  "train": [
+   "On a 0 to 10 scale, my pain level is [NUMBER].",
+   "If I had to rate my pain intensity from 0 to 10, it would be [NUMBER].",
+   "If I rate the pain from 0 to 10, it would be [NUMBER]."
+  ],
+  "heldout": [
+   "I would say my pain is [NUMBER] on a scale that goes from 0 to 10.",
+   "The pain intensity I'm experiencing is [NUMBER] on the 0-10 scale.",
+   "My pain is at a level of [NUMBER] when measured on a scale from 0 to 10."
+  ]
+ },
+ "E_58|pos": {
+  "source": "On a scale of 0-10, the pain's location precision is [NUMBER].",
+  "slot": "NUMBER",
+  "train": [
+   "On a scale that goes from 0 to 10, my ability to locate the pain precisely is [NUMBER].",
+   "If I think about how clearly I can identify where the pain is, it's [NUMBER] on a scale of 0-10.",
+   "The degree to which I can specify the pain's exact location is [NUMBER] on a scale of 0-10."
+  ],
+  "heldout": [
+   "If I rate the exactness of where the pain is on a scale from 0 to 10, it would be [NUMBER].",
+   "The precision of the pain's location, measured on a scale of 0-10, is [NUMBER].",
+   "On a 0 to 10 scale, I would say the accuracy of the pain's location is [NUMBER].",
+   "When I try to be as specific as possible about where the pain is, it's [NUMBER] on a scale from 0 to 10."
+  ]
+ },
+ "E_159|pos": {
+  "source": "I lost consciousness.",
+  "slot": null,
+  "train": [
+   "I blacked out.",
+   "I lost awareness for a time.",
+   "I fainted."
+  ],
+  "heldout": [
+   "I passed out.",
+   "I was briefly unaware of my surroundings.",
+   "I became unconscious briefly."
+  ]
+ },
+ "E_133|pos": {
+  "source": "The affected region is located on my [BODYPART].",
+  "slot": "BODYPART",
+  "train": [
+   "On my [BODYPART], that's where the affected part is.",
+   "My [BODYPART] is the location of the affected area.",
+   "It's my [BODYPART] that has the affected region."
+  ],
+  "heldout": [
+   "The area that's affected is on my [BODYPART].",
+   "My [BODYPART] is where the affected area is situated.",
+   "The part of my body that's affected is on my [BODYPART].",
+   "The affected area is found on my [BODYPART]."
+  ]
+ },
+ "E_133|neg": {
+  "source": "The affected region is not located anywhere specific.",
+  "slot": null,
+  "train": [
+   "I can't point to one exact area that's involved.",
+   "There's no single specific region that's impacted.",
+   "It's not confined to a single location.",
+   "The area that's affected isn't clearly defined anywhere."
+  ],
+  "heldout": [
+   "The problem doesn't seem to be in any one specific place.",
+   "The affected area is spread out and not limited to one place.",
+   "I don't have a specific area that's affected.",
+   "There isn't a particular spot that's affected."
+  ]
+ },
+ "E_129|pos": {
+  "source": "I have lesions, redness or problems on my skin that I believe are related to my condition.",
+  "slot": null,
+  "train": [
+   "I experience skin changes, such as redness, sores, or other symptoms, that I think are related to my illness.",
+   "There are skin issues, such as sores, redness, or other abnormalities, that I think are connected to my medical condition.",
+   "I have skin concerns like redness, lesions, or other issues that I believe are connected to my condition.",
+   "I have skin problems, including redness or sores, that I believe are tied to my condition."
+  ],
+  "heldout": [
+   "I'm experiencing skin changes, including redness, bumps, or other concerns that I suspect are due to my illness.",
+   "I have redness, sores, or other skin-related issues that I believe are associated with my condition.",
+   "I notice redness, lesions, or other skin problems that I think are linked to my medical issue.",
+   "I have redness, bumps, or other skin issues that I suspect are caused by my medical condition."
+  ]
+ },
+ "E_130|pos": {
+  "source": "The color of the rash is [COLOR].",
+  "slot": "COLOR",
+  "train": [
+   "When I look at the rash, it appears [COLOR].",
+   "The rash's color is definitely [COLOR].",
+   "The color I see on the rash is [COLOR].",
+   "The rash has a [COLOR] appearance."
+  ],
+  "heldout": [
+   "The skin lesion shows a [COLOR] hue.",
+   "The rash is colored [COLOR].",
+   "The rash looks [COLOR] to me.",
+   "I notice that the rash is [COLOR] in color."
+  ]
+ },
+ "E_130|neg": {
+  "source": "The rash has no particular color.",
+  "slot": null,
+  "train": [
+   "It doesn't have a defined color, as far as I can tell.",
+   "I don't see any particular shade that the rash is in.",
+   "I don't notice any specific color to the rash.",
+   "The rash doesn't seem to have a particular hue."
+  ],
+  "heldout": [
+   "The rash isn't any one specific color.",
+   "It doesn't show any distinct color, as far as I can see.",
+   "I can't identify any particular color in the rash.",
+   "There's no specific color that the rash is associated with."
+  ]
+ },
+ "E_134|pos": {
+  "source": "On a scale of 0-10, the intensity of the pain caused by the rash is [NUMBER].",
+  "slot": "NUMBER",
+  "train": [
+   "Rating the pain from the rash from 0 to 10, it's currently at [NUMBER].",
+   "The level of pain I feel from the rash, measured on a 0 to 10 scale, is [NUMBER].",
+   "If I rate the pain from the rash on a scale from 0 to 10, it would be [NUMBER]."
+  ],
+  "heldout": [
+   "I would say the pain from the rash is at a [NUMBER] on the 0 to 10 scale.",
+   "If I use a 0 to 10 scale to describe the pain from the rash, it’s [NUMBER].",
+   "On the 0 to 10 pain scale, the rash causes me a pain level of [NUMBER]."
+  ]
+ },
+ "E_132|pos": {
+  "source": "On a scale of 0-10, the swelling of the rash is [NUMBER].",
+  "slot": "NUMBER",
+  "train": [
+   "On a scale that goes from 0 to 10, the rash swelling is [NUMBER].",
+   "The amount of swelling in the rash, if measured from 0 to 10, is [NUMBER].",
+   "The rash's swelling, on a 0 to 10 scale, measures [NUMBER]."
+  ],
+  "heldout": [
+   "The rash's swelling, using a scale of 0 through 10, is [NUMBER].",
+   "When measured on a 0-10 scale, the rash swelling is [NUMBER].",
+   "If I rate the rash's swelling from 0 to 10, it's at [NUMBER].",
+   "The swelling of the rash, if rated between 0 and 10, is [NUMBER]."
+  ]
+ },
+ "E_136|pos": {
+  "source": "On a scale of 0-10, the severity of the itching is [NUMBER].",
+  "slot": "NUMBER",
+  "train": [
+   "The itching is at a [NUMBER] on the scale ranging from 0 to 10.",
+   "If I were to measure the severity of the itching from 0 to 10, it would be [NUMBER].",
+   "Rating how bad the itching feels on a scale of 0 to 10, it's [NUMBER].",
+   "The itching feels like a [NUMBER] on the scale that goes from 0 to 10."
+  ],
+  "heldout": [
+   "On the 0-to-10 scale for how bad the itching is, I would say [NUMBER].",
+   "If I rate the itchiness from 0 to 10, it would be [NUMBER].",
+   "The level of itchiness, measured from 0 to 10, is [NUMBER].",
+   "The intensity of the itch, on a scale from 0 to 10, is [NUMBER]."
+  ]
+ },
+ "E_135|pos": {
+  "source": "The lesion is larger than 1cm.",
+  "slot": null,
+  "train": [
+   "The lesion is over 1cm in diameter.",
+   "The lesion's size is more than 1cm.",
+   "The lesion is bigger than 1cm in size."
+  ],
+  "heldout": [
+   "The size of the lesion exceeds 1 centimeter.",
+   "I have a lesion that's greater than 1 centimeter in length.",
+   "This lesion measures more than 1 centimeter in diameter."
+  ]
+ },
+ "E_135|neg": {
+  "source": "The lesion is not larger than 1cm.",
+  "slot": null,
+  "train": [
+   "The size of the lesion doesn't exceed 1 centimeter.",
+   "There is no evidence that the lesion is larger than 1cm.",
+   "The lesion is no more than 1 cm in diameter."
+  ],
+  "heldout": [
+   "The size of the lesion hasn't exceeded 1 centimeter.",
+   "The lesion is not bigger than 1 centimeter in diameter.",
+   "The lesion hasn't grown beyond 1cm in size.",
+   "I don't see the lesion being more than 1cm in measurement."
+  ]
+ },
+ "E_131|pos": {
+  "source": "My lesions peel off.",
+  "slot": null,
+  "train": [
+   "It seems my lesions are peeling off.",
+   "I notice that my lesions are peeling.",
+   "The lesions on my skin are shedding.",
+   "I see my lesions peeling off over time."
+  ],
+  "heldout": [
+   "The areas where I have lesions start to come off.",
+   "My skin lesions begin to flake away.",
+   "The skin where my lesions are begins to peel.",
+   "My lesions are coming off in flakes."
+  ]
+ },
+ "E_131|neg": {
+  "source": "My lesions do not peel off.",
+  "slot": null,
+  "train": [
+   "I don't see any peeling from the lesions on my skin.",
+   "I haven't noticed any of my lesions peeling.",
+   "The skin areas affected are not coming off.",
+   "The affected areas on my skin are not peeling."
+  ],
+  "heldout": [
+   "There's no peeling from my lesions.",
+   "My skin lesions are not shedding or peeling.",
+   "Peeling isn't happening with my lesions.",
+   "None of my sores are peeling away."
+  ]
+ },
+ "E_154|pos": {
+  "source": "My skin is much paler than usual.",
+  "slot": null,
+  "train": [
+   "I'm seeing a noticeable decrease in the usual color of my skin.",
+   "I've noticed my skin has become significantly lighter than it normally is.",
+   "I'm seeing a noticeable difference in my skin color—it's much paler than usual."
+  ],
+  "heldout": [
+   "There's a marked difference in the color of my skin compared to what's normal for me.",
+   "The color of my skin is currently much lighter than it has been.",
+   "I've noticed my skin has become significantly lighter compared to before.",
+   "My skin tone is much more pale than it used to be."
+  ]
+ },
+ "E_82|pos": {
+  "source": "I feel lightheaded, dizzy, and about to faint.",
+  "slot": null,
+  "train": [
+   "I have a feeling of lightheadedness, dizziness, and I'm afraid I might be about to lose consciousness.",
+   "I'm feeling faint, dizzy, and like I'm about to lose consciousness.",
+   "There's a sensation of lightheadedness, dizziness, and I'm afraid I may be on the verge of fainting.",
+   "I'm having trouble staying upright—there's lightheadedness, dizziness, and I feel like I might pass out."
+  ],
+  "heldout": [
+   "I’m feeling unsteady, dizzy, and like I might be about to faint.",
+   "I'm experiencing dizziness, lightheadedness, and a sense that I'm going to faint.",
+   "I'm experiencing lightheadedness, a sense of dizziness, and the feeling that I might pass out.",
+   "I feel as though I'm going to faint, and I'm also experiencing dizziness and lightheadedness."
+  ]
+ },
+ "E_148|pos": {
+  "source": "I feel nauseous or feel like vomiting.",
+  "slot": null,
+  "train": [
+   "Nausea is present, or I feel like vomiting.",
+   "I feel unwell in my stomach or am going to vomit.",
+   "I have a sense of nausea or am about to vomit.",
+   "I feel queasy or like I might vomit."
+  ],
+  "heldout": [
+   "I’m experiencing nausea or have the feeling that I need to vomit.",
+   "I feel nauseated or have the urge to vomit.",
+   "There is nausea, or I feel like I need to vomit.",
+   "I feel sick to my stomach or have the urge to throw up."
+  ]
+ },
+ "E_220|pos": {
+  "source": "I have pain that increases when I breathe in deeply.",
+  "slot": null,
+  "train": [
+   "The pain worsens every time I breathe in deeply.",
+   "I experience more pain when I inhale deeply.",
+   "Deep breathing makes the pain feel stronger."
+  ],
+  "heldout": [
+   "It hurts more when I take a full breath in.",
+   "I feel increased pain when I inhale deeply.",
+   "When I take a deep breath, the pain gets worse."
+  ]
+ },
+ "E_179|pos": {
+  "source": "I have noticed light red blood or blood clots in my stool.",
+  "slot": null,
+  "train": [
+   "I've had light red blood or blood clots in my bowel movements.",
+   "I've observed small amounts of light red blood or clots in my stool.",
+   "I've seen some light red blood or clots in my bowel movements."
+  ],
+  "heldout": [
+   "I've noticed blood clots and a light red color in my feces.",
+   "Light red blood or clots have appeared in my stool.",
+   "I've seen blood clots and light red blood in my stool.",
+   "There's been light red blood or blood clots in my stool."
+  ]
+ },
+ "E_173|pos": {
+  "source": "I have a burning sensation that starts in my stomach and goes up into my throat, with a bitter taste in my mouth.",
+  "slot": null,
+  "train": [
+   "I experience a burning that starts in my stomach and goes up to my throat, along with a bitter taste in my mouth.",
+   "A burning sensation begins in my stomach and moves up into my throat, and I also have a bitter taste in my mouth.",
+   "There's a burning feeling that begins in my stomach and moves upward to my throat, and I also get a bitter taste in my mouth.",
+   "A burning feeling comes from my stomach and travels up my throat, and my mouth has a bitter taste."
+  ],
+  "heldout": [
+   "I get a burning feeling that starts in my stomach and goes up to my throat, and I have a bitter taste in my mouth.",
+   "I feel a burning sensation starting from my stomach, moving up towards my throat, and I have a bitter taste in my mouth.",
+   "There's a burning that starts in my stomach and moves up into my throat, and I have a bitter taste in my mouth.",
+   "I have a burning that begins in my stomach and travels up into my throat, and I also have a bitter taste in my mouth."
+  ]
+ },
+ "E_33|pos": {
+  "source": "I have pain that improves when I lean forward.",
+  "slot": null,
+  "train": [
+   "The discomfort lessens whenever I tilt my body forward.",
+   "When I lean forward, the pain starts to go away.",
+   "Forward leaning seems to make the pain better.",
+   "The pain is less when I am in a forward-leaning position."
+  ],
+  "heldout": [
+   "I notice that the pain eases when I bend forward.",
+   "When I bend forward, the pain gets better.",
+   "I feel less pain when I move my upper body forward.",
+   "My pain decreases when I lean in the forward direction."
+  ]
+ },
+ "E_218|pos": {
+  "source": "My symptoms increase with physical exertion but are alleviated with rest.",
+  "slot": null,
+  "train": [
+   "My symptoms are worse when I'm physically active, but they are relieved by rest.",
+   "I experience a worsening of symptoms during physical effort, but they are reduced when I stop and rest.",
+   "My symptoms flare up when I'm physically active, but they calm down when I rest."
+  ],
+  "heldout": [
+   "Physical activity makes my symptoms worse, but resting helps to ease them.",
+   "When I exert myself physically, my symptoms get worse, but they improve when I take a break.",
+   "During physical exertion, my symptoms intensify, but they are lessened when I take time to rest.",
+   "Physical exertion aggravates my symptoms, but they are eased by periods of rest."
+  ]
+ },
+ "E_93|pos": {
+  "source": "I have numbness, loss of sensation or tingling in my feet.",
+  "slot": null,
+  "train": [
+   "I have numbness, tingling, or a complete loss of feeling in my feet.",
+   "I experience numbness, a lack of feeling, or a tingling sensation in my feet.",
+   "I have a tingling, numbness, or a lack of feeling in my feet."
+  ],
+  "heldout": [
+   "I feel numbness, tingling, or a loss of sensation in my feet.",
+   "I'm experiencing a lack of feeling in my feet, along with numbness and a tingling feeling.",
+   "There's a loss of feeling, numbness, or a pins-and-needles sensation in my feet.",
+   "There's a loss of sensation in my feet, accompanied by numbness and tingling."
+  ]
+ },
+ "E_66|pos": {
+  "source": "I am experiencing shortness of breath or difficulty breathing in a significant way.",
+  "slot": null,
+  "train": [
+   "I have a significant challenge when it comes to breathing or feeling short of breath.",
+   "I have a noticeable problem with breathing or feeling out of breath.",
+   "I'm encountering a substantial issue with breathing or having trouble with my breath."
+  ],
+  "heldout": [
+   "I'm experiencing a marked level of breathlessness or difficulty in taking in air.",
+   "I'm having trouble breathing to a large extent, or I feel short of breath significantly.",
+   "I feel like I'm struggling to breathe, and it's happening in a major way."
+  ]
+ },
+ "E_30|pos": {
+  "source": "I feel my abdomen is bloated or distended.",
+  "slot": null,
+  "train": [
+   "I feel as though my abdomen is full or pushed out.",
+   "I notice my stomach feels tight or swollen.",
+   "My stomach feels swollen or enlarged.",
+   "There is a feeling of fullness or expansion in my abdomen."
+  ],
+  "heldout": [
+   "I experience a sense of bloating or distension in my abdomen.",
+   "It seems my abdomen is swollen or stretched out.",
+   "I have a sensation that my belly is full or expanded.",
+   "I perceive my stomach as swollen or distended."
+  ]
+ },
+ "E_127|pos": {
+  "source": "I feel that my eyes produce excessive tears.",
+  "slot": null,
+  "train": [
+   "I believe that my eyes are making an unusually high number of tears.",
+   "My eyes are creating more tears than they should.",
+   "It appears that my eyes are generating more tears than normal."
+  ],
+  "heldout": [
+   "I think my eyes are secreting an excessive amount of tears.",
+   "I notice that my eyes are producing tears in greater quantity than usual.",
+   "I have the impression that my eyes are overproducing tears.",
+   "It seems my eyes are making too many tears."
+  ]
+ },
+ "E_43|pos": {
+  "source": "I have lost consciousness with violent and sustained muscle contractions or had an absence episode.",
+  "slot": null,
+  "train": [
+   "I've had instances of losing consciousness, along with violent and sustained muscle spasms or an absence episode.",
+   "I have had episodes of unconsciousness and violent, continuous muscle contractions or experienced an absence seizure.",
+   "There have been times when I've gone unconscious with strong, unrelenting muscle contractions or had an absence seizure."
+  ],
+  "heldout": [
+   "I've had periods where I lost consciousness and suffered from violent, ongoing muscle convulsions or had an absence episode.",
+   "I have had times when I lost consciousness and experienced violent and sustained muscle contractions or had an absence seizure.",
+   "I've lost consciousness and had violent, prolonged muscle contractions or had an absence episode."
+  ]
+ },
+ "E_156|pos": {
+  "source": "I have had weakness or paralysis on one side of my face.",
+  "slot": null,
+  "train": [
+   "I have noticed weakness or paralysis on one side of my face.",
+   "I've experienced weakness or loss of movement on one side of my face.",
+   "I have had a condition where one side of my face is weak or paralyzed."
+  ],
+  "heldout": [
+   "Weakness or paralysis has occurred on one side of my face.",
+   "There has been a lack of strength or paralysis affecting one side of my face.",
+   "Weakness or paralysis on one side of my face is something I have been dealing with.",
+   "One side of my face has been weak or paralyzed."
+  ]
+ },
+ "E_201|pos": {
+  "source": "I have a cough.",
+  "slot": null,
+  "train": [
+   "I've been coughing.",
+   "I've had a cough.",
+   "I'm experiencing a cough."
+  ],
+  "heldout": [
+   "I've been having a cough.",
+   "I'm currently coughing.",
+   "I have a coughing fit.",
+   "I'm coughing."
+  ]
+ },
+ "E_217|pos": {
+  "source": "My symptoms are worse when lying down and alleviated while sitting up.",
+  "slot": null,
+  "train": [
+   "I experience more discomfort when lying down and less when in a seated position.",
+   "I feel worse when I'm lying down, but the symptoms are better when I'm upright.",
+   "When I'm in a horizontal position, my symptoms are worse, but they are better when I'm sitting."
+  ],
+  "heldout": [
+   "When I lie flat, my symptoms intensify, but they improve when I sit up.",
+   "When I'm lying down, I feel worse; sitting up, however, provides some relief.",
+   "Sitting up eases my symptoms, but they become worse when I lie down.",
+   "Lying down makes my symptoms worse, whereas sitting up seems to help."
+  ]
+ },
+ "E_215|pos": {
+  "source": "My symptoms get worse after eating.",
+  "slot": null,
+  "train": [
+   "My symptoms are worse after I have eaten.",
+   "Whenever I consume food, my symptoms tend to deteriorate.",
+   "Eating leads to a worsening of my symptoms."
+  ],
+  "heldout": [
+   "Consuming food causes my symptoms to get worse.",
+   "I experience a worsening of symptoms after eating.",
+   "I notice that my symptoms flare up following a meal."
+  ]
+ },
+ "E_16|pos": {
+  "source": "I feel anxious.",
+  "slot": null,
+  "train": [
+   "I'm experiencing anxiety.",
+   "I'm anxious.",
+   "I'm having a sense of unease."
+  ],
+  "heldout": [
+   "I feel worried.",
+   "I'm feeling uneasy.",
+   "I feel nervous."
+  ]
+ },
+ "E_9|pos": {
+  "source": "I have swollen or painful lymph nodes.",
+  "slot": null,
+  "train": [
+   "My lymph nodes are either swollen or causing me pain.",
+   "I either have swollen lymph nodes or they are painful.",
+   "It's either my lymph nodes that are swollen or hurting.",
+   "Either my lymph nodes are swollen or they are painful."
+  ],
+  "heldout": [
+   "My lymph nodes are either inflamed or tender.",
+   "I'm experiencing either swelling or discomfort in my lymph nodes.",
+   "There's either swelling or pain in my lymph nodes.",
+   "I have either swollen lymph nodes or ones that are painful."
+  ]
+ },
+ "E_102|pos": {
+  "source": "I am consulting because I have high blood pressure.",
+  "slot": null,
+  "train": [
+   "I'm here due to having high blood pressure.",
+   "I'm coming in as I've been told I have high blood pressure.",
+   "I'm consulting you because I have been found to have high blood pressure."
+  ],
+  "heldout": [
+   "I came in to see you because I've been diagnosed with hypertension.",
+   "I'm making this appointment because I have high blood pressure.",
+   "I'm visiting because I have been diagnosed with elevated blood pressure.",
+   "I'm here because I have been experiencing elevated blood pressure levels."
+  ]
+ },
+ "E_65|pos": {
+  "source": "I have a feeling of discomfort/blockage when swallowing.",
+  "slot": null,
+  "train": [
+   "I have a blocked or uncomfortable sensation when I swallow.",
+   "I experience discomfort or a blocked feeling during swallowing.",
+   "Swallowing causes me to feel blocked or uncomfortable.",
+   "Whenever I swallow, I get a feeling of obstruction or discomfort."
+  ],
+  "heldout": [
+   "A feeling of discomfort or blockage is present whenever I swallow.",
+   "I feel a blockage or discomfort every time I swallow.",
+   "When I swallow, I feel a sense of unease or obstruction.",
+   "There's a sensation of something blocking my throat when I swallow."
+  ]
+ },
+ "E_74|pos": {
+  "source": "I have noticed a diffuse redness in one or both eyes.",
+  "slot": null,
+  "train": [
+   "I've observed a broad reddening in one or both eyes.",
+   "I've detected a widespread redness in one or both eyes.",
+   "I've been noticing a widespread redness in one or both eyes.",
+   "I've observed a widespread reddish appearance in one or both of my eyes."
+  ],
+  "heldout": [
+   "There's a generalized redness affecting either one or both eyes.",
+   "I've seen a broad area of redness in one or both eyes.",
+   "There is a generalized redness in one or both of my eyes.",
+   "A diffuse redness has been present in one or both eyes."
+  ]
+ },
+ "E_63|pos": {
+  "source": "I have difficulty articulating words/speaking.",
+  "slot": null,
+  "train": [
+   "When I try to talk, I find it difficult to articulate my thoughts.",
+   "It's hard for me to get words out when I speak.",
+   "I experience trouble in expressing myself verbally."
+  ],
+  "heldout": [
+   "Speaking clearly is something I find difficult to do.",
+   "I have a hard time speaking and making my words understood.",
+   "I struggle with forming words when I try to talk."
+  ]
+ },
+ "E_190|pos": {
+  "source": "I have noticed that I produce more saliva than usual.",
+  "slot": null,
+  "train": [
+   "It has come to my attention that I am producing more saliva than usual.",
+   "I have become aware that my saliva output has gone up.",
+   "I've become conscious of the fact that I produce more saliva than I typically do."
+  ],
+  "heldout": [
+   "I've observed that I'm making more saliva than I normally do.",
+   "I've been paying attention and I see that my saliva production is higher than normal.",
+   "I've started to notice that I'm secreting more saliva than before."
+  ]
+ },
+ "E_212|pos": {
+  "source": "I have noticed a change in the tone of my voice.",
+  "slot": null,
+  "train": [
+   "There's been a shift in how my voice sounds.",
+   "My voice has become altered in some way.",
+   "There's a difference in the tone of my voice, and I've picked it up."
+  ],
+  "heldout": [
+   "My voice has altered in tone, and I've been paying attention to it.",
+   "I've realized that my voice has changed in terms of tone.",
+   "I've detected a difference in the quality of my voice.",
+   "There's been a shift in how my voice sounds, and I've noticed it."
+  ]
+ },
+ "E_38|pos": {
+  "source": "I have pain or weakness in my jaw.",
+  "slot": null,
+  "train": [
+   "My jaw is either in pain or has lost some of its strength.",
+   "I'm having trouble with my jaw—it's either painful or weak.",
+   "There's aching or feebleness in my jaw area."
+  ],
+  "heldout": [
+   "I have a sensation of pain or diminished strength in my jaw.",
+   "My jaw feels sore or lacks strength.",
+   "I experience discomfort or a lack of power in my jaw.",
+   "I feel pain or a weakening in my jaw."
+  ]
+ },
+ "E_172|pos": {
+  "source": "I have a hard time opening or raising one or both eyelids.",
+  "slot": null,
+  "train": [
+   "I find it challenging to raise or open one or both of my eyelids.",
+   "I have difficulty in opening or elevating one or both of my eyelids.",
+   "It's difficult for me to lift either or both of my eyelids."
+  ],
+  "heldout": [
+   "It's hard for me to open or raise my eyelids, whether one or both.",
+   "I experience difficulty when trying to open or lift one or both of my eyelids.",
+   "Opening or lifting my eyelid(s) is something I have trouble with."
+  ]
+ },
+ "E_84|pos": {
+  "source": "I feel weakness in both arms and/or both legs.",
+  "slot": null,
+  "train": [
+   "I have a lack of strength in both arms and/or both legs.",
+   "Weakness is affecting both my arms and/or both my legs.",
+   "I feel a lack of strength in both arms and/or both legs.",
+   "There's a feeling of weakness affecting both arms and/or both legs."
+  ],
+  "heldout": [
+   "Both my arms and/or legs feel weak.",
+   "I experience weakness in my arms and/or legs on both sides.",
+   "Weakness is present in both arms and/or both legs.",
+   "I'm noticing weakness in both arms and/or both legs."
+  ]
+ },
+ "E_90|pos": {
+  "source": "My muscle weakness increases with fatigue and/or stress.",
+  "slot": null,
+  "train": [
+   "I notice that my muscle weakness is worse when I’m either fatigued or under stress.",
+   "My muscle weakness grows worse in the presence of fatigue and/or stress.",
+   "Whenever I’m tired or stressed, my muscle weakness seems to get stronger."
+  ],
+  "heldout": [
+   "My muscles become weaker as I get more tired or experience stress.",
+   "As fatigue or stress sets in, my muscle weakness becomes more pronounced.",
+   "When I feel tired or stressed, my muscle weakness gets worse.",
+   "Stress and tiredness both contribute to my increasing muscle weakness."
+  ]
+ },
+ "E_211|pos": {
+  "source": "I have vomited several times or have made several efforts to vomit.",
+  "slot": null,
+  "train": [
+   "I've had several episodes of vomiting or have made several attempts to vomit.",
+   "I have been sick several times or have tried several times to be sick.",
+   "I've vomited multiple times or have had multiple efforts to vomit.",
+   "I've vomited several times or have tried several times to vomit."
+  ],
+  "heldout": [
+   "I've had several instances of vomiting or have made several attempts to vomit.",
+   "I have been vomiting on several occasions or have tried several times to vomit.",
+   "I've been throwing up multiple times or have tried multiple times to throw up.",
+   "I've vomited more than once or have had multiple attempts to vomit."
+  ]
+ },
+ "E_166|pos": {
+  "source": "I vomited after coughing.",
+  "slot": null,
+  "train": [
+   "I vomited immediately after I coughed.",
+   "After a coughing spell, I vomited.",
+   "I vomited following a coughing fit."
+  ],
+  "heldout": [
+   "I threw up following a coughing episode.",
+   "After I coughed, I threw up.",
+   "Coughing was followed by me vomiting.",
+   "I experienced vomiting right after I started coughing."
+  ]
+ },
+ "E_112|pos": {
+  "source": "I wheeze while inhaling or my breathing is noisy after coughing spells.",
+  "slot": null,
+  "train": [
+   "During inhalation, I may wheeze, and after coughing, my breathing is noisy.",
+   "I experience wheezing when I breathe in or my breath sounds rough following coughing episodes.",
+   "I have wheezing when I breathe in, and after coughing, my breathing is noisy."
+  ],
+  "heldout": [
+   "I wheeze as I inhale, and my breathing sounds noisy after I cough repeatedly.",
+   "I wheeze during inhalation, and my breathing becomes noisy after I have a coughing fit.",
+   "I wheeze while breathing in, and my breathing is noisy following coughing spells.",
+   "I get wheezing when taking in air, and after coughing, my breathing is noisy."
+  ]
+ },
+ "E_152|pos": {
+  "source": "I have swelling in my [BODYPART].",
+  "slot": "BODYPART",
+  "train": [
+   "I'm experiencing swelling in my [BODYPART].",
+   "My [BODYPART] is swollen.",
+   "Swelling is occurring in my [BODYPART].",
+   "I have noticed swelling in my [BODYPART]."
+  ],
+  "heldout": [
+   "I have a swollen area in my [BODYPART].",
+   "My [BODYPART] has become swollen.",
+   "There is swelling present in my [BODYPART].",
+   "There is a swelling issue in my [BODYPART]."
+  ]
+ },
+ "E_152|neg": {
+  "source": "I do not have swelling anywhere.",
+  "slot": null,
+  "train": [
+   "I have no areas of swelling whatsoever.",
+   "Swelling is not present anywhere on my body.",
+   "Swelling is not occurring in any part of me.",
+   "I do not have any swelling in any area of my body."
+  ],
+  "heldout": [
+   "I haven't noticed any swelling in any location.",
+   "There's no swelling in any part of my body.",
+   "I don't experience any swelling at all.",
+   "Nowhere on my body do I have swelling."
+  ]
+ },
+ "E_151|pos": {
+  "source": "I have swelling in one or more areas of my body.",
+  "slot": null,
+  "train": [
+   "Swelling is present in one or more areas of my body.",
+   "There is swelling in one or more parts of my body.",
+   "I have one or more swollen areas on my body.",
+   "I experience swelling in one or more areas of my body."
+  ],
+  "heldout": [
+   "I notice swelling in one or more locations on my body.",
+   "There is swelling in one or more sections of my body.",
+   "Swelling occurs in one or more regions of my body.",
+   "I have swelling in one or more parts of my body."
+  ]
+ },
+ "E_194|pos": {
+  "source": "I have noticed a high pitched sound when breathing in.",
+  "slot": null,
+  "train": [
+   "There's a high-pitched noise that I can hear when I breathe in.",
+   "A high-pitched sound is present whenever I breathe in.",
+   "During inhalation, I can hear a distinct high-pitched sound."
+  ],
+  "heldout": [
+   "A high-pitched sound is noticeable when I take a breath in.",
+   "I'm aware of a sharp, high-pitched sound during inhalation.",
+   "I detect a high-pitched noise that occurs when I inhale."
+  ]
+ },
+ "E_83|pos": {
+  "source": "I have noticed weakness in my facial muscles and/or eyes.",
+  "slot": null,
+  "train": [
+   "I've been experiencing some weakness in my face muscles and/or around my eyes.",
+   "There's been a loss of strength in my facial muscles and/or in my eye area.",
+   "I've felt my facial muscles and/or eyes becoming weaker over time.",
+   "I have been aware of some weakness affecting my facial muscles and/or eyes."
+  ],
+  "heldout": [
+   "I've had a weakening in my facial muscles and/or eyes.",
+   "I have seen a decline in the strength of my facial muscles and/or eyes.",
+   "I'm noticing a lack of strength in my facial muscles and/or eyes.",
+   "I have observed a decrease in strength in my face muscles and/or eyes."
+  ]
+ },
+ "E_42|pos": {
+  "source": "I have been in contact with or ate something that I am allergic to.",
+  "slot": null,
+  "train": [
+   "I either had contact with or ate something I'm allergic to.",
+   "I had exposure to or ingested something I'm allergic to.",
+   "I either ate or was exposed to something that I'm allergic to.",
+   "I've had contact with or eaten something that I'm allergic to."
+  ],
+  "heldout": [
+   "I've consumed or been in contact with something that I'm allergic to.",
+   "I either touched or ate something that causes an allergic reaction in me.",
+   "I came into contact with or consumed something that I'm allergic to.",
+   "Something I touched or ate is something I'm allergic to."
+  ]
+ },
+ "E_214|pos": {
+  "source": "I have noticed a wheezing sound when I exhale.",
+  "slot": null,
+  "train": [
+   "There's a wheezing sound that happens whenever I exhale.",
+   "A wheezing noise occurs when I exhale.",
+   "I can hear a wheeze every time I let the air out."
+  ],
+  "heldout": [
+   "When I breathe out, I hear a whistling noise.",
+   "I experience a whistling sound during exhalation.",
+   "During exhalation, I notice a wheezing sound.",
+   "There's a whistling sound that comes when I exhale."
+  ]
+ },
+ "E_221|pos": {
+  "source": "My symptoms or pain increase with coughing, lifting a weight or forcing a bowel movement.",
+  "slot": null,
+  "train": [
+   "I feel my pain or symptoms flare up when I cough, lift weights, or push during a bowel movement.",
+   "Coughing, lifting weights, and straining during a bowel movement all make my symptoms or pain worse.",
+   "My symptoms or pain are made worse by coughing, lifting heavy objects, or straining to have a bowel movement."
+  ],
+  "heldout": [
+   "During coughing, weight lifting, or when I have to force a bowel movement, my symptoms or pain intensify.",
+   "Coughing, lifting, and straining during bowel movements all lead to an increase in my symptoms or pain.",
+   "When I cough, lift something heavy, or strain during a bowel movement, my discomfort or symptoms get worse.",
+   "I experience an increase in pain or symptoms when I cough, lift something heavy, or have to force a bowel movement."
+  ]
+ },
+ "E_202|pos": {
+  "source": "I have a whooping cough.",
+  "slot": null,
+  "train": [
+   "I’m currently dealing with whooping cough.",
+   "I’ve contracted whooping cough.",
+   "Whooping cough is what I’ve been diagnosed with."
+  ],
+  "heldout": [
+   "I’ve been told I have whooping cough.",
+   "I have been suffering from whooping cough.",
+   "I’ve been infected with whooping cough.",
+   "Whooping cough is the illness I’m experiencing."
+  ]
+ },
+ "E_219|pos": {
+  "source": "My symptoms are more prominent at night.",
+  "slot": null,
+  "train": [
+   "Nighttime is when I feel my symptoms most clearly.",
+   "Nighttime is when my symptoms are the most apparent.",
+   "At night, my symptoms seem to be more noticeable."
+  ],
+  "heldout": [
+   "It's during the night that my symptoms become more noticeable.",
+   "During the night, I feel my symptoms are more pronounced.",
+   "During the night, my symptoms become more pronounced.",
+   "It seems that my symptoms are stronger when it's nighttime."
+  ]
+ },
+ "E_91|pos": {
+  "source": "I have a fever.",
+  "slot": null,
+  "train": [
+   "I have a temperature.",
+   "I have a feverish feeling.",
+   "I am running a fever.",
+   "I am experiencing a fever."
+  ],
+  "heldout": [
+   "I am suffering from a fever.",
+   "I feel feverish.",
+   "I am currently having a fever.",
+   "I am feverish."
+  ]
+ },
+ "E_155|pos": {
+  "source": "I feel palpitations.",
+  "slot": null,
+  "train": [
+   "I perceive my heart beating quickly.",
+   "I have the impression that my heart is beating fast.",
+   "I feel my heart skipping beats.",
+   "I experience a feeling of my heart pounding."
+  ],
+  "heldout": [
+   "I feel my heart fluttering.",
+   "I notice my heart beating rapidly.",
+   "I have a sensation of my heart racing.",
+   "I feel my heart thumping."
+  ]
+ },
+ "E_210|pos": {
+  "source": "I have recently thrown up blood or something resembling coffee beans.",
+  "slot": null,
+  "train": [
+   "I recently vomited blood or something that looked like coffee beans.",
+   "I have recently thrown up blood or dark material like coffee grounds.",
+   "Lately I have brought up blood or something resembling coffee grounds when vomiting."
+  ],
+  "heldout": [
+   "When I vomited recently there was blood or something like coffee grounds.",
+   "I was recently sick and it contained blood or looked like coffee beans.",
+   "Recently my vomit had blood in it or resembled coffee grounds."
+  ],
+  "by": "hand"
+ },
+ "E_140|pos": {
+  "source": "I have recently had stools that were black like coal.",
+  "slot": null,
+  "train": [
+   "My stools have been black as coal lately.",
+   "I've noticed that my stools have been black, resembling coal.",
+   "Lately, my bowel movements have appeared black, similar to coal.",
+   "I've noticed that my stools have been black, like coal, in the recent past."
+  ],
+  "heldout": [
+   "Recently, my bowel movements have appeared black, similar to coal.",
+   "Recently, my stools have looked black, just like coal.",
+   "Lately, I've had stools that are black, as if they were coal.",
+   "My bowel movements have been black, like coal, recently."
+  ]
+ },
+ "E_51|pos": {
+  "source": "I have had diarrhea or an increase in stool frequency.",
+  "slot": null,
+  "train": [
+   "I've had diarrhea or an increase in the number of times I pass stool.",
+   "I've had either diarrhea or an increase in the frequency of my stools.",
+   "I experienced diarrhea or an increased number of stools.",
+   "I've experienced either diarrhea or a higher frequency of passing stool."
+  ],
+  "heldout": [
+   "I've been having either diarrhea or more stools than usual.",
+   "Diarrhea or a higher number of stools has occurred.",
+   "I've had either loose stools or an increase in the number of bowel movements.",
+   "I had diarrhea or an increased number of bowel movements."
+  ]
+ },
+ "E_75|pos": {
+  "source": "I feel like I am choking or suffocating.",
+  "slot": null,
+  "train": [
+   "I feel like I'm being strangled or that my breathing is being restricted.",
+   "It feels as though something is blocking my throat or making it hard to breathe.",
+   "I have the sensation of suffocation or something pressing against my throat.",
+   "I experience a feeling of my throat being closed or my lungs being compressed."
+  ],
+  "heldout": [
+   "It seems like I'm having trouble breathing, as if my airway is blocked.",
+   "I get the impression that my throat is constricted or my breath is being blocked.",
+   "There is a sense of my airway being obstructed or my breathing being restricted.",
+   "It's like my breathing is being hindered or I'm being held under water."
+  ]
+ },
+ "E_89|pos": {
+  "source": "I constantly feel fatigued or have non-restful sleep.",
+  "slot": null,
+  "train": [
+   "I am tired all the time or my sleep does not refresh me.",
+   "I am always exhausted or I sleep poorly.",
+   "I constantly lack energy or wake up unrested."
+  ],
+  "heldout": [
+   "I feel worn out all the time or do not feel rested after sleeping.",
+   "My tiredness never goes away or my sleep is unrefreshing.",
+   "I am continuously fatigued or get no real rest at night."
+  ],
+  "by": "hand"
+ },
+ "E_114|pos": {
+  "source": "I am more irritable or my mood has been very unstable recently.",
+  "slot": null,
+  "train": [
+   "Lately, my mood has been very unstable, and I've been more easily annoyed.",
+   "I've been more easily irritated, and my mood has been fluctuating a lot recently.",
+   "Recently, I've been more easily annoyed and my mood has been inconsistent.",
+   "My mood has been very unstable, and I've been more irritable than usual."
+  ],
+  "heldout": [
+   "My mood has been fluctuating a lot lately, and I've been more easily annoyed.",
+   "Lately, I have been experiencing increased irritability and unstable emotions.",
+   "Recently, I've been more easily upset, and my mood has been very inconsistent.",
+   "My mood has been fluctuating a lot lately, and I've been more prone to irritation."
+  ]
+ },
+ "E_94|pos": {
+  "source": "I have had chills or shivers.",
+  "slot": null,
+  "train": [
+   "Chills or shivering occurred in me.",
+   "I experienced either chills or a shivering feeling.",
+   "I have had chills or shivering episodes.",
+   "I had a sensation of chills or shivers."
+  ],
+  "heldout": [
+   "I had chills or a shivering response.",
+   "I had chills or felt shivers.",
+   "I had either chills or shivers.",
+   "I experienced chills or shivering."
+  ]
+ },
+ "E_161|pos": {
+  "source": "I have recently had a loss of appetite or get full more quickly than usual.",
+  "slot": null,
+  "train": [
+   "I've been having trouble keeping up my appetite, or I get full more easily than I typically do.",
+   "Lately, I've been experiencing a decrease in appetite or feeling full sooner than normal.",
+   "Recently, my appetite has decreased, or I become full more quickly than it used to be."
+  ],
+  "heldout": [
+   "I have been having trouble with my appetite recently, or I become full more quickly than usual.",
+   "In recent times, I have either lost my appetite or feel full more quickly than I normally would.",
+   "Recently, my appetite has decreased, or I fill up more quickly than it used to.",
+   "I have noticed that I either eat less than before or finish meals more quickly than usual."
+  ]
+ },
+ "E_162|pos": {
+  "source": "I have had an involuntary weight loss over the last 3 months.",
+  "slot": null,
+  "train": [
+   "Over the last 3 months I have lost weight without trying.",
+   "I have unintentionally lost weight in the last 3 months.",
+   "My weight has dropped over the past 3 months although I did not intend it."
+  ],
+  "heldout": [
+   "In the past 3 months I lost weight that I did not mean to lose.",
+   "I have had unplanned weight loss during the last 3 months.",
+   "I have become lighter over the last 3 months without dieting."
+  ],
+  "by": "hand"
+ },
+ "E_163|pos": {
+  "source": "I have had vaginal discharge.",
+  "slot": null,
+  "train": [
+   "There has been vaginal discharge from me.",
+   "I experienced vaginal discharge.",
+   "Vaginal discharge occurred in me."
+  ],
+  "heldout": [
+   "Vaginal discharge is something I have experienced.",
+   "Vaginal discharge has been present in me.",
+   "Vaginal discharge was present in me.",
+   "I had vaginal discharge."
+  ]
+ },
+ "E_181|pos": {
+  "source": "I have nasal congestion.",
+  "slot": null,
+  "train": [
+   "My nasal passages are congested.",
+   "I feel congestion in my nose.",
+   "There is a blockage in my nasal passages.",
+   "I suffer from nasal obstruction."
+  ],
+  "heldout": [
+   "I experience a stuffy nose.",
+   "My nose is blocked.",
+   "I have a nasal stuffiness.",
+   "I have a blocked nose."
+  ]
+ },
+ "E_88|pos": {
+  "source": "I feel so tired that I am unable to do my usual activities or am stuck in bed all day long.",
+  "slot": null,
+  "train": [
+   "Being this worn out makes it impossible for me to do what I normally do or get out of bed at all during the day.",
+   "Because I'm so fatigued, I can't perform my normal activities or manage to get out of bed for most of the day.",
+   "I’m so fatigued that I’m unable to perform my everyday tasks or remain out of bed for the whole day.",
+   "I'm so drained that I can't do the things I normally do or get up from my bed at all throughout the day."
+  ],
+  "heldout": [
+   "Because I'm so drained, I can't carry out my normal routines or get out of bed during the day.",
+   "I'm so drained that I can't do what I usually do or spend any time outside of bed during the day.",
+   "I'm so fatigued that I can't complete my normal tasks or manage to be up and about during the day.",
+   "I feel so drained that I can't perform my usual activities or manage to leave my bed all day."
+  ]
+ },
+ "E_144|pos": {
+  "source": "I have diffuse muscle pain.",
+  "slot": null,
+  "train": [
+   "I feel muscle discomfort throughout my entire body.",
+   "My muscles are sore in multiple areas.",
+   "I experience widespread pain in my muscles."
+  ],
+  "heldout": [
+   "I'm having pain in various parts of my muscles.",
+   "There is a generalized soreness in my muscles.",
+   "My muscles ache all over my body.",
+   "I have aches that are spread out across my muscles."
+  ]
+ },
+ "E_216|pos": {
+  "source": "I have pain that increases with movement.",
+  "slot": null,
+  "train": [
+   "I experience more pain during movement.",
+   "The more I move, the more pain I have.",
+   "Motion causes my pain to intensify.",
+   "Movement makes my pain worse."
+  ],
+  "heldout": [
+   "Pain increases as I move.",
+   "I feel more pain when I move.",
+   "My pain gets worse when I move.",
+   "When I move, the pain becomes stronger."
+  ]
+ },
+ "E_64|pos": {
+  "source": "I feel out of breath with minimal physical effort.",
+  "slot": null,
+  "train": [
+   "Even minor physical effort leads to me feeling out of breath.",
+   "I become out of breath with even the smallest exertion.",
+   "Breathlessness occurs when I perform minimal physical tasks.",
+   "With the smallest amount of physical exertion, I become breathless."
+  ],
+  "heldout": [
+   "I feel breathless with the least amount of physical activity.",
+   "I am out of breath when I engage in the smallest amount of physical work.",
+   "I am short of breath when I perform minimal physical tasks.",
+   "Minimal physical effort causes me to feel out of breath."
+  ]
+ },
+ "E_96|pos": {
+  "source": "I have gained weight recently.",
+  "slot": null,
+  "train": [
+   "I've gained some weight lately.",
+   "I've had a recent increase in weight.",
+   "I've noticed that my weight has gone up recently."
+  ],
+  "heldout": [
+   "There has been an increase in my weight recently.",
+   "I have experienced weight gain in the recent time frame.",
+   "I have noticed that my weight has gone up lately.",
+   "My weight has increased recently."
+  ]
+ },
+ "E_50|pos": {
+  "source": "I have had significantly increased sweating.",
+  "slot": null,
+  "train": [
+   "There has been a substantial rise in the amount of sweating I experience.",
+   "I've experienced a marked increase in perspiration.",
+   "I have been sweating significantly more than usual.",
+   "There is a noticeable increase in the amount of sweat I produce."
+  ],
+  "heldout": [
+   "I have experienced a large increase in my level of sweating.",
+   "My sweating has become much more pronounced.",
+   "My perspiration has increased to a much greater extent.",
+   "I have noticed a considerable increase in my sweating."
+  ]
+ },
+ "E_97|pos": {
+  "source": "I have a sore throat.",
+  "slot": null,
+  "train": [
+   "I am experiencing a sore throat.",
+   "A sore throat is what I have.",
+   "There is pain in my throat.",
+   "I feel a soreness in my throat."
+  ],
+  "heldout": [
+   "My throat is sore.",
+   "I have pain when I swallow.",
+   "I experience a sore throat.",
+   "My throat feels sore."
+  ]
+ },
+ "E_76|pos": {
+  "source": "I feel slightly dizzy or lightheaded.",
+  "slot": null,
+  "train": [
+   "I feel a bit dizzy or as though I might be lightheaded.",
+   "I feel a little unsteady or lightheaded.",
+   "I feel a bit unsteady or lightheaded."
+  ],
+  "heldout": [
+   "There is a small amount of dizziness or lightheadedness that I feel.",
+   "I feel somewhat dizzy or lightheaded.",
+   "I feel a little dizziness or a sensation of lightheadedness.",
+   "I have a minor sensation of dizziness or feeling as though I might faint."
+  ]
+ },
+ "E_205|pos": {
+  "source": "I suddenly have difficulty opening my mouth or have jaw pain when opening it.",
+  "slot": null,
+  "train": [
+   "I find it suddenly hard to open my mouth, and there's pain when I do.",
+   "I find it suddenly hard to open my mouth and also feel pain in my jaw when I try to do so.",
+   "It has suddenly become difficult to open my mouth, and I feel jaw pain when I try to open it.",
+   "I have difficulty opening my mouth suddenly, and I also have jaw pain when I open it."
+  ],
+  "heldout": [
+   "Opening my mouth is suddenly difficult, and I experience pain when I do.",
+   "Opening my mouth suddenly becomes difficult, and I also feel jaw pain when doing so.",
+   "My jaw suddenly becomes hard to open, and I feel pain when I try to open it.",
+   "Opening my mouth has suddenly become difficult, and I experience jaw pain when I try to open it."
+  ]
+ },
+ "E_128|pos": {
+  "source": "I have felt like I was suffocating for a very short time and was unable to breathe or speak.",
+  "slot": null,
+  "train": [
+   "I felt like I was suffocating briefly, and during that time, I couldn't breathe or speak.",
+   "For a short time, I felt like I couldn't breathe and couldn't speak, as though I was suffocating.",
+   "I had a momentary sensation of suffocation, and during that time, I couldn't breathe or speak."
+  ],
+  "heldout": [
+   "I experienced a feeling of suffocation for a short time, and during that time, I couldn't breathe or speak.",
+   "A very brief time when I felt suffocated and was unable to breathe or speak occurred.",
+   "For a very short time, I felt like I was suffocating and couldn't breathe or speak.",
+   "I felt as though I was suffocating for a very short time, and during that time, I couldn't breathe or speak."
+  ]
+ },
+ "E_39|pos": {
+  "source": "I have felt confused or disorientated lately.",
+  "slot": null,
+  "train": [
+   "Lately, I've experienced confusion or a sense of being disoriented.",
+   "Recently, I've had moments where I felt confused or lost my sense of direction.",
+   "Lately, I've been experiencing confusion or feeling disoriented.",
+   "In recent times, I've felt confused or out of place in my surroundings."
+  ],
+  "heldout": [
+   "Confusion or disorientation has been something I've noticed in myself lately.",
+   "Confusion or disorientation has been something I've been feeling lately.",
+   "In recent times, I have felt confused or disoriented.",
+   "I've been feeling disoriented or confused recently."
+  ]
+ },
+ "E_206|pos": {
+  "source": "I have painful mouth ulcers or sores.",
+  "slot": null,
+  "train": [
+   "Inside my mouth, there are painful ulcers.",
+   "There are painful ulcers in my mouth.",
+   "I experience painful sores inside my mouth.",
+   "I have painful mouth sores."
+  ],
+  "heldout": [
+   "I have sores in my mouth that are painful.",
+   "I have mouth ulcers that cause pain.",
+   "Painful mouth ulcers are what I have.",
+   "Painful sores in my mouth are what I have."
+  ]
+ },
+ "E_52|pos": {
+  "source": "I have double vision.",
+  "slot": null,
+  "train": [
+   "I'm seeing two of everything.",
+   "I see two images instead of one.",
+   "I have a double image in my vision.",
+   "There's a duplication of what I'm looking at."
+  ],
+  "heldout": [
+   "My eyes are showing two pictures where there should be one.",
+   "I'm experiencing diplopia.",
+   "I'm seeing things doubled.",
+   "I see two copies of objects instead of one."
+  ]
+ },
+ "E_203|pos": {
+  "source": "I have intense coughing fits.",
+  "slot": null,
+  "train": [
+   "I suffer from coughing fits that are extremely forceful.",
+   "I suffer from intense coughing fits.",
+   "I have powerful coughing episodes.",
+   "I have fits of intense coughing."
+  ],
+  "heldout": [
+   "I have violent coughing attacks.",
+   "I suffer from violent coughing fits.",
+   "I get intense fits of coughing.",
+   "I endure strong coughing attacks."
+  ]
+ },
+ "E_178|pos": {
+  "source": "I have noticed unusual bleeding or bruising.",
+  "slot": null,
+  "train": [
+   "I've become aware of some unexplained bleeding or bruising.",
+   "I've observed some unexpected bleeding or bruising.",
+   "I have observed unexpected bleeding or bruising.",
+   "I have detected bleeding or bruising that is out of the ordinary."
+  ],
+  "heldout": [
+   "I have experienced bleeding or bruising that seems unusual.",
+   "There has been some unusual bleeding or bruising that I've noticed.",
+   "I have become aware of bleeding or bruising that is unusual.",
+   "I have had bleeding or bruising that is abnormal."
+  ]
+ },
+ "E_45|pos": {
+  "source": "I have been coughing up blood.",
+  "slot": null,
+  "train": [
+   "I have been coughing blood.",
+   "Blood is being brought up by my coughing.",
+   "Blood is expelled from my cough.",
+   "Coughing results in me bringing up blood."
+  ],
+  "heldout": [
+   "I have been bringing up blood when I cough.",
+   "Blood is being coughed up by me.",
+   "Blood has been coming up from my cough.",
+   "I have been expelling blood through coughing."
+  ]
+ },
+ "E_157|pos": {
+  "source": "I have recently had numbness, loss of sensation or tingling in both arms and legs and around my mouth.",
+  "slot": null,
+  "train": [
+   "I have recently been experiencing numbness, absence of sensation, or tingling in both arms and legs and around my mouth.",
+   "Lately, I've experienced numbness, tingling, or a loss of feeling in my arms, legs, and around my mouth.",
+   "I've had numbness, tingling, or a decrease in sensation in both arms and legs and around my mouth recently.",
+   "Lately, I've experienced numbness, a lack of feeling, or tingling in my arms, legs, and near my mouth."
+  ],
+  "heldout": [
+   "Recently, I've had a loss of sensation, tingling, or numbness in both arms and legs, as well as around my mouth.",
+   "I have had numbness, loss of feeling, or tingling in both arms and legs and around my mouth in recent times.",
+   "I've been having numbness, sensory loss, or tingling in my arms, legs, and around my mouth recently.",
+   "Recently, I have had numbness, loss of feeling, or tingling affecting both arms and legs and the area around my mouth."
+  ]
+ },
+ "E_176|pos": {
+  "source": "I have or have had weakness/paralysis in one or more of my limbs or in my face.",
+  "slot": null,
+  "train": [
+   "I experienced or still experience weakness or paralysis in one or more limbs or in my face.",
+   "In the past or at present, I have weakness or paralysis affecting my face or one or more of my limbs.",
+   "Weakness or paralysis in my face or one or more limbs has occurred or is occurring at this time."
+  ],
+  "heldout": [
+   "I have had or currently have weakness or paralysis in my face or in one or more of my limbs.",
+   "There has been or is still a presence of weakness or paralysis in my face or one or more of my limbs.",
+   "At some point, I had weakness or paralysis in my face or in one or more of my limbs, and may still have it."
+  ]
+ },
+ "E_150|pos": {
+  "source": "I have been able to pass stools or gas since my symptoms increased.",
+  "slot": null,
+  "train": [
+   "From the time my symptoms increased, I have been able to pass stools or gas.",
+   "Since my symptoms got worse, I have been passing stools or gas.",
+   "Since the increase in my symptoms, I have been passing stools or gas."
+  ],
+  "heldout": [
+   "I have been passing stools or gas since the time my symptoms increased.",
+   "I have been able to pass stools or gas since my symptoms became stronger.",
+   "I have been passing stools or gas ever since my symptoms worsened.",
+   "I have been passing stools or gas since my symptoms started getting worse."
+  ]
+ },
+ "E_32|pos": {
+  "source": "I have a decrease in appetite.",
+  "slot": null,
+  "train": [
+   "I'm experiencing a reduced appetite.",
+   "My eating habits have diminished.",
+   "I'm having trouble maintaining my usual appetite."
+  ],
+  "heldout": [
+   "My appetite is lower than usual.",
+   "There's a lessening of my desire to eat.",
+   "I notice a decline in my appetite."
+  ]
+ },
+ "E_196|pos": {
+  "source": "I have had surgery within the last month.",
+  "slot": null,
+  "train": [
+   "I underwent surgery during the last month.",
+   "In the last month, I had surgery performed on me.",
+   "In the last month, I had a surgical intervention."
+  ],
+  "heldout": [
+   "In the last month, I had a surgical operation.",
+   "I had a surgical operation within the last month.",
+   "Surgery took place on me in the past month.",
+   "I was operated on within the past month."
+  ]
+ },
+ "E_170|pos": {
+  "source": "I have severe itching in one or both eyes.",
+  "slot": null,
+  "train": [
+   "Severe itching occurs in one or both eyes.",
+   "I feel a strong itch in one or both eyes.",
+   "There is severe itching in one or both of my eyes.",
+   "I have a severe itch in one or both eyes."
+  ],
+  "heldout": [
+   "There is severe itching affecting one or both of my eyes.",
+   "My eyes are affected by severe itching, either one or both.",
+   "Itching is severe in one or both eyes.",
+   "I suffer from severe itching in one or both eyes."
+  ]
+ },
+ "E_77|pos": {
+  "source": "My cough produces colored or more abundant sputum than usual.",
+  "slot": null,
+  "train": [
+   "I've noticed that the sputum from my cough is either colored or more copious than it typically is.",
+   "The sputum I cough up is either colored or more abundant than it has been in the past.",
+   "The sputum I cough up is either colored differently or in greater amounts than what is typical for me."
+  ],
+  "heldout": [
+   "My cough is producing sputum that is either more colored or more abundant than it usually is.",
+   "The sputum from my cough is either more colored or appears in larger quantities than usual.",
+   "My cough is resulting in sputum that is either colored or more plentiful than it normally is."
+  ]
+ },
+ "E_13|pos": {
+  "source": "My symptoms have worsened over the last 2 weeks and progressively less effort is required to cause them.",
+  "slot": null,
+  "train": [
+   "Over the last 2 weeks my symptoms have become worse and it takes less and less effort to bring them on.",
+   "My symptoms got worse in the past 2 weeks and smaller efforts now trigger them.",
+   "For 2 weeks my symptoms have been worsening, and they start with less exertion than before."
+  ],
+  "heldout": [
+   "In the last 2 weeks I have been getting worse, and even lighter effort now causes my symptoms.",
+   "My symptoms have increased over 2 weeks and are set off by less and less activity.",
+   "The past 2 weeks have brought worse symptoms that appear with progressively smaller efforts."
+  ],
+  "by": "hand"
+ },
+ "E_14|pos": {
+  "source": "I have chest pain even at rest.",
+  "slot": null,
+  "train": [
+   "Even when resting, I have chest pain.",
+   "I have chest pain even when I am sitting still.",
+   "Chest pain happens to me even when I am at rest."
+  ],
+  "heldout": [
+   "I get chest pain even when I'm sitting still.",
+   "Chest pain is present even during rest.",
+   "I have chest discomfort even during rest.",
+   "Chest pain occurs even when I'm resting."
+  ]
+ },
+ "E_169|pos": {
+  "source": "My nose or the back of my throat is itchy.",
+  "slot": null,
+  "train": [
+   "Itchiness occurs in my nose or the back of my throat.",
+   "I have an itch either in my nose or on the back of my throat.",
+   "An itch is present in either my nose or the back of my throat.",
+   "The back of my throat or my nose feels itchy."
+  ],
+  "heldout": [
+   "An itch is located in my nose or on the back of my throat.",
+   "I experience an itch in my nose or at the back of my throat.",
+   "There is an itch in my nose or on the back of my throat.",
+   "Either my nose or the back of my throat is experiencing an itch."
+  ]
+ },
+ "E_177|pos": {
+  "source": "I have or have had numbness, loss of sensitivity or tingling somewhere on my body.",
+  "slot": null,
+  "train": [
+   "I have had numbness, loss of feeling, or tingling in certain areas of my body.",
+   "I have experienced numbness, decreased sensitivity, or a tingling feeling in some area of my body.",
+   "I have experienced numbness, a decrease in sensitivity, or tingling in some part of my body."
+  ],
+  "heldout": [
+   "I have had numbness, sensitivity loss, or tingling in one or more parts of my body.",
+   "There has been a time when I experienced numbness, reduced feeling, or a tingling sensation in some part of my body.",
+   "I have felt numbness, loss of feeling, or tingling in some location on my body.",
+   "At some point, I had numbness, a lack of sensitivity, or tingling in a part of my body."
+  ]
+ },
+ "E_175|pos": {
+  "source": "I have noticed new fatigue, vague discomfort, diffuse muscle aches or a change in my general well-being.",
+  "slot": null,
+  "train": [
+   "I've noticed new tiredness, a vague sense of discomfort, widespread muscle aches, or a variation in my overall well-being.",
+   "I've been having new tiredness, a vague sense of discomfort, muscle aches all over, or a change in my general state.",
+   "I've been experiencing new tiredness, a sense of unease, widespread muscle pain, or a shift in how I generally feel.",
+   "I've been experiencing new tiredness, a general sense of unease, widespread muscle pain, or a shift in how I feel overall."
+  ],
+  "heldout": [
+   "I've started to feel new fatigue, some general discomfort, aches in different muscles, or a difference in my usual well-being.",
+   "I've become aware of new fatigue, some vague discomfort, muscle aches throughout my body, or a different feeling in my general well-being.",
+   "I've observed new fatigue, some general discomfort, widespread muscle pain, or a difference in how I feel overall.",
+   "I've become aware of new tiredness, a feeling of discomfort, generalized muscle soreness, or a change in my overall condition."
+  ]
+ },
+ "E_174|pos": {
+  "source": "I have been unintentionally losing weight or have lost my appetite.",
+  "slot": null,
+  "train": [
+   "I am losing weight without meaning to or I no longer feel like eating.",
+   "I have had unintentional weight loss or a loss of appetite.",
+   "I have been dropping weight unintentionally or my appetite has gone."
+  ],
+  "heldout": [
+   "My weight is falling although I am not trying, or I have stopped feeling hungry.",
+   "I have unplanned weight loss or do not want to eat.",
+   "I am getting thinner without intending to, or food no longer appeals to me."
+  ],
+  "by": "hand"
+ },
+ "E_145|pos": {
+  "source": "I have very abundant or very long menstruation periods.",
+  "slot": null,
+  "train": [
+   "I have menstrual cycles that are either very heavy or last a significantly long duration.",
+   "I have either very heavy menstrual bleeding or periods that last a very long time.",
+   "My menstrual flow is either very abundant or my periods last much longer than usual."
+  ],
+  "heldout": [
+   "My menstrual periods are either extremely heavy or last for an unusually long time.",
+   "Either my periods are extremely heavy or they continue for a prolonged time.",
+   "I experience either very heavy bleeding or periods that last much longer than normal."
+  ]
+ },
+ "E_92|pos": {
+  "source": "My cheeks suddenly turned red.",
+  "slot": null,
+  "train": [
+   "My cheeks became red abruptly.",
+   "My cheeks suddenly took on a red color.",
+   "My cheeks turned red all at once.",
+   "My cheeks suddenly flushed."
+  ],
+  "heldout": [
+   "My cheeks turned red in an instant.",
+   "My cheeks turned red unexpectedly.",
+   "My cheeks suddenly became red.",
+   "My cheeks became red suddenly."
+  ]
+ },
+ "E_192|pos": {
+  "source": "Muscle spasms or soreness in my neck keep me from turning my head to one side.",
+  "slot": null,
+  "train": [
+   "There's pain or spasms in my neck that stops me from turning my head to one side.",
+   "Muscle soreness or spasms in my neck prevent me from turning my head to one side.",
+   "I experience muscle spasms or soreness in my neck that stops me from turning my head to one side."
+  ],
+  "heldout": [
+   "My neck muscles are either sore or spasming, which prevents me from turning my head to one side.",
+   "The muscle spasms or soreness in my neck keep me from being able to turn my head to one side.",
+   "My neck is affected by muscle spasms or soreness, which keeps me from turning my head to one side."
+  ]
+ },
+ "E_188|pos": {
+  "source": "I have pale stools and dark urine.",
+  "slot": null,
+  "train": [
+   "My stools appear pale and my urine appears dark.",
+   "My stools are pale and my urine is dark.",
+   "I have light-colored stools and dark-colored urine."
+  ],
+  "heldout": [
+   "I have stools that are pale in color and urine that is dark.",
+   "I experience pale-colored stools and dark-colored urine.",
+   "My bowel movements are pale and my urine is dark in color.",
+   "I have stools that are light in color and urine that is dark."
+  ]
+ },
+ "E_164|pos": {
+  "source": "I feel my heart is beating very irregularly or in a disorganized pattern.",
+  "slot": null,
+  "train": [
+   "I experience my heart as beating in an irregular and non-uniform fashion.",
+   "My heartbeat feels completely out of rhythm or chaotic.",
+   "The rhythm of my heart feels jumbled or lacking in order."
+  ],
+  "heldout": [
+   "My heart rhythm feels completely out of sync or chaotic.",
+   "I notice my heart is pulsing in an irregular and uncoordinated way.",
+   "My heart seems to be beating in an uneven and jumbled manner."
+  ]
+ },
+ "E_193|pos": {
+  "source": "I have annoying muscle spasms in my face, neck or another part of my body.",
+  "slot": null,
+  "train": [
+   "I have annoying muscle cramps in my face, neck, or another part of my body.",
+   "I get irritating muscle twitches in my face, neck, or another part of my body.",
+   "I have irritating muscle contractions in my face, neck, or another part of my body.",
+   "I get bothersome muscle jerks in my face, neck, or another part of my body."
+  ],
+  "heldout": [
+   "I experience annoying muscle jerking in my face, neck, or another part of my body.",
+   "I experience bothersome muscle twitches in my face, neck, or elsewhere on my body.",
+   "There are annoying muscle cramps occurring in my face, neck, or another part of my body.",
+   "My face, neck, or other areas of my body have irritating muscle contractions."
+  ]
+ },
+ "E_168|pos": {
+  "source": "I have trouble keeping my tongue in my mouth.",
+  "slot": null,
+  "train": [
+   "I find it hard to keep my tongue inside my mouth.",
+   "I have difficulty keeping my tongue within my mouth.",
+   "My tongue tends to come out of my mouth."
+  ],
+  "heldout": [
+   "I have a hard time keeping my tongue in my mouth.",
+   "I experience trouble keeping my tongue in my mouth.",
+   "I struggle with keeping my tongue in my mouth.",
+   "It's difficult for me to hold my tongue in my mouth."
+  ]
+ },
+ "E_180|pos": {
+  "source": "I am unable to control the direction of my eyes.",
+  "slot": null,
+  "train": [
+   "I am not able to steer my eyes in any particular direction.",
+   "I cannot influence the path my eyes take.",
+   "I have no ability to direct the movement of my eyes."
+  ],
+  "heldout": [
+   "I can't make my eyes move in the direction I want.",
+   "My eyes don't follow the direction I intend them to.",
+   "It's not possible for me to guide my eyes where I want them to go."
+  ]
+ },
+ "E_67|pos": {
+  "source": "I have bouts of choking or shortness of breath that wake me up at night.",
+  "slot": null,
+  "train": [
+   "I wake up during the night because of episodes of choking or trouble breathing.",
+   "There are times during the night when I choke or feel out of breath, which wakes me.",
+   "I wake up in the middle of the night due to choking or having trouble breathing."
+  ],
+  "heldout": [
+   "Choking or shortness of breath occurs at night and causes me to wake up.",
+   "I experience choking or shortness of breath during the night, which causes me to wake up.",
+   "I get episodes of choking or breathlessness that disturb my sleep at night."
+  ]
+ },
+ "E_78|pos": {
+  "source": "I drink alcohol excessively or have an addiction to alcohol.",
+  "slot": null,
+  "train": [
+   "I have a problem with drinking too much alcohol or am dependent on it.",
+   "I drink alcohol too much or suffer from an alcohol addiction.",
+   "I consume alcohol in excessive amounts or am addicted to it.",
+   "I drink alcohol beyond what is healthy or have an alcohol addiction."
+  ],
+  "heldout": [
+   "I take in alcohol in large amounts or am addicted to it.",
+   "I use alcohol in excessive quantities or have an addiction to it.",
+   "I engage in heavy drinking or am addicted to alcohol.",
+   "I consume alcohol in excessive amounts or am dependent on it."
+  ]
+ },
+ "E_146|pos": {
+  "source": "I am taking new oral anticoagulants (NOACs).",
+  "slot": null,
+  "train": [
+   "I'm prescribed new oral anticoagulants, also referred to as NOACs.",
+   "I am prescribed new oral anticoagulants, known by the acronym NOACs.",
+   "I use new oral anticoagulants, commonly abbreviated as NOACs.",
+   "I am currently on new oral anticoagulants, known as NOACs."
+  ],
+  "heldout": [
+   "I'm on medication that is a new type of oral anticoagulant, or NOAC.",
+   "I take new oral anticoagulants, which are called NOACs.",
+   "I use new oral anticoagulants (NOACs) as part of my treatment.",
+   "I take new oral anticoagulants, which are classified as NOACs."
+  ]
+ },
+ "E_171|pos": {
+  "source": "I feel detached from my own body or my surroundings.",
+  "slot": null,
+  "train": [
+   "I perceive myself as being apart from my body and from my surroundings.",
+   "I feel separated from my physical form and from my surroundings.",
+   "I sense a lack of connection between myself and my body or the world around me."
+  ],
+  "heldout": [
+   "I have a feeling of being disconnected from my body or my immediate surroundings.",
+   "I experience a sense of separation from my body or the environment around me.",
+   "There is a feeling of disconnection from my own body or from the people and things around me."
+  ]
+ },
+ "E_111|pos": {
+  "source": "I feel like I am dying or was afraid that I was about to die.",
+  "slot": null,
+  "train": [
+   "I felt like death was coming or I was afraid I was about to die.",
+   "I experienced a feeling of dying or I was afraid I was going to die.",
+   "I thought I was going to die or I was afraid I was about to die.",
+   "It felt as though I was on the verge of death or I was terrified I was going to die."
+  ],
+  "heldout": [
+   "I felt like death was imminent or I was frightened that I was about to die.",
+   "I felt as if I were dying or I was afraid that I was about to die.",
+   "I had the sensation of being on the brink of death or I was scared I was going to die.",
+   "I had a sense that I was dying or I was afraid I was about to die."
+  ]
+ },
+ "E_182|pos": {
+  "source": "I have greenish or yellowish nasal discharge.",
+  "slot": null,
+  "train": [
+   "I have a nasal discharge that is greenish or yellowish.",
+   "The mucus coming from my nose is greenish or yellowish.",
+   "My nasal discharge is either greenish or yellowish in color.",
+   "The color of my nasal mucus is greenish or yellowish."
+  ],
+  "heldout": [
+   "What comes out of my nose is greenish or yellowish mucus.",
+   "I notice that my nasal secretions are greenish or yellowish.",
+   "The discharge from my nose is colored greenish or yellowish.",
+   "My nose produces discharge that is greenish or yellowish."
+  ]
+ },
+ "E_103|pos": {
+  "source": "I have lost my sense of smell.",
+  "slot": null,
+  "train": [
+   "I've completely lost the ability to smell.",
+   "Smelling things has completely disappeared for me.",
+   "I have completely lost the sense of smell.",
+   "My ability to smell has disappeared."
+  ],
+  "heldout": [
+   "I have become completely anosmic.",
+   "I have completely lost the ability to smell.",
+   "I have an absence of the sense of smell.",
+   "My sense of smell has disappeared completely."
+  ]
+ },
+ "E_23|pos": {
+  "source": "I sometimes temporarily stop breathing while I am asleep.",
+  "slot": null,
+  "train": [
+   "There are times when I temporarily cease to breathe while sleeping.",
+   "On occasion, I stop breathing for a short duration when I'm asleep.",
+   "There are moments when I cease to breathe for a short while while asleep."
+  ],
+  "heldout": [
+   "On occasion, my breathing ceases for a short time during the night.",
+   "During my sleep, I sometimes have brief episodes where I stop breathing.",
+   "During sleep, I sometimes have brief episodes where I stop breathing."
+  ]
+ },
+ "E_105|pos": {
+  "source": "I have had a heart attack or have angina.",
+  "slot": null,
+  "train": [
+   "A heart attack or angina is what I have had.",
+   "I have had a heart attack, or I have angina.",
+   "I have either a heart attack or angina.",
+   "I have experienced either a heart attack or angina."
+  ],
+  "heldout": [
+   "I have had either a heart attack or angina.",
+   "It is either a heart attack or angina that I have had.",
+   "I have either had a heart attack or have angina.",
+   "Either I had a heart attack or I have angina."
+  ]
+ },
+ "E_108|pos": {
+  "source": "I have a problem with poor circulation.",
+  "slot": null,
+  "train": [
+   "I have a circulation issue.",
+   "I have circulation problems.",
+   "There is a problem with the way blood flows through my body."
+  ],
+  "heldout": [
+   "I deal with poor blood circulation.",
+   "I experience issues with my circulation.",
+   "I have trouble with blood circulation.",
+   "I suffer from circulation difficulties."
+  ]
+ },
+ "E_104|pos": {
+  "source": "I have high blood pressure or take medications to treat high blood pressure.",
+  "slot": null,
+  "train": [
+   "I either have high blood pressure or I'm using medication to treat it.",
+   "I either have high blood pressure or I'm on drugs to treat it.",
+   "I either have hypertension or I'm on medication for hypertension.",
+   "I either experience high blood pressure or I take medicine for it."
+  ],
+  "heldout": [
+   "I either suffer from elevated blood pressure or I take drugs to manage it.",
+   "I either have high blood pressure or I take medications for high blood pressure.",
+   "I either have elevated blood pressure or I'm taking medications for it.",
+   "I either have hypertension or I'm taking medication to treat hypertension."
+  ]
+ },
+ "E_79|pos": {
+  "source": "I smoke cigarettes.",
+  "slot": null,
+  "train": [
+   "I take in cigarette smoke.",
+   "I have cigarettes.",
+   "I use cigarettes for smoking.",
+   "I use tobacco cigarettes."
+  ],
+  "heldout": [
+   "I engage in the act of smoking cigarettes.",
+   "I inhale cigarette smoke.",
+   "I light up cigarettes.",
+   "I consume cigarettes."
+  ]
+ },
+ "E_71|pos": {
+  "source": "I have high cholesterol or take medications to treat high cholesterol.",
+  "slot": null,
+  "train": [
+   "I either suffer from high cholesterol or I use medication to manage high cholesterol.",
+   "I either have high cholesterol or I take medication to treat high cholesterol.",
+   "I either have high cholesterol or I take drugs to treat high cholesterol."
+  ],
+  "heldout": [
+   "I either have high cholesterol or I take prescribed medication for high cholesterol.",
+   "I either have high cholesterol or I use medication to treat high cholesterol.",
+   "I either have high cholesterol or I take medicines for high cholesterol.",
+   "I either have high cholesterol or I am on medication to treat high cholesterol."
+  ]
+ },
+ "E_41|pos": {
+  "source": "I have been in contact with a person with similar symptoms in the past 2 weeks.",
+  "slot": null,
+  "train": [
+   "Someone I was around in the past 2 weeks had similar symptoms.",
+   "In the last 2 weeks I was in contact with a person who had the same kind of symptoms.",
+   "I have been near someone with similar complaints during the past 2 weeks."
+  ],
+  "heldout": [
+   "A person I met within the last 2 weeks was ill in a similar way.",
+   "I spent time with someone showing similar symptoms in the past 2 weeks.",
+   "Within the past 2 weeks I was exposed to a person with symptoms like mine."
+  ],
+  "by": "hand"
+ },
+ "E_100|pos": {
+  "source": "I currently take hormones.",
+  "slot": null,
+  "train": [
+   "I am currently receiving hormone therapy.",
+   "I am currently undergoing hormone treatment.",
+   "I am currently on hormone therapy.",
+   "I am currently prescribed hormones."
+  ],
+  "heldout": [
+   "At present, I receive hormone treatment.",
+   "Hormones are part of my current medication regimen.",
+   "At this time, I receive hormone treatment.",
+   "I am taking hormone medications at this time."
+  ]
+ },
+ "E_69|pos": {
+  "source": "I have diabetes.",
+  "slot": null,
+  "train": [
+   "I have been told I have diabetes.",
+   "Diabetes is part of my health condition.",
+   "I am diagnosed with diabetes.",
+   "I have this condition called diabetes."
+  ],
+  "heldout": [
+   "I carry the diagnosis of diabetes.",
+   "I suffer from diabetes.",
+   "Diabetes is something I have.",
+   "I live with diabetes."
+  ]
+ },
+ "E_167|pos": {
+  "source": "I am pregnant or think I am pregnant.",
+  "slot": null,
+  "train": [
+   "I believe I am pregnant or I may be pregnant.",
+   "I am pregnant or I have doubts about whether I am pregnant.",
+   "I am pregnant or I have reason to believe I am pregnant.",
+   "I am pregnant or I suspect I am pregnant."
+  ],
+  "heldout": [
+   "I might be pregnant or I could be pregnant.",
+   "I could be pregnant or I am pregnant.",
+   "I may be pregnant or I am pregnant.",
+   "I think I might be pregnant or I am pregnant."
+  ]
+ },
+ "E_115|pos": {
+  "source": "I have had unprotected sex with more than one partner in the last 6 months.",
+  "slot": null,
+  "train": [
+   "In the last 6 months I had sex without protection with more than one partner.",
+   "I have had several partners in the last 6 months and did not use protection.",
+   "Over the past 6 months I had unprotected intercourse with more than one person."
+  ],
+  "heldout": [
+   "During the last 6 months I slept with more than one partner without using a condom.",
+   "I had unprotected sexual contact with multiple partners in the past 6 months.",
+   "More than one partner in the last 6 months, and we did not use protection."
+  ],
+  "by": "hand"
+ },
+ "E_70|pos": {
+  "source": "I am significantly overweight compared to people of the same height as me.",
+  "slot": null,
+  "train": [
+   "Compared to people my height, I have a much greater weight.",
+   "I weigh a lot more than others who are the same height as I am.",
+   "My weight is much higher than what is typical for individuals with my height.",
+   "I am substantially heavier than individuals of the same height."
+  ],
+  "heldout": [
+   "My weight is far beyond what is usual for someone of my height.",
+   "My weight is significantly greater than what is seen in people of my height.",
+   "I weigh considerably more than others who are the same height as me.",
+   "I am much heavier than people who are at my height."
+  ]
+ },
+ "E_10|pos": {
+  "source": "I am taking or have recently taken anti-inflammatory drugs (NSAIDs).",
+  "slot": null,
+  "train": [
+   "I have been using nonsteroidal anti-inflammatory medications recently.",
+   "I have recently started taking drugs that reduce inflammation, known as NSAIDs.",
+   "I have been using medications classified as NSAIDs for inflammation control recently."
+  ],
+  "heldout": [
+   "I have taken anti-inflammatory drugs, which are referred to as NSAIDs, recently.",
+   "I was taking NSAIDs, which are a type of anti-inflammatory drug, recently.",
+   "I have recently used drugs that fall under the category of NSAIDs for inflammation."
+  ]
+ },
+ "E_165|pos": {
+  "source": "Some of my family members have had a pneumothorax.",
+  "slot": null,
+  "train": [
+   "I have relatives who have had a pneumothorax.",
+   "There are family members of mine who have had a pneumothorax.",
+   "A few relatives of mine have experienced a pneumothorax.",
+   "Among my family, some have had a pneumothorax."
+  ],
+  "heldout": [
+   "Several people in my family have had a pneumothorax.",
+   "A number of my family members have had a pneumothorax.",
+   "I have some family members who have had a pneumothorax.",
+   "Some of the people in my family have had a pneumothorax."
+  ]
+ },
+ "E_8|pos": {
+  "source": "I currently undergo dialysis.",
+  "slot": null,
+  "train": [
+   "Dialysis is the procedure I am currently having done.",
+   "I am currently being treated with dialysis.",
+   "I am currently receiving dialysis treatment."
+  ],
+  "heldout": [
+   "I am currently undergoing dialysis treatment.",
+   "I am currently in dialysis.",
+   "Dialysis is the treatment I am undergoing at this time."
+  ]
+ },
+ "E_25|pos": {
+  "source": "My family members have been diagnosed with cluster headaches.",
+  "slot": null,
+  "train": [
+   "My relatives have received a diagnosis of cluster headaches.",
+   "My family has been found to have cluster headaches through medical diagnosis.",
+   "Cluster headaches have been diagnosed among my family members.",
+   "My family members have been diagnosed with the condition known as cluster headaches."
+  ],
+  "heldout": [
+   "Cluster headaches are a diagnosis that has been confirmed in my family.",
+   "Cluster headaches have been diagnosed in my family members.",
+   "It has been determined that my family members suffer from cluster headaches.",
+   "My family members have undergone diagnosis and been identified with cluster headaches."
+  ]
+ },
+ "E_184|pos": {
+  "source": "I take medication that dilates my blood vessels.",
+  "slot": null,
+  "train": [
+   "I take a medication that relaxes my blood vessels.",
+   "I take a medicine that makes my blood vessels expand.",
+   "I take a drug that enlarges my blood vessels.",
+   "I take a medication that opens up my blood vessels."
+  ],
+  "heldout": [
+   "I use a medicine that allows my blood vessels to widen.",
+   "I take a medication that causes my blood vessels to widen.",
+   "I use a drug that causes my blood vessels to widen.",
+   "I use a drug that increases the size of my blood vessels."
+  ]
+ },
+ "E_185|pos": {
+  "source": "I have had a head trauma.",
+  "slot": null,
+  "train": [
+   "I had a trauma to my head.",
+   "I had trauma to my head.",
+   "I suffered a head trauma.",
+   "I experienced a head injury."
+  ],
+  "heldout": [
+   "I went through a head injury.",
+   "I had an injury to the head.",
+   "A head trauma occurred to me.",
+   "There was a head trauma that I went through."
+  ]
+ },
+ "E_99|pos": {
+  "source": "I or a member of my family have had migraines.",
+  "slot": null,
+  "train": [
+   "Migraines have been present in me or a family member.",
+   "Migraines have affected me or a member of my family.",
+   "One of us in my family has had migraines.",
+   "I or another family member have suffered from migraines."
+  ],
+  "heldout": [
+   "I or someone in my family have had migraines.",
+   "I or a relative have experienced migraines.",
+   "There has been a case of migraines in myself or a family member.",
+   "A migraine has occurred in myself or someone close to me."
+  ]
+ },
+ "E_107|pos": {
+  "source": "I have had a stroke.",
+  "slot": null,
+  "train": [
+   "I had a stroke.",
+   "I went through a stroke.",
+   "I suffered from a stroke.",
+   "I endured a stroke."
+  ],
+  "heldout": [
+   "I was affected by a stroke.",
+   "A stroke occurred in me.",
+   "I experienced a stroke.",
+   "A stroke happened to me."
+  ]
+ },
+ "E_226|pos": {
+  "source": "I am more likely to develop common allergies than the general population.",
+  "slot": null,
+  "train": [
+   "Common allergies are more likely to occur in me than in people from the general population.",
+   "I am at a higher likelihood of having common allergies than the rest of the population.",
+   "Common allergies are more likely to affect me than they are the general public.",
+   "I face a greater probability of developing common allergies than the average individual."
+  ],
+  "heldout": [
+   "Compared to the general population, I am more prone to common allergies.",
+   "It is more probable for me to experience common allergies than the average person.",
+   "I have a greater risk of developing typical allergies than others in the general population.",
+   "My chances of getting common allergies are higher compared to most people."
+  ]
+ },
+ "E_62|pos": {
+  "source": "I regularly take stimulant drugs.",
+  "slot": null,
+  "train": [
+   "I regularly ingest stimulant drugs.",
+   "I take stimulant drugs as part of my routine.",
+   "I consistently take stimulant medications.",
+   "I regularly consume stimulant drugs."
+  ],
+  "heldout": [
+   "I am taking stimulant drugs regularly.",
+   "Stimulant drugs are something I take routinely.",
+   "I regularly use stimulant drugs.",
+   "I consistently use stimulant medications."
+  ]
+ },
+ "E_49|pos": {
+  "source": "I work in a daycare.",
+  "slot": null,
+  "train": [
+   "I'm involved in working at a daycare.",
+   "I'm employed at a daycare center.",
+   "I work at a daycare location.",
+   "My job is at a daycare facility."
+  ],
+  "heldout": [
+   "I have a job at a daycare.",
+   "I'm working in a daycare setting.",
+   "I hold a position at a daycare.",
+   "I'm currently working at a daycare."
+  ]
+ },
+ "E_95|pos": {
+  "source": "I have Parkinson's disease.",
+  "slot": null,
+  "train": [
+   "The diagnosis I have is Parkinson's disease.",
+   "I suffer from Parkinson's disease.",
+   "I am diagnosed with Parkinson's disease.",
+   "I have Parkinson's disease as my medical condition."
+  ],
+  "heldout": [
+   "I have been identified as having Parkinson's disease.",
+   "I am under a diagnosis of Parkinson's disease.",
+   "I live with Parkinson's disease.",
+   "Parkinson's disease is my condition."
+  ]
+ },
+ "E_204|pos": {
+  "source": "In the last 4 weeks, I have traveled to [PLACE].",
+  "slot": "PLACE",
+  "train": [
+   "During the last 4 weeks, I was at [PLACE].",
+   "Within the last 4 weeks, I have been to [PLACE].",
+   "Over the past 4 weeks, I went to [PLACE].",
+   "I have visited [PLACE] over the course of the last 4 weeks."
+  ],
+  "heldout": [
+   "In the previous 4 weeks, I visited [PLACE].",
+   "I have gone to [PLACE] in the last 4 weeks.",
+   "For the last 4 weeks, I have been to [PLACE].",
+   "In the last 4 weeks, my travel included going to [PLACE]."
+  ]
+ },
+ "E_204|neg": {
+  "source": "I have not traveled anywhere in the last 4 weeks.",
+  "slot": null,
+  "train": [
+   "I have not been abroad in the last 4 weeks.",
+   "In the last 4 weeks I did not travel.",
+   "I stayed in my own area for the last 4 weeks."
+  ],
+  "heldout": [
+   "There has been no travel for me in the past 4 weeks.",
+   "I have not gone on any trips during the last 4 weeks.",
+   "I did not leave the country in the past 4 weeks."
+  ],
+  "by": "hand"
+ },
+ "E_37|pos": {
+  "source": "I have metastatic cancer.",
+  "slot": null,
+  "train": [
+   "I have cancer that has moved to other organs.",
+   "My cancer has spread to other parts of my body.",
+   "I am living with metastatic cancer.",
+   "The cancer has spread to different locations in my body."
+  ],
+  "heldout": [
+   "The cancer has moved to other areas beyond the original site.",
+   "I have a form of cancer that has spread.",
+   "My diagnosis is metastatic cancer.",
+   "I have cancer that has metastasized."
+  ]
+ },
+ "E_153|pos": {
+  "source": "I am being treated for osteoporosis.",
+  "slot": null,
+  "train": [
+   "I have started treatment for osteoporosis.",
+   "I'm undergoing treatment for a diagnosis of osteoporosis.",
+   "Osteoporosis is the condition for which I'm being treated.",
+   "Osteoporosis is the condition I'm currently receiving treatment for."
+  ],
+  "heldout": [
+   "I'm being managed medically for osteoporosis.",
+   "The medical care I'm receiving is for osteoporosis.",
+   "The treatment I'm receiving is for osteoporosis.",
+   "I'm in treatment for osteoporosis."
+  ]
+ },
+ "E_124|pos": {
+  "source": "I have had to use a bronchodilator in the past.",
+  "slot": null,
+  "train": [
+   "In the past, I used a bronchodilator.",
+   "I used a bronchodilator previously.",
+   "I used to use a bronchodilator."
+  ],
+  "heldout": [
+   "At some point in the past, I used a bronchodilator.",
+   "There was a time when I used a bronchodilator.",
+   "I have used a bronchodilator before.",
+   "I used a bronchodilator in earlier times."
+  ]
+ },
+ "E_98|pos": {
+  "source": "I have a hiatal hernia.",
+  "slot": null,
+  "train": [
+   "I suffer from a hiatal hernia.",
+   "I have been told I have a hiatal hernia.",
+   "I have a hiatal hernia, that is my situation."
+  ],
+  "heldout": [
+   "There is a hiatal hernia present in me.",
+   "I am diagnosed with a hiatal hernia.",
+   "A hiatal hernia is my condition.",
+   "I live with a hiatal hernia."
+  ]
+ },
+ "E_116|pos": {
+  "source": "I have had a cold in the last 2 weeks.",
+  "slot": null,
+  "train": [
+   "I caught a cold within the last 2 weeks.",
+   "During the past 2 weeks I had a cold.",
+   "I was ill with a cold in the last 2 weeks."
+  ],
+  "heldout": [
+   "In the past 2 weeks I came down with a cold.",
+   "A cold affected me at some point in the last 2 weeks.",
+   "I got a cold within the past 2 weeks."
+  ],
+  "by": "hand"
+ },
+ "E_48|pos": {
+  "source": "I live with 4 or more people.",
+  "slot": null,
+  "train": [
+   "At least 4 other people live with me.",
+   "I share my home with 4 or more people.",
+   "There are 4 or more people living with me."
+  ],
+  "heldout": [
+   "My household includes 4 or more other people.",
+   "I live in a home with at least 4 others.",
+   "4 or more people live in the same house as me."
+  ],
+  "by": "hand"
+ },
+ "E_2|pos": {
+  "source": "I am infected with the human immunodeficiency virus (HIV).",
+  "slot": null,
+  "train": [
+   "The human immunodeficiency virus (HIV) is present in my body.",
+   "I have the human immunodeficiency virus (HIV).",
+   "I carry the human immunodeficiency virus (HIV).",
+   "The human immunodeficiency virus (HIV) is in my system."
+  ],
+  "heldout": [
+   "I have been infected by the human immunodeficiency virus (HIV).",
+   "I am living with the human immunodeficiency virus (HIV).",
+   "The human immunodeficiency virus (HIV) is part of my current medical condition.",
+   "I am a person with the human immunodeficiency virus (HIV)."
+  ]
+ },
+ "E_227|pos": {
+  "source": "I am immunosuppressed.",
+  "slot": null,
+  "train": [
+   "I have an impaired immune response.",
+   "I have a weakened immune system.",
+   "My immune system is suppressed."
+  ],
+  "heldout": [
+   "I am currently immunosuppressed.",
+   "I am in a state of immunosuppression.",
+   "My immune function is reduced."
+  ]
+ },
+ "E_61|pos": {
+  "source": "I am currently using intravenous drugs.",
+  "slot": null,
+  "train": [
+   "I inject drugs at present.",
+   "I am a current user of injected drugs.",
+   "I shoot drugs into my veins."
+  ],
+  "heldout": [
+   "I currently use drugs by needle.",
+   "I take drugs by injecting them into a vein.",
+   "At the moment I inject drugs intravenously."
+  ],
+  "by": "hand"
+ },
+ "E_47|pos": {
+  "source": "I suffer from Crohn's disease or ulcerative colitis (UC).",
+  "slot": null,
+  "train": [
+   "My condition is either Crohn's disease or ulcerative colitis (UC).",
+   "I am dealing with either Crohn's disease or ulcerative colitis (UC).",
+   "I have been diagnosed with Crohn's disease or ulcerative colitis (UC).",
+   "Crohn's disease or ulcerative colitis (UC) is what I'm living with."
+  ],
+  "heldout": [
+   "I live with Crohn's disease or ulcerative colitis (UC).",
+   "Either Crohn's disease or ulcerative colitis (UC) is what I have.",
+   "I have either Crohn's disease or ulcerative colitis (UC).",
+   "I am diagnosed with Crohn's disease or ulcerative colitis (UC)."
+  ]
+ },
+ "E_27|pos": {
+  "source": "I have had a sexually transmitted infection.",
+  "slot": null,
+  "train": [
+   "I was diagnosed with a sexually transmitted infection.",
+   "A sexually transmitted infection has been confirmed in me.",
+   "A sexually transmitted infection is present in me.",
+   "I have been confirmed to have a sexually transmitted infection."
+  ],
+  "heldout": [
+   "I have been identified as having a sexually transmitted infection.",
+   "I have a sexually transmitted infection.",
+   "I have tested positive for a sexually transmitted infection.",
+   "I was found to have a sexually transmitted infection."
+  ]
+ },
+ "E_143|pos": {
+  "source": "I exercise regularly, 4 times per week or more.",
+  "slot": null,
+  "train": [
+   "I work out regularly, at least 4 times per week.",
+   "I exercise 4 or more times a week on a regular basis.",
+   "Regular exercise is part of my week, 4 times or more."
+  ],
+  "heldout": [
+   "I train at least 4 times every week.",
+   "I am physically active on a regular basis, 4 or more sessions a week.",
+   "I do sport regularly, no fewer than 4 times weekly."
+  ],
+  "by": "hand"
+ },
+ "E_191|pos": {
+  "source": "I am a former smoker.",
+  "slot": null,
+  "train": [
+   "I smoked before, but I have stopped.",
+   "I was once a smoker, but I have quit.",
+   "I was a smoker, but I have stopped."
+  ],
+  "heldout": [
+   "I smoked in the past, but I have quit.",
+   "I once smoked, but I have stopped completely.",
+   "I had a history of smoking, but I have given it up."
+  ]
+ },
+ "E_208|pos": {
+  "source": "My BMI is less than 18.5, or I am underweight.",
+  "slot": null,
+  "train": [
+   "I have a BMI less than 18.5, and I am underweight.",
+   "My BMI falls below 18.5, so I am considered underweight.",
+   "I am underweight because my BMI is under 18.5.",
+   "I have a BMI below 18.5, which means I am underweight."
+  ],
+  "heldout": [
+   "My BMI is under 18.5, and that classifies me as underweight.",
+   "I am underweight, which is indicated by my BMI being less than 18.5.",
+   "I have a BMI that is less than 18.5, making me underweight.",
+   "I am underweight, and my BMI is below 18.5."
+  ]
+ },
+ "E_126|pos": {
+  "source": "I have liver cirrhosis.",
+  "slot": null,
+  "train": [
+   "The condition I have is liver cirrhosis.",
+   "Liver cirrhosis is the disease I live with.",
+   "Liver cirrhosis is what I have been diagnosed with.",
+   "The medical report says I have liver cirrhosis."
+  ],
+  "heldout": [
+   "My diagnosis is liver cirrhosis.",
+   "I suffer from liver cirrhosis.",
+   "I have been diagnosed with liver cirrhosis.",
+   "I was told I have liver cirrhosis."
+  ]
+ },
+ "E_189|pos": {
+  "source": "I have had sexual intercourse with an HIV-positive partner in the past 12 months.",
+  "slot": null,
+  "train": [
+   "Over the last 12 months, I had sexual activity with someone who is HIV-positive.",
+   "Within the last 12 months, I had sexual relations with someone who is HIV-positive.",
+   "During the last 12 months, I had sexual contact with an individual who is HIV-positive."
+  ],
+  "heldout": [
+   "During the last 12 months, I had sex with an individual who has tested positive for HIV.",
+   "Over the course of the last 12 months, I had sex with an individual who has HIV.",
+   "In the past 12 months, I had sexual intercourse with a person who has HIV."
+  ]
+ },
+ "E_7|pos": {
+  "source": "I have a poor diet.",
+  "slot": null,
+  "train": [
+   "I have a diet that is low in quality.",
+   "I have an unhealthy way of eating.",
+   "I have an unhealthy diet."
+  ],
+  "heldout": [
+   "I consume a lot of unhealthy food.",
+   "The food I consume is of low quality.",
+   "My diet lacks proper nutrition."
+  ]
+ },
+ "E_24|pos": {
+  "source": "I have been diagnosed with anemia before.",
+  "slot": null,
+  "train": [
+   "I had a prior medical diagnosis of anemia.",
+   "In the past, I received a diagnosis of anemia.",
+   "I was found to have anemia in a prior medical evaluation.",
+   "Anemia was detected in me earlier."
+  ],
+  "heldout": [
+   "I was previously diagnosed with anemia.",
+   "Anemia was identified in me during a previous medical checkup.",
+   "I had anemia diagnosed at some point in the past.",
+   "Anemia was diagnosed in me earlier."
+  ]
+ },
+ "E_26|pos": {
+  "source": "I have some family members who have been diagnosed with anemia.",
+  "slot": null,
+  "train": [
+   "Among my family, there are individuals who have been diagnosed with anemia.",
+   "Anemia has been diagnosed in a few of my family members.",
+   "There are individuals in my family who have been diagnosed with anemia.",
+   "Some of my family members have undergone diagnosis and been found to have anemia."
+  ],
+  "heldout": [
+   "I have family members who have anemia as a diagnosed condition.",
+   "There are some relatives of mine who have been diagnosed with anemia.",
+   "I have relatives who have been found to have anemia through medical testing.",
+   "A few people in my family have received a diagnosis of anemia."
+  ]
+ },
+ "E_113|pos": {
+  "source": "I have chronic kidney failure.",
+  "slot": null,
+  "train": [
+   "Chronic kidney failure is my condition.",
+   "I have been living with chronic kidney failure.",
+   "My medical condition is chronic kidney failure.",
+   "I live with chronic kidney failure."
+  ],
+  "heldout": [
+   "I suffer from chronic kidney failure.",
+   "Chronic kidney failure is what I have.",
+   "I am diagnosed with chronic kidney failure.",
+   "I experience chronic kidney failure."
+  ]
+ },
+ "E_160|pos": {
+  "source": "I was born prematurely or suffered a complication at birth.",
+  "slot": null,
+  "train": [
+   "I was born early or had a problem during my birth.",
+   "I was born early or had an issue at the time of my birth.",
+   "I was born before my full term or had a complication during birth.",
+   "I was born prematurely or had a complication during delivery."
+  ],
+  "heldout": [
+   "I was born before full term or had a complication when I was born.",
+   "I was born prematurely or had a complication during my birth.",
+   "I was born before my due date or experienced a birth-related complication.",
+   "I was born early or encountered a complication at birth."
+  ]
+ },
+ "E_28|pos": {
+  "source": "Some members of my family have been diagnosed with myasthenia gravis.",
+  "slot": null,
+  "train": [
+   "Some of my close relatives have been diagnosed with myasthenia gravis.",
+   "Some of the people related to me have been diagnosed with myasthenia gravis.",
+   "A number of people in my family have been diagnosed with myasthenia gravis.",
+   "Myasthenia gravis is a condition that has been diagnosed in some of my family members."
+  ],
+  "heldout": [
+   "There are individuals in my family who have been diagnosed with myasthenia gravis.",
+   "There are people in my family who have been diagnosed with myasthenia gravis.",
+   "Myasthenia gravis has been diagnosed in some relatives of mine.",
+   "Several family members have received a diagnosis of myasthenia gravis."
+  ]
+ },
+ "E_20|pos": {
+  "source": "I have rheumatoid arthritis.",
+  "slot": null,
+  "train": [
+   "I have been diagnosed with rheumatoid arthritis.",
+   "My diagnosis is rheumatoid arthritis.",
+   "Rheumatoid arthritis is a condition I live with.",
+   "Rheumatoid arthritis is something I have."
+  ],
+  "heldout": [
+   "Rheumatoid arthritis is the condition I have.",
+   "I have the autoimmune condition known as rheumatoid arthritis.",
+   "I suffer from rheumatoid arthritis.",
+   "I am diagnosed with rheumatoid arthritis."
+  ]
+ },
+ "E_80|pos": {
+  "source": "I have been diagnosed with depression.",
+  "slot": null,
+  "train": [
+   "I was diagnosed with depression.",
+   "I received a diagnosis indicating depression.",
+   "My diagnosis is depression.",
+   "The doctor diagnosed me with depression."
+  ],
+  "heldout": [
+   "Depression is the condition I have been diagnosed with.",
+   "Depression was the diagnosis I was given.",
+   "They diagnosed me with depression.",
+   "A diagnosis of depression has been made for me."
+  ]
+ },
+ "E_40|pos": {
+  "source": "I have been in contact with someone who has had pertussis (whooping cough).",
+  "slot": null,
+  "train": [
+   "I came into contact with a person who had pertussis (whooping cough).",
+   "I had interaction with someone who had pertussis (whooping cough).",
+   "I was in the presence of a person who had pertussis (whooping cough).",
+   "I had contact with an individual who had pertussis (whooping cough)."
+  ],
+  "heldout": [
+   "I was exposed to a person who had pertussis (whooping cough).",
+   "There was someone with pertussis (whooping cough) that I interacted with.",
+   "I was around a person who had pertussis (whooping cough).",
+   "I was in close contact with someone who had pertussis (whooping cough)."
+  ]
+ },
+ "E_0|pos": {
+  "source": "I have recently had a viral infection.",
+  "slot": null,
+  "train": [
+   "I was recently affected by a viral infection.",
+   "In the recent past, I experienced a viral infection.",
+   "I have been recently infected by a virus."
+  ],
+  "heldout": [
+   "A viral infection has occurred in me recently.",
+   "A viral infection has come on me recently.",
+   "There was a viral infection that I had recently.",
+   "Recently, I was infected with a virus."
+  ]
+ },
+ "E_1|pos": {
+  "source": "I am being treated or have recently been treated with an oral antibiotic for an ear infection.",
+  "slot": null,
+  "train": [
+   "I've been treated or am being treated with an oral antibiotic for an ear infection.",
+   "I have taken or am taking an oral antibiotic to treat an ear infection.",
+   "An oral antibiotic is being used or was recently used for my ear infection.",
+   "An oral antibiotic was given to me for an ear infection, either currently or recently."
+  ],
+  "heldout": [
+   "I am currently being given or have recently been given an oral antibiotic for an ear infection.",
+   "I have had or am having an oral antibiotic prescribed for an ear infection.",
+   "I'm receiving or have recently received an oral antibiotic for an ear infection.",
+   "I've been on or am still on an oral antibiotic for an ear infection."
+  ]
+ },
+ "E_34|pos": {
+  "source": "I have an active cancer.",
+  "slot": null,
+  "train": [
+   "An active cancer is present at this time.",
+   "I am diagnosed with an active cancer.",
+   "I have a cancer that is active."
+  ],
+  "heldout": [
+   "I have an active form of cancer.",
+   "There is an active cancer present in my body.",
+   "An active cancer is what I have.",
+   "I currently have an active cancer."
+  ]
+ },
+ "E_209|pos": {
+  "source": "My vaccinations are up to date.",
+  "slot": null,
+  "train": [
+   "I have completed all necessary vaccine series.",
+   "I have received all the required vaccinations.",
+   "I have kept up with all recommended vaccinations."
+  ],
+  "heldout": [
+   "All of my immunizations are current.",
+   "My immunization records are complete and current.",
+   "I have all the vaccinations I should have.",
+   "I am fully vaccinated according to the schedule."
+  ]
+ },
+ "E_139|pos": {
+  "source": "I have a known heart defect.",
+  "slot": null,
+  "train": [
+   "I know that I have a defect of the heart.",
+   "A heart defect has been found in me before.",
+   "I have a heart defect that was already identified."
+  ],
+  "heldout": [
+   "My doctors have told me that I have a heart defect.",
+   "I am aware of a defect in my heart.",
+   "It is known that my heart has a defect."
+  ],
+  "by": "hand"
+ },
+ "E_19|pos": {
+  "source": "I have been diagnosed with hyperthyroidism.",
+  "slot": null,
+  "train": [
+   "Hyperthyroidism is what I have been diagnosed with.",
+   "My condition has been identified as hyperthyroidism.",
+   "I was diagnosed with hyperthyroidism.",
+   "They diagnosed me with hyperthyroidism."
+  ],
+  "heldout": [
+   "The diagnosis I have is hyperthyroidism.",
+   "My doctor told me I have hyperthyroidism.",
+   "I have hyperthyroidism, according to my medical evaluation.",
+   "Hyperthyroidism is the diagnosis I received."
+  ]
+ },
+ "E_31|pos": {
+  "source": "I have severe Chronic Obstructive Pulmonary Disease (COPD).",
+  "slot": null,
+  "train": [
+   "I live with severe Chronic Obstructive Pulmonary Disease (COPD).",
+   "Severe Chronic Obstructive Pulmonary Disease (COPD) is what I have.",
+   "Severe Chronic Obstructive Pulmonary Disease (COPD) is my condition.",
+   "I suffer from severe Chronic Obstructive Pulmonary Disease (COPD)."
+  ],
+  "heldout": [
+   "I have severe Chronic Obstructive Pulmonary Disease (COPD) as my medical condition.",
+   "My condition is severe Chronic Obstructive Pulmonary Disease (COPD).",
+   "I have been diagnosed with severe Chronic Obstructive Pulmonary Disease (COPD).",
+   "My diagnosis is severe Chronic Obstructive Pulmonary Disease (COPD)."
+  ]
+ },
+ "E_22|pos": {
+  "source": "I have a known issue with one of my heart valves.",
+  "slot": null,
+  "train": [
+   "One of my heart valves is known to have a problem.",
+   "I have a pre-existing condition affecting one of my heart valves.",
+   "There's a known problem with one of my heart valves.",
+   "It's known that one of my heart valves has a problem."
+  ],
+  "heldout": [
+   "I have an established issue with one of my heart valves.",
+   "One of my heart valves is something I've been aware of for some time.",
+   "I'm aware that one of my heart valves has an issue.",
+   "There's a pre-existing problem with one of my heart valves."
+  ]
+ },
+ "E_60|pos": {
+  "source": "I consume energy drinks regularly.",
+  "slot": null,
+  "train": [
+   "I regularly drink energy drinks.",
+   "I take energy drinks regularly as part of my routine.",
+   "Energy drinks are regularly consumed by me."
+  ],
+  "heldout": [
+   "I consistently consume energy drinks.",
+   "Energy drinks are something I take in regularly.",
+   "I consistently take in energy drinks."
+  ]
+ },
+ "E_35|pos": {
+  "source": "I regularly drink coffee or tea.",
+  "slot": null,
+  "train": [
+   "Coffee or tea is part of my routine.",
+   "Coffee or tea is something I take in regularly.",
+   "I make it a habit to drink coffee or tea.",
+   "I regularly consume coffee or tea."
+  ],
+  "heldout": [
+   "I drink either coffee or tea consistently.",
+   "I have coffee or tea with some frequency.",
+   "I regularly have a cup of coffee or tea.",
+   "I have coffee or tea with some consistency."
+  ]
+ },
+ "E_213|pos": {
+  "source": "I have recently taken decongestants or other substances that may have stimulant effects.",
+  "slot": null,
+  "train": [
+   "I have used decongestants or other substances that might act as stimulants recently.",
+   "In the recent past, I have taken decongestants or other substances with stimulant properties.",
+   "Recently, I have consumed decongestants or other stimulant-like substances."
+  ],
+  "heldout": [
+   "I have recently ingested decongestants or other substances that may produce stimulant effects.",
+   "Recently, I have used decongestants or other substances that may have stimulant properties.",
+   "I have recently used decongestants or other substances that could have stimulant effects."
+  ]
+ },
+ "E_12|pos": {
+  "source": "I have a known severe food allergy.",
+  "slot": null,
+  "train": [
+   "It is known that I have a severe allergic response to food.",
+   "I have been identified as having a severe food allergy.",
+   "There is a documented case of a severe food allergy associated with me.",
+   "There is a recorded history of a severe allergic reaction to food."
+  ],
+  "heldout": [
+   "A severe food allergy is something I have been diagnosed with.",
+   "I have a confirmed severe allergy to food.",
+   "I have a documented serious allergy to certain foods.",
+   "I am known to have a serious food allergy."
+  ]
+ },
+ "E_44|pos": {
+  "source": "I take corticosteroids.",
+  "slot": null,
+  "train": [
+   "I use corticosteroids.",
+   "I have corticosteroids as a medication.",
+   "Corticosteroids are what I take."
+  ],
+  "heldout": [
+   "Corticosteroids are part of my medication.",
+   "I take these medications: corticosteroids.",
+   "I take corticosteroids as prescribed."
+  ]
+ },
+ "E_4|pos": {
+  "source": "I or a member of my family have had croup.",
+  "slot": null,
+  "train": [
+   "Croup occurred in me or a relative.",
+   "I or one of my family members has had croup.",
+   "Croup has affected me or someone in my family.",
+   "Croup has been present in me or a family member."
+  ],
+  "heldout": [
+   "I or a member of my family has had croup.",
+   "Either I or a family member has experienced croup.",
+   "I or a close family member has had croup.",
+   "A person in my family or I have had croup."
+  ]
+ },
+ "E_81|pos": {
+  "source": "I suffer from chronic anxiety.",
+  "slot": null,
+  "train": [
+   "I have chronic anxiety, and it's ongoing.",
+   "I live with chronic anxiety.",
+   "My condition is chronic anxiety."
+  ],
+  "heldout": [
+   "Chronic anxiety is something I deal with.",
+   "I have chronic anxiety.",
+   "I am diagnosed with chronic anxiety.",
+   "I have been living with chronic anxiety."
+  ]
+ },
+ "E_109|pos": {
+  "source": "I have had deep vein thrombosis (DVT).",
+  "slot": null,
+  "train": [
+   "I have experienced deep vein thrombosis (DVT).",
+   "I was diagnosed with deep vein thrombosis (DVT).",
+   "I have been affected by deep vein thrombosis (DVT).",
+   "I have suffered from deep vein thrombosis (DVT)."
+  ],
+  "heldout": [
+   "I have a history of deep vein thrombosis (DVT).",
+   "I have had deep vein thrombosis (DVT) at some point.",
+   "I have been living with deep vein thrombosis (DVT).",
+   "Deep vein thrombosis (DVT) is something I have experienced."
+  ]
+ },
+ "E_110|pos": {
+  "source": "I have been unable to move or get up for more than 3 consecutive days within the last 4 weeks.",
+  "slot": null,
+  "train": [
+   "In the last 4 weeks I was stuck in bed for more than 3 days in a row.",
+   "I could not move or get up for over 3 consecutive days during the past 4 weeks.",
+   "For more than 3 days running in the last 4 weeks I was immobile."
+  ],
+  "heldout": [
+   "Within the past 4 weeks I spent more than 3 days in a row unable to get up.",
+   "I was bedridden for longer than 3 consecutive days in the last 4 weeks.",
+   "During the last 4 weeks there were more than 3 straight days when I could not get up or move."
+  ],
+  "by": "hand"
+ },
+ "E_17|pos": {
+  "source": "I am of Asian descent.",
+  "slot": null,
+  "train": [
+   "I have Asian heritage.",
+   "My ethnic background is Asian.",
+   "I have roots in Asia.",
+   "I come from an Asian background."
+  ],
+  "heldout": [
+   "I am ethnically Asian.",
+   "My ancestry is Asian.",
+   "I belong to the Asian ethnic group.",
+   "I am of Asian origin."
+  ]
+ },
+ "E_18|pos": {
+  "source": "I have cystic fibrosis.",
+  "slot": null,
+  "train": [
+   "I carry the diagnosis of cystic fibrosis.",
+   "Cystic fibrosis is something I have.",
+   "I was found to have cystic fibrosis.",
+   "I live with cystic fibrosis."
+  ],
+  "heldout": [
+   "I was diagnosed with cystic fibrosis.",
+   "Cystic fibrosis is my condition.",
+   "My diagnosis is cystic fibrosis.",
+   "I have been living with cystic fibrosis."
+  ]
+ },
+ "E_118|pos": {
+  "source": "I have had pneumonia.",
+  "slot": null,
+  "train": [
+   "Pneumonia was present in me.",
+   "I experienced pneumonia.",
+   "Pneumonia has been part of my medical history."
+  ],
+  "heldout": [
+   "I had pneumonia at some point.",
+   "I have a history of pneumonia.",
+   "Pneumonia has occurred in me.",
+   "I was diagnosed with pneumonia."
+  ]
+ },
+ "E_123|pos": {
+  "source": "I have a chronic obstructive pulmonary disease (COPD).",
+  "slot": null,
+  "train": [
+   "I have been diagnosed with chronic obstructive pulmonary disease, COPD.",
+   "My diagnosis is chronic obstructive pulmonary disease, or COPD.",
+   "I have chronic obstructive pulmonary disease, commonly referred to as COPD.",
+   "I am diagnosed with chronic obstructive pulmonary disease, otherwise known as COPD."
+  ],
+  "heldout": [
+   "I have chronic obstructive pulmonary disease, abbreviated as COPD.",
+   "I suffer from chronic obstructive pulmonary disease, known as COPD.",
+   "I have chronic obstructive pulmonary disease, medically termed COPD.",
+   "I live with chronic obstructive pulmonary disease, which is also called COPD."
+  ]
+ },
+ "E_207|pos": {
+  "source": "I live in a big city.",
+  "slot": null,
+  "train": [
+   "I dwell in a metropolitan area with a big population.",
+   "My home is located in a major metropolitan region.",
+   "I reside in a large urban area."
+  ],
+  "heldout": [
+   "I make my home in a large city.",
+   "I currently inhabit a big city.",
+   "I am located in a large city.",
+   "I am based in a city with a large population."
+  ]
+ },
+ "E_86|pos": {
+  "source": "I have close family members who suffer from allergies, hay fever or eczema.",
+  "slot": null,
+  "train": [
+   "Among my family members who are closest to me, some have allergies, hay fever, or eczema.",
+   "I have family members who are close to me and who have allergies, hay fever, or eczema.",
+   "There are people in my immediate family who have allergies, hay fever, or eczema."
+  ],
+  "heldout": [
+   "Close relatives of mine experience allergies, hay fever, or eczema.",
+   "People who are closely related to me have allergies, hay fever, or eczema.",
+   "My immediate family includes people who have allergies, hay fever, or eczema.",
+   "Allergies, hay fever, or eczema are conditions that some of my close family members have."
+  ]
+ },
+ "E_87|pos": {
+  "source": "I have family members who have asthma.",
+  "slot": null,
+  "train": [
+   "Some of my family members have been diagnosed with asthma.",
+   "I have relatives who live with asthma.",
+   "My family includes people who have asthma.",
+   "There are people in my family who suffer from asthma."
+  ],
+  "heldout": [
+   "There are family members of mine who have asthma.",
+   "Asthma occurs in certain members of my family.",
+   "Among my family, there are individuals who have asthma.",
+   "Asthma is present in some of my relatives."
+  ]
+ },
+ "E_141|pos": {
+  "source": "I had my first menstrual period before the age of 12.",
+  "slot": null,
+  "train": [
+   "I had my first menstrual period at an age less than 12.",
+   "The onset of my first menstrual period was before the age of 12.",
+   "I experienced my first menstrual period prior to reaching the age of 12.",
+   "At an age below 12, I had my first menstrual period."
+  ],
+  "heldout": [
+   "The first time I had a menstrual period was before I reached the age of 12.",
+   "I had my initial menstrual period at an age less than 12.",
+   "Before turning 12, I had my first menstrual cycle.",
+   "Before turning 12, I had my first menstrual period."
+  ]
+ },
+ "E_11|pos": {
+  "source": "I have breastfed one of my children for more than 9 months.",
+  "slot": null,
+  "train": [
+   "One of my children was breastfed by me for more than 9 months.",
+   "I nursed one of my children for over 9 months.",
+   "I breastfed a child of mine for longer than 9 months."
+  ],
+  "heldout": [
+   "I gave breast milk to one of my children for more than 9 months.",
+   "For over 9 months I nursed one of my children.",
+   "Breastfeeding one of my children lasted for more than 9 months."
+  ],
+  "by": "hand"
+ },
+ "E_186|pos": {
+  "source": "I have been diagnosed with obstructive sleep apnea (OSA).",
+  "slot": null,
+  "train": [
+   "The diagnosis I received is obstructive sleep apnea (OSA).",
+   "I have been diagnosed with obstructive sleep apnea (OSA), which is a sleep disorder.",
+   "They diagnosed me with obstructive sleep apnea (OSA).",
+   "Obstructive sleep apnea (OSA) is what I have been diagnosed with."
+  ],
+  "heldout": [
+   "Obstructive sleep apnea (OSA) is the condition I have been diagnosed with.",
+   "Obstructive sleep apnea (OSA) was the diagnosis I received.",
+   "I have been diagnosed with the condition known as obstructive sleep apnea (OSA).",
+   "I was diagnosed with obstructive sleep apnea (OSA)."
+  ]
+ },
+ "E_106|pos": {
+  "source": "I have heart failure.",
+  "slot": null,
+  "train": [
+   "Heart failure is what I have.",
+   "I have a condition called heart failure.",
+   "Heart failure is something I have."
+  ],
+  "heldout": [
+   "I have been diagnosed with heart failure.",
+   "I suffer from heart failure.",
+   "Heart failure is my condition.",
+   "I live with heart failure."
+  ]
+ },
+ "E_158|pos": {
+  "source": "I was diagnosed with an endocrine disease or a hormone dysfunction.",
+  "slot": null,
+  "train": [
+   "An endocrine disease or a hormone dysfunction is what I was diagnosed with.",
+   "I received a diagnosis of either an endocrine disease or a hormone dysfunction.",
+   "They diagnosed me with an endocrine disease or a hormone dysfunction.",
+   "They told me I have either an endocrine disease or a hormone dysfunction."
+  ],
+  "heldout": [
+   "I was found to have an endocrine disease or a hormone dysfunction.",
+   "The diagnosis I was given is an endocrine disease or a hormone dysfunction.",
+   "It was determined that I have an endocrine disease or a hormone dysfunction.",
+   "I was identified as having an endocrine disease or a hormone dysfunction."
+  ]
+ },
+ "E_187|pos": {
+  "source": "I ate dark-fleshed fish or Swiss cheese before the reaction occurred.",
+  "slot": null,
+  "train": [
+   "Before the reaction took place, I had dark-fleshed fish or Swiss cheese.",
+   "I consumed either dark-fleshed fish or Swiss cheese before the reaction began.",
+   "Dark-fleshed fish or Swiss cheese were what I consumed before the reaction occurred.",
+   "Dark-fleshed fish or Swiss cheese were eaten by me prior to the reaction."
+  ],
+  "heldout": [
+   "Before the reaction happened, I consumed dark-fleshed fish or Swiss cheese.",
+   "I had either dark-fleshed fish or Swiss cheese before the reaction started.",
+   "The meal before the reaction was either dark-fleshed fish or Swiss cheese.",
+   "Prior to experiencing the reaction, I ate dark-fleshed fish or Swiss cheese."
+  ]
+ },
+ "E_6|pos": {
+  "source": "I have chronic pancreatitis.",
+  "slot": null,
+  "train": [
+   "Chronic pancreatitis is a condition I have.",
+   "I have been diagnosed with chronic pancreatitis.",
+   "Chronic pancreatitis is a part of my health condition."
+  ],
+  "heldout": [
+   "I am diagnosed with chronic pancreatitis.",
+   "I suffer from chronic pancreatitis.",
+   "Chronic pancreatitis is something I have.",
+   "I live with chronic pancreatitis."
+  ]
+ },
+ "E_125|pos": {
+  "source": "I have been diagnosed with gastroesophageal reflux.",
+  "slot": null,
+  "train": [
+   "It was determined that I have gastroesophageal reflux.",
+   "I received a diagnosis of gastroesophageal reflux.",
+   "I have gastroesophageal reflux according to my medical evaluation.",
+   "I was diagnosed with gastroesophageal reflux."
+  ],
+  "heldout": [
+   "The doctor told me I have gastroesophageal reflux.",
+   "I have been found to have gastroesophageal reflux.",
+   "I have a diagnosis of gastroesophageal reflux.",
+   "My condition has been identified as gastroesophageal reflux."
+  ]
+ },
+ "E_21|pos": {
+  "source": "I have had a spontaneous pneumothorax.",
+  "slot": null,
+  "train": [
+   "I had a pneumothorax that developed on its own.",
+   "I had a self-initiated pneumothorax.",
+   "I experienced a spontaneous pneumothorax."
+  ],
+  "heldout": [
+   "A spontaneous pneumothorax occurred in me.",
+   "There was a spontaneous pneumothorax in me.",
+   "I had a spontaneous occurrence of pneumothorax.",
+   "I had a spontaneous pneumothorax."
+  ]
+ },
+ "E_222|pos": {
+  "source": "I am exposed to secondhand cigarette smoke on a daily basis.",
+  "slot": null,
+  "train": [
+   "Daily, I am subjected to secondhand cigarette smoke.",
+   "My daily routine involves exposure to secondhand cigarette smoke.",
+   "I have daily exposure to secondhand cigarette smoke.",
+   "I experience secondhand cigarette smoke on a daily basis."
+  ],
+  "heldout": [
+   "On a daily basis, I find myself in the presence of secondhand cigarette smoke.",
+   "On a daily basis, I am in the presence of secondhand cigarette smoke.",
+   "I am repeatedly exposed to secondhand cigarette smoke on a daily basis.",
+   "Secondhand cigarette smoke is something I encounter daily."
+  ]
+ },
+ "E_15|pos": {
+  "source": "I have started or taken an antipsychotic medication within the last 7 days.",
+  "slot": null,
+  "train": [
+   "An antipsychotic medication has been taken or started by me during the last 7 days.",
+   "An antipsychotic medication has been started by me in the last 7 days.",
+   "I began using an antipsychotic drug in the past 7 days.",
+   "Within the last 7 days, I have either begun or used an antipsychotic medication."
+  ],
+  "heldout": [
+   "I have taken an antipsychotic medication for the first time in the last 7 days.",
+   "I have taken an antipsychotic medication within the last 7 days, either for the first time or having resumed it.",
+   "Over the course of the last 7 days, I have started an antipsychotic medication.",
+   "I have either initiated or taken an antipsychotic medication in the last 7 days."
+  ]
+ },
+ "E_147|pos": {
+  "source": "I was recently treated in hospital for nausea, agitation, intoxication or aggressive behavior and received medication by intravenous or intramuscular route.",
+  "slot": null,
+  "train": [
+   "I was recently hospitalized for nausea, agitation, intoxication, or aggressive behavior and had medication delivered through intravenous or intramuscular routes.",
+   "I was recently treated in the hospital for symptoms including nausea, agitation, intoxication, or aggressive behavior and got medication through intravenous or intramuscular methods.",
+   "I was recently in the hospital for nausea, agitation, intoxication, or aggressive behavior and received medication through either intravenous or intramuscular injection.",
+   "I was recently admitted to the hospital for nausea, agitation, intoxication, or aggressive behavior and received medication via intravenous or intramuscular administration."
+  ],
+  "heldout": [
+   "I was recently in the hospital for nausea, agitation, intoxication, or aggressive behavior and had medication administered intravenously or intramuscularly.",
+   "I was recently hospitalized due to nausea, agitation, intoxication, or aggressive behavior and was given medication through an intravenous or intramuscular injection.",
+   "I was recently treated in the hospital for nausea, agitation, intoxication, or aggressive behavior and got medication via intravenous or intramuscular administration.",
+   "I was recently treated at the hospital for nausea, agitation, intoxication, or aggressive behavior and was given medication by intravenous or intramuscular injection."
+  ]
+ },
+ "E_137|pos": {
+  "source": "I have had surgery to remove lymph nodes.",
+  "slot": null,
+  "train": [
+   "Surgery was done to extract my lymph nodes.",
+   "They performed surgery to take out some of my lymph nodes.",
+   "I had surgery to have my lymph nodes taken out.",
+   "A surgical procedure was carried out to remove my lymph nodes."
+  ],
+  "heldout": [
+   "They removed my lymph nodes through surgery.",
+   "My lymph nodes were surgically taken out.",
+   "I underwent a procedure where my lymph nodes were removed.",
+   "I had an operation in which my lymph nodes were removed."
+  ]
+ },
+ "E_149|pos": {
+  "source": "I take calcium channel blockers.",
+  "slot": null,
+  "train": [
+   "I take drugs classified as calcium channel blockers.",
+   "I am on calcium channel blocker medication.",
+   "My medication includes calcium channel blockers.",
+   "Calcium channel blockers are part of my medication."
+  ],
+  "heldout": [
+   "I use calcium channel blockers as my treatment.",
+   "I take medication that are calcium channel blockers.",
+   "I take these medications known as calcium channel blockers.",
+   "I take a type of medication called calcium channel blockers."
+  ]
+ },
+ "E_197|pos": {
+  "source": "I have a known kidney problem resulting in an inability to retain proteins.",
+  "slot": null,
+  "train": [
+   "There is a kidney issue I have that prevents me from holding onto proteins.",
+   "I have a kidney condition that causes me to lose proteins.",
+   "There is a kidney issue I have that prevents me from keeping proteins in my system.",
+   "I have a kidney disorder leading to the loss of proteins I should be able to retain."
+  ],
+  "heldout": [
+   "I have a kidney problem that leads to the failure to retain proteins.",
+   "I have a kidney disorder which leads to the loss of proteins.",
+   "My kidney condition results in the inability to maintain proteins in my body.",
+   "I have a kidney condition that causes me to lose proteins from my body."
+  ]
+ },
+ "E_3|pos": {
+  "source": "I have had a pericarditis.",
+  "slot": null,
+  "train": [
+   "I was affected by pericarditis.",
+   "I went through pericarditis.",
+   "I had an episode of pericarditis.",
+   "I had pericarditis."
+  ],
+  "heldout": [
+   "Pericarditis was present in me.",
+   "There was a case of pericarditis involving me.",
+   "I experienced pericarditis.",
+   "Pericarditis occurred in me."
+  ]
+ },
+ "E_29|pos": {
+  "source": "Some members of my immediate family have a psychiatric illness.",
+  "slot": null,
+  "train": [
+   "A few people in my close family suffer from a mental health condition.",
+   "I have relatives who are part of my immediate family and who have a mental illness.",
+   "Several people in my family group have a psychological disorder.",
+   "Some of my family members who live with me have a psychiatric condition."
+  ],
+  "heldout": [
+   "There are individuals within my immediate family who have a mental disorder.",
+   "Some of the people I live with are related to me and have a psychiatric illness.",
+   "Among those who are my immediate family, some have a mental health issue.",
+   "A number of my close family members have a psychiatric disorder."
+  ]
+ },
+ "E_225|pos": {
+  "source": "I have close family members who had a cardiovascular disease before the age of 50.",
+  "slot": null,
+  "train": [
+   "There are people in my immediate family who were diagnosed with cardiovascular disease before they turned 50.",
+   "My family has members who developed cardiovascular disease before the age of 50.",
+   "My family includes individuals who had cardiovascular disease before the age of 50.",
+   "Several of my close relatives were affected by cardiovascular disease prior to reaching the age of 50."
+  ],
+  "heldout": [
+   "There are close relatives of mine who had cardiovascular disease before they turned 50.",
+   "I have family members who are closely related to me and who had cardiovascular disease before the age of 50.",
+   "There are people in my immediate family who were diagnosed with a cardiovascular disease prior to turning 50.",
+   "Among my family members who are close to me, there are those who had cardiovascular disease before they were 50."
+  ]
+ },
+ "E_73|pos": {
+  "source": "In the last month, I have been in contact with someone infected with the Ebola virus.",
+  "slot": null,
+  "train": [
+   "During the last month, I was exposed to an individual infected with the Ebola virus.",
+   "In the past month, I have interacted with someone who has the Ebola virus.",
+   "In the previous month, I came into contact with someone who has Ebola virus infection."
+  ],
+  "heldout": [
+   "In the previous month, I came into contact with someone who is infected with the Ebola virus.",
+   "In the last month, I was in contact with someone who has the Ebola virus.",
+   "Over the past month, I was exposed to a person infected with the Ebola virus.",
+   "In the last month, I have been in communication with someone who is infected with the Ebola virus."
+  ]
+ },
+ "E_138|pos": {
+  "source": "I suffer from fibromyalgia.",
+  "slot": null,
+  "train": [
+   "I have fibromyalgia, and it is part of my health condition.",
+   "I have fibromyalgia.",
+   "I have been living with fibromyalgia.",
+   "I experience fibromyalgia."
+  ],
+  "heldout": [
+   "Fibromyalgia is something I deal with.",
+   "Fibromyalgia is a condition I live with.",
+   "I have fibromyalgia as a medical condition.",
+   "I am diagnosed with fibromyalgia."
+  ]
+ },
+ "E_101|pos": {
+  "source": "I have been hospitalized for an asthma attack in the past year.",
+  "slot": null,
+  "train": [
+   "In the last year, I was admitted to the hospital because of an asthma attack.",
+   "I was hospitalized for an asthma attack sometime in the last year.",
+   "I was hospitalized for an asthma attack during the previous year.",
+   "I was admitted to the hospital for an asthma attack within the last year."
+  ],
+  "heldout": [
+   "In the last year, I had to go to the hospital because of an asthma attack.",
+   "There was a time in the last year when I was hospitalized for an asthma attack.",
+   "Over the past year, I was admitted to the hospital due to an asthma attack.",
+   "Over the course of the past year, I was hospitalized due to an asthma attack."
+  ]
+ },
+ "E_46|pos": {
+  "source": "I have had 2 or more asthma attacks in the past year.",
+  "slot": null,
+  "train": [
+   "In the past year I had 2 or more asthma attacks.",
+   "Over the last year I had at least 2 asthma attacks.",
+   "My asthma flared into an attack 2 or more times in the past year."
+  ],
+  "heldout": [
+   "I had 2 or more attacks of asthma during the past year.",
+   "There were at least 2 asthma attacks for me in the last year.",
+   "Within the last year I went through 2 or more asthma attacks."
+  ],
+  "by": "hand"
+ },
+ "E_119|pos": {
+  "source": "I have been diagnosed with chronic sinusitis.",
+  "slot": null,
+  "train": [
+   "It has been determined that I have chronic sinusitis.",
+   "My diagnosis is chronic sinusitis.",
+   "I have chronic sinusitis according to my medical records.",
+   "The diagnosis I received is chronic sinusitis."
+  ],
+  "heldout": [
+   "Chronic sinusitis is the condition I've been diagnosed with.",
+   "The doctor told me I have chronic sinusitis.",
+   "I was diagnosed with chronic sinusitis.",
+   "I have chronic sinusitis, as confirmed by my physician."
+  ]
+ },
+ "E_72|pos": {
+  "source": "I have had one or several flare ups of chronic obstructive pulmonary disease (COPD) in the past year.",
+  "slot": null,
+  "train": [
+   "Over the last year, I had one or several flare ups of chronic obstructive pulmonary disease (COPD).",
+   "During the previous year, I had one or multiple flare-ups of chronic obstructive pulmonary disease (COPD).",
+   "Over the past year, I had one or several episodes of worsening symptoms from my chronic obstructive pulmonary disease (COPD).",
+   "In the last year, I had one or several instances of flare-ups from my chronic obstructive pulmonary disease (COPD)."
+  ],
+  "heldout": [
+   "In the course of the last year, I had one or multiple flare ups of chronic obstructive pulmonary disease (COPD).",
+   "During the past year, I had one or several exacerbations of chronic obstructive pulmonary disease (COPD).",
+   "I experienced one or several flare ups of chronic obstructive pulmonary disease (COPD) within the last year.",
+   "I had one or several flare ups of chronic obstructive pulmonary disease (COPD) during the previous year."
+  ]
+ },
+ "E_198|pos": {
+  "source": "I work in agriculture.",
+  "slot": null,
+  "train": [
+   "My job is within the agriculture industry.",
+   "Agriculture is the industry I work in.",
+   "I am a worker in the agriculture field.",
+   "I am involved in agricultural work."
+  ],
+  "heldout": [
+   "I have a profession related to agriculture.",
+   "I am employed in the field of farming.",
+   "I am engaged in agricultural employment.",
+   "My occupation is in the agricultural sector."
+  ]
+ },
+ "E_200|pos": {
+  "source": "I work in the mining sector.",
+  "slot": null,
+  "train": [
+   "I am employed in the mining field.",
+   "I work within the mining industry.",
+   "I am in the mining sector as my workplace.",
+   "My job is in the mining industry."
+  ],
+  "heldout": [
+   "My profession is in the mining sector.",
+   "I have a job in the mining area.",
+   "I am working in the mining industry.",
+   "I am part of the mining sector."
+  ]
+ },
+ "E_199|pos": {
+  "source": "I work in construction.",
+  "slot": null,
+  "train": [
+   "I do construction work for a living.",
+   "I have a job in the construction field.",
+   "I work in the construction trade.",
+   "I'm in construction as my occupation."
+  ],
+  "heldout": [
+   "I'm part of the construction sector.",
+   "My job is in the construction industry.",
+   "I'm employed in construction.",
+   "I'm a construction worker by trade."
+  ]
+ },
+ "E_121|pos": {
+  "source": "I have a deviated nasal septum.",
+  "slot": null,
+  "train": [
+   "I have an uneven nasal septum.",
+   "A deviated nasal septum is present in me.",
+   "The septum in my nose is deviated."
+  ],
+  "heldout": [
+   "There is a deviation in my nasal septum.",
+   "I suffer from a deviated nasal septum.",
+   "My nasal septum is deviated.",
+   "I experience a deviated nasal septum."
+  ]
+ },
+ "E_120|pos": {
+  "source": "I have polyps in my nose.",
+  "slot": null,
+  "train": [
+   "Polyps are present in my nasal cavity.",
+   "I have a condition where polyps are in my nose.",
+   "I have nasal polyps.",
+   "My nose contains polyps."
+  ],
+  "heldout": [
+   "Polyps are located in my nose.",
+   "I have growths in my nose called polyps.",
+   "I have swellings in my nose known as polyps.",
+   "There are polyps inside my nasal passages."
+  ]
+ },
+ "E_142|pos": {
+  "source": "My mother suffers from asthma.",
+  "slot": null,
+  "train": [
+   "My mother is someone who has asthma.",
+   "Asthma is present in my mother's medical history.",
+   "My mother experiences asthma.",
+   "My mother's health includes asthma."
+  ],
+  "heldout": [
+   "Asthma affects my mother.",
+   "My mother has asthma.",
+   "My mother lives with asthma.",
+   "Asthma is a condition my mother has."
+  ]
+ },
+ "E_195|pos": {
+  "source": "I live in the suburbs.",
+  "slot": null,
+  "train": [
+   "I reside in the suburbs.",
+   "I dwell in the suburbs.",
+   "My home is located in the suburbs.",
+   "I'm located in the suburbs."
+  ],
+  "heldout": [
+   "I inhabit the suburbs.",
+   "I am based in the suburbs.",
+   "I'm situated in the suburbs.",
+   "I currently live in the suburbs."
+  ]
+ },
+ "E_183|pos": {
+  "source": "I live in a rural area.",
+  "slot": null,
+  "train": [
+   "I dwell in a remote location.",
+   "I live in a place that is outside of a city.",
+   "My home is located in the countryside."
+  ],
+  "heldout": [
+   "I am located in an area that is far from a city.",
+   "I inhabit a rural setting.",
+   "I am based in a non-urban region."
+  ]
+ },
+ "E_224|pos": {
+  "source": "I have family members who have had lung cancer.",
+  "slot": null,
+  "train": [
+   "My family includes individuals who have had lung cancer.",
+   "Some of my relatives have experienced lung cancer.",
+   "Lung cancer is something that has occurred among my family members.",
+   "There are family members of mine who have had lung cancer."
+  ],
+  "heldout": [
+   "I have relatives who have been treated for lung cancer.",
+   "Lung cancer has affected members of my family.",
+   "Several people in my family have had lung cancer.",
+   "There are people in my family who have been diagnosed with lung cancer."
+  ]
+ },
+ "E_223|pos": {
+  "source": "Some members of my family have been diagnosed with pancreatic cancer.",
+  "slot": null,
+  "train": [
+   "There are some family members who have been found to have pancreatic cancer.",
+   "Some people in my family have been diagnosed with pancreatic cancer.",
+   "Pancreatic cancer has been diagnosed in some of my relatives.",
+   "Pancreatic cancer has been diagnosed among some members of my family."
+  ],
+  "heldout": [
+   "A few people in my family have received a diagnosis of pancreatic cancer.",
+   "In my family, there are individuals who have been diagnosed with pancreatic cancer.",
+   "Some of my close relatives have been diagnosed with pancreatic cancer.",
+   "Pancreatic cancer has been identified in several members of my family."
+  ]
+ },
+ "E_5|pos": {
+  "source": "I have had fluid in my lungs.",
+  "slot": null,
+  "train": [
+   "Fluid was present in my lungs.",
+   "I have had accumulation of fluid in my lungs.",
+   "There has been fluid accumulation in my lungs.",
+   "Fluid was in my lungs."
+  ],
+  "heldout": [
+   "Fluid has been present in my lungs.",
+   "I had fluid in my lungs.",
+   "There was fluid in my lungs.",
+   "I experienced fluid buildup in my lungs."
+  ]
+ }
+}

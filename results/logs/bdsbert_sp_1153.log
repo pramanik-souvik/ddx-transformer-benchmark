@@ -1,0 +1,15 @@
+W1224 17:11:09.922000 30216 site-packages\torch\utils\_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1224 17:11:09.994000 30216 site-packages\torch\utils\_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at emilyalsentzer/Bio_Discharge_Summary_BERT and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+bdsbert_sp_1153 {'epoch': 0, 'train': 0.21203, 'val': 0.1207, 'F1': 85.3, 'min': 7.0} GPU reserved peak 4.0 GB
+bdsbert_sp_1153 {'epoch': 1, 'train': 0.10192, 'val': 0.075, 'F1': 92.19, 'min': 14.3} GPU reserved peak 4.0 GB
+bdsbert_sp_1153 {'epoch': 2, 'train': 0.0717, 'val': 0.05518, 'F1': 94.56, 'min': 24.0} GPU reserved peak 4.0 GB
+bdsbert_sp_1153 {'epoch': 3, 'train': 0.05576, 'val': 0.04543, 'F1': 95.51, 'min': 31.0} GPU reserved peak 4.0 GB
+bdsbert_sp_1153 {'epoch': 4, 'train': 0.04642, 'val': 0.03873, 'F1': 95.98, 'min': 35.1} GPU reserved peak 4.0 GB
+bdsbert_sp_1153 {'epoch': 5, 'train': 0.03988, 'val': 0.03606, 'F1': 96.44, 'min': 39.3} GPU reserved peak 4.0 GB
+bdsbert_sp_1153 {'epoch': 6, 'train': 0.03514, 'val': 0.0332, 'F1': 96.65, 'min': 43.5} GPU reserved peak 4.0 GB
+bdsbert_sp_1153 {'epoch': 7, 'train': 0.03129, 'val': 0.03095, 'F1': 96.85, 'min': 47.6} GPU reserved peak 4.0 GB
+bdsbert_sp_1153 {'epoch': 8, 'train': 0.0279, 'val': 0.02973, 'F1': 96.92, 'min': 51.8} GPU reserved peak 4.0 GB
+bdsbert_sp_1153 {'epoch': 9, 'train': 0.02487, 'val': 0.02637, 'F1': 97.21, 'min': 55.9} GPU reserved peak 4.0 GB
+FINISHED bdsbert_sp_1153 97.23 90.46

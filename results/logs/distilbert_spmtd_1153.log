@@ -1,0 +1,16 @@
+W1223 14:20:17.877000 29252 site-packages\torch\utils\_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1223 14:20:17.936000 29252 site-packages\torch\utils\_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert/distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Token indices sequence length is longer than the specified maximum sequence length for this model (529 > 512). Running this sequence through the model will result in indexing errors
+distilbert_spmtd_1153 {'epoch': 0, 'train': 0.18284, 'val': 0.08971, 'F1': 89.82, 'min': 2.2} GPU reserved peak 2.3 GB
+distilbert_spmtd_1153 {'epoch': 1, 'train': 0.08206, 'val': 0.05796, 'F1': 93.57, 'min': 4.5} GPU reserved peak 2.3 GB
+distilbert_spmtd_1153 {'epoch': 2, 'train': 0.06073, 'val': 0.04526, 'F1': 94.91, 'min': 6.8} GPU reserved peak 2.3 GB
+distilbert_spmtd_1153 {'epoch': 3, 'train': 0.04956, 'val': 0.03986, 'F1': 95.44, 'min': 9.2} GPU reserved peak 2.3 GB
+distilbert_spmtd_1153 {'epoch': 4, 'train': 0.04239, 'val': 0.03423, 'F1': 96.01, 'min': 11.5} GPU reserved peak 2.3 GB
+distilbert_spmtd_1153 {'epoch': 5, 'train': 0.03745, 'val': 0.03218, 'F1': 96.25, 'min': 14.6} GPU reserved peak 2.3 GB
+distilbert_spmtd_1153 {'epoch': 6, 'train': 0.03346, 'val': 0.03048, 'F1': 96.41, 'min': 18.0} GPU reserved peak 2.3 GB
+distilbert_spmtd_1153 {'epoch': 7, 'train': 0.03012, 'val': 0.02866, 'F1': 96.73, 'min': 20.2} GPU reserved peak 2.3 GB
+distilbert_spmtd_1153 {'epoch': 8, 'train': 0.02725, 'val': 0.02708, 'F1': 96.95, 'min': 22.4} GPU reserved peak 2.3 GB
+distilbert_spmtd_1153 {'epoch': 9, 'train': 0.02472, 'val': 0.02639, 'F1': 97.0, 'min': 24.6} GPU reserved peak 2.3 GB
+FINISHED distilbert_spmtd_1153 97.1 91.62

@@ -1,0 +1,15 @@
+W1225 08:58:42.281000 28540 site-packages\torch\utils\_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1225 08:58:42.340000 28540 site-packages\torch\utils\_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at emilyalsentzer/Bio_Discharge_Summary_BERT and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+bdsbert_base_4242 {'epoch': 0, 'train': 0.20534, 'val': 0.11414, 'F1': 85.59, 'min': 4.1} GPU reserved peak 3.9 GB
+bdsbert_base_4242 {'epoch': 1, 'train': 0.09455, 'val': 0.06998, 'F1': 93.13, 'min': 8.3} GPU reserved peak 4.0 GB
+bdsbert_base_4242 {'epoch': 2, 'train': 0.06504, 'val': 0.05174, 'F1': 95.01, 'min': 12.5} GPU reserved peak 4.0 GB
+bdsbert_base_4242 {'epoch': 3, 'train': 0.05082, 'val': 0.04233, 'F1': 95.73, 'min': 16.6} GPU reserved peak 4.0 GB
+bdsbert_base_4242 {'epoch': 4, 'train': 0.04228, 'val': 0.03616, 'F1': 96.38, 'min': 20.7} GPU reserved peak 4.0 GB
+bdsbert_base_4242 {'epoch': 5, 'train': 0.03713, 'val': 0.03316, 'F1': 96.66, 'min': 24.9} GPU reserved peak 4.0 GB
+bdsbert_base_4242 {'epoch': 6, 'train': 0.03258, 'val': 0.03049, 'F1': 96.8, 'min': 29.1} GPU reserved peak 4.0 GB
+bdsbert_base_4242 {'epoch': 7, 'train': 0.02933, 'val': 0.02793, 'F1': 97.18, 'min': 33.2} GPU reserved peak 4.0 GB
+bdsbert_base_4242 {'epoch': 8, 'train': 0.02616, 'val': 0.02634, 'F1': 97.15, 'min': 37.4} GPU reserved peak 4.0 GB
+bdsbert_base_4242 {'epoch': 9, 'train': 0.02397, 'val': 0.02512, 'F1': 97.35, 'min': 41.6} GPU reserved peak 4.0 GB
+FINISHED bdsbert_base_4242 97.48 81.1

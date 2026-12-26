@@ -1,0 +1,16 @@
+W1223 09:37:04.513000 25580 site-packages\torch\utils\_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1223 09:37:04.562000 25580 site-packages\torch\utils\_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Some weights of RobertaForSequenceClassification were not initialized from the model checkpoint at FacebookAI/roberta-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Token indices sequence length is longer than the specified maximum sequence length for this model (523 > 512). Running this sequence through the model will result in indexing errors
+roberta_sp_987 {'epoch': 0, 'train': 0.19031, 'val': 0.10383, 'F1': 89.56, 'min': 4.4} GPU reserved peak 4.2 GB
+roberta_sp_987 {'epoch': 1, 'train': 0.09067, 'val': 0.06753, 'F1': 93.1, 'min': 8.8} GPU reserved peak 4.2 GB
+roberta_sp_987 {'epoch': 2, 'train': 0.0652, 'val': 0.05139, 'F1': 94.95, 'min': 13.2} GPU reserved peak 4.2 GB
+roberta_sp_987 {'epoch': 3, 'train': 0.05157, 'val': 0.04187, 'F1': 95.75, 'min': 17.6} GPU reserved peak 4.2 GB
+roberta_sp_987 {'epoch': 4, 'train': 0.04361, 'val': 0.03629, 'F1': 96.39, 'min': 22.0} GPU reserved peak 4.2 GB
+roberta_sp_987 {'epoch': 5, 'train': 0.03808, 'val': 0.03423, 'F1': 96.45, 'min': 26.3} GPU reserved peak 4.2 GB
+roberta_sp_987 {'epoch': 6, 'train': 0.03382, 'val': 0.03102, 'F1': 96.76, 'min': 30.7} GPU reserved peak 4.2 GB
+roberta_sp_987 {'epoch': 7, 'train': 0.03055, 'val': 0.0287, 'F1': 96.91, 'min': 35.1} GPU reserved peak 4.2 GB
+roberta_sp_987 {'epoch': 8, 'train': 0.02772, 'val': 0.02816, 'F1': 96.96, 'min': 39.4} GPU reserved peak 4.2 GB
+roberta_sp_987 {'epoch': 9, 'train': 0.02517, 'val': 0.02772, 'F1': 97.24, 'min': 43.8} GPU reserved peak 4.2 GB
+FINISHED roberta_sp_987 97.32 94.65

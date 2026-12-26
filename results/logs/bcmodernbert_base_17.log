@@ -1,0 +1,15 @@
+W1222 02:25:11.994000 23468 site-packages\torch\utils\_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1222 02:25:12.062000 23468 site-packages\torch\utils\_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at thomas-sounack/BioClinical-ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+bcmodernbert_base_17 {'epoch': 0, 'train': 0.09731, 'val': 0.05464, 'F1': 93.89, 'min': 7.7} GPU reserved peak 5.4 GB
+bcmodernbert_base_17 {'epoch': 1, 'train': 0.04757, 'val': 0.03927, 'F1': 95.45, 'min': 15.3} GPU reserved peak 5.5 GB
+bcmodernbert_base_17 {'epoch': 2, 'train': 0.03644, 'val': 0.03363, 'F1': 96.33, 'min': 22.7} GPU reserved peak 5.5 GB
+bcmodernbert_base_17 {'epoch': 3, 'train': 0.03007, 'val': 0.02887, 'F1': 96.72, 'min': 30.1} GPU reserved peak 5.5 GB
+bcmodernbert_base_17 {'epoch': 4, 'train': 0.02537, 'val': 0.02814, 'F1': 96.73, 'min': 37.3} GPU reserved peak 5.5 GB
+bcmodernbert_base_17 {'epoch': 5, 'train': 0.0215, 'val': 0.02486, 'F1': 97.28, 'min': 44.6} GPU reserved peak 5.5 GB
+bcmodernbert_base_17 {'epoch': 6, 'train': 0.01823, 'val': 0.0241, 'F1': 97.42, 'min': 51.8} GPU reserved peak 5.5 GB
+bcmodernbert_base_17 {'epoch': 7, 'train': 0.0154, 'val': 0.02316, 'F1': 97.37, 'min': 59.1} GPU reserved peak 5.5 GB
+bcmodernbert_base_17 {'epoch': 8, 'train': 0.01289, 'val': 0.02337, 'F1': 97.46, 'min': 66.3} GPU reserved peak 5.5 GB
+bcmodernbert_base_17 {'epoch': 9, 'train': 0.01164, 'val': 0.02276, 'F1': 97.61, 'min': 73.6} GPU reserved peak 5.5 GB
+FINISHED bcmodernbert_base_17 97.65 73.29
