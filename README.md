@@ -2,7 +2,7 @@
 
 Code, data-construction recipes and results for the paper
 *Benchmarking transformer models for multilabel differential diagnosis from synthetic patient reports and external clinical cases*
-(Scientific Reports, under revision). Zenodo: [10.5281/zenodo.25666646](https://doi.org/10.5281/zenodo.25666646) (all versions).
+(Scientific Reports, under revision). Zenodo: [10.5281/zenodo.25666646](https://doi.org/10.5281/zenodo.25666646) (all versions; this repository is version 1, the per-run predictions are version 2).
 
 The study turns DDXPlus patients into free-text reports and fine-tunes seven encoders to predict the differential
 diagnosis (49 conditions) as multi-label classification. It compares them with classical baselines and an open LLM, and
