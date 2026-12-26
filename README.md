@@ -30,6 +30,8 @@ tests them on reworded reports, clinician-style notes and two external sets of r
 
 The per-run test logits of all 97 encoder runs are in a separate file on Zenodo, `ddx-benchmark-predictions.zip`
 (unzip into `results/` to rerun the analysis without training).
+The fine-tuned model checkpoints (seed 17, all 23 model-configuration pairs) are available from the
+corresponding author on request.
 
 ## Data you need to download
 
