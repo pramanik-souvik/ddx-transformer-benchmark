@@ -8,14 +8,16 @@ from pathlib import Path
 
 REV = Path(__file__).resolve().parents[1]
 OUT = REV / "release"; PKG = OUT / "ddx-benchmark"
-if PKG.exists(): shutil.rmtree(PKG)
+if PKG.exists():   # clear the old build but keep the git repository (published at github.com/pramanik-souvik/ddx-transformer-benchmark)
+    for f in PKG.iterdir():
+        if f.name not in (".git", ".gitignore"): shutil.rmtree(f) if f.is_dir() else f.unlink()
 for d in ("scripts", "data/processed", "data/external", "results/analysis", "results/llm", "results/logs"):
     (PKG / d).mkdir(parents=True)
 
 SCRIPTS = ["common.py", "metrics.py", "templates.py", "build_data.py", "make_paraphrases.py", "fix_bank.py", "augment.py",
            "audit.py", "make_notes.py", "external.py", "review_external.py", "train.py", "run_queue.py", "classical.py",
            "boosting.py", "analyze.py", "llm_baseline.py", "llm_compare.py", "make_tables.py", "make_figures.py",
-           "make_supplement.py", "make_release.py"]
+           "make_supplement.py", "make_schematic.py", "make_schematic_detailed.py", "make_conversion_figure.py", "make_release.py"]
 for s in SCRIPTS: shutil.copy(REV / "scripts" / s, PKG / "scripts" / s)
 
 # our own data: labels, paraphrase bank, clinician-style notes (derived from DDXPlus, CC BY 4.0)

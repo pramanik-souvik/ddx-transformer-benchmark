@@ -61,6 +61,7 @@ python analyze.py --boot 2000 # seed statistics, thresholds, bootstrap and Holm-
 python llm_baseline.py        # open-LLM baseline (Qwen3-14B), resumable
 python llm_compare.py         # LLM vs encoders on the same cases
 python make_tables.py; python make_figures.py; python make_supplement.py
+python make_schematic.py; python make_conversion_figure.py   # Figs 1 and 2
 ```
 
 The LLM-generated files (paraphrase bank, clinician-style notes, LLM answers) are released because a rerun of a
